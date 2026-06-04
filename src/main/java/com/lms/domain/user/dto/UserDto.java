@@ -1,26 +1,24 @@
-package com.lms.domain.user.dto;
+package com.lms.user.dto;
 
-import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
-import lombok.Getter;
+import lombok.Data;
 import lombok.NoArgsConstructor;
-import lombok.Setter;
 
-@Getter
-@Setter
+@Data
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
 public class UserDto {
 
     private Long id;
-    private String username;
-
-    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
-    private String password;
-
+    private String name;
     private String email;
     private String role;
-    private String fullName;
+    private String status;
+    private String phone;
+    private String avatar;
+    private String bio;
+    private String createdAt;
+    private String updatedAt;
 }
