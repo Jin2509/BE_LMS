@@ -1,4 +1,4 @@
-package com.lms.user.dto;
+package com.lms.domain.user.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

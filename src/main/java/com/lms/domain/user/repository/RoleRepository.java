@@ -1,6 +1,6 @@
-package com.lms.user.repository;
+package com.lms.domain.user.repository;
 
-import com.lms.user.entity.Role;
+import com.lms.domain.user.entity.Role;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

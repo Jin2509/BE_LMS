@@ -1,8 +1,8 @@
-package com.lms.user.controller;
+package com.lms.domain.user.controller;
 
-import com.lms.user.dto.UpdateProfileRequest;
-import com.lms.user.dto.UserDto;
-import com.lms.user.service.UserService;
+import com.lms.domain.user.dto.UpdateProfileRequest;
+import com.lms.domain.user.dto.UserDto;
+import com.lms.domain.user.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.http.ResponseEntity;

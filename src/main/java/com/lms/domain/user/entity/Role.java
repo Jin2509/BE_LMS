@@ -1,4 +1,4 @@
-package com.lms.user.entity;
+package com.lms.domain.user.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

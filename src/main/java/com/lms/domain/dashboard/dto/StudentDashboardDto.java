@@ -1,4 +1,4 @@
-package com.lms.dto.dashboard;
+package com.lms.domain.dashboard.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

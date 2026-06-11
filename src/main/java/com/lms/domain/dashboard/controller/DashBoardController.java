@@ -1,9 +1,9 @@
-package com.lms.controller;
+package com.lms.domain.dashboard.controller;
 
-import com.lms.dto.dashboard.AdminDashboardDto;
-import com.lms.dto.dashboard.StudentDashboardDto;
-import com.lms.dto.dashboard.TeacherDashboardDto;
-import com.lms.service.DashBoardService;
+import com.lms.domain.dashboard.dto.AdminDashboardDto;
+import com.lms.domain.dashboard.dto.StudentDashboardDto;
+import com.lms.domain.dashboard.dto.TeacherDashboardDto;
+import com.lms.domain.dashboard.service.DashBoardService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;

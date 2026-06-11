@@ -1,9 +1,9 @@
-package com.lms.user.controller;
+package com.lms.domain.user.controller;
 
-import com.lms.user.dto.ChangePasswordRequest;
-import com.lms.user.dto.UpdateProfileRequest;
-import com.lms.user.dto.UserProfileDto;
-import com.lms.user.service.UserService;
+import com.lms.domain.user.dto.ChangePasswordRequest;
+import com.lms.domain.user.dto.UpdateProfileRequest;
+import com.lms.domain.user.dto.UserProfileDto;
+import com.lms.domain.user.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

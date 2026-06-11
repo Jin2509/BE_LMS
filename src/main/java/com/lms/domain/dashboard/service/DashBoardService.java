@@ -1,8 +1,8 @@
-package com.lms.service;
+package com.lms.domain.dashboard.service;
 
-import com.lms.dto.dashboard.AdminDashboardDto;
-import com.lms.dto.dashboard.StudentDashboardDto;
-import com.lms.dto.dashboard.TeacherDashboardDto;
+import com.lms.domain.dashboard.dto.AdminDashboardDto;
+import com.lms.domain.dashboard.dto.StudentDashboardDto;
+import com.lms.domain.dashboard.dto.TeacherDashboardDto;
 
 public interface DashBoardService {
 

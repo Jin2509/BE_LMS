@@ -1,6 +1,6 @@
-package com.lms.user.repository;
+package com.lms.domain.user.repository;
 
-import com.lms.user.entity.UserProfile;
+import com.lms.domain.user.entity.UserProfile;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;
