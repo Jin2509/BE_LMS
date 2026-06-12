@@ -12,7 +12,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class CreateSubmissionRequest {
     @NotNull
-    private Long assignmentId;
+    private Integer assignmentId;
     private String fileUrl;
     private String note;
 }

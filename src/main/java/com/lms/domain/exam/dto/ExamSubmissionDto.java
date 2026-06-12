@@ -13,9 +13,9 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 public class ExamSubmissionDto {
-    private Long id;
-    private Long examId;
-    private Long studentId;
+    private Integer id;
+    private Integer examId;
+    private Integer studentId;
     private BigDecimal score;
     private Boolean passed;
     private LocalDateTime submittedAt;

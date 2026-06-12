@@ -6,16 +6,19 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.time.LocalDateTime;
+import java.util.List;
 
 @Data
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
 public class CourseDto {
-    private Long id;
-    private Long classId;
+    private Integer id;
+    private Integer classId;
     private String name;
     private String description;
     private String thumbnailUrl;
+    private String instructor;
     private LocalDateTime createdAt;
+    private List<CourseChapterDto> chapters;
 }

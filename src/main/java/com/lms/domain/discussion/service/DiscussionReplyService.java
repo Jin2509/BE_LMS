@@ -6,8 +6,8 @@ import com.lms.domain.discussion.dto.DiscussionReplyDto;
 import java.util.List;
 
 public interface DiscussionReplyService {
-    DiscussionReplyDto createDiscussionReply(CreateDiscussionReplyRequest request, Long authorId);
-    DiscussionReplyDto getDiscussionReplyById(Long id);
-    List<DiscussionReplyDto> getDiscussionRepliesByDiscussionId(Long discussionId);
-    void deleteDiscussionReply(Long id);
+    DiscussionReplyDto createDiscussionReply(CreateDiscussionReplyRequest request, Integer authorId);
+    DiscussionReplyDto getDiscussionReplyById(Integer id);
+    List<DiscussionReplyDto> getDiscussionRepliesByDiscussionId(Integer discussionId);
+    void deleteDiscussionReply(Integer id);
 }

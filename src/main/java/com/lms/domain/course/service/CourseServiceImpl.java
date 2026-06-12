@@ -1,6 +1,7 @@
 package com.lms.domain.course.service;
 
 import com.lms.common.exception.ResourceNotFoundException;
+import com.lms.domain.course.dto.CourseChapterDto;
 import com.lms.domain.course.dto.CourseDto;
 import com.lms.domain.course.dto.CreateCourseRequest;
 import com.lms.domain.course.entity.Course;
@@ -12,6 +13,7 @@ import org.modelmapper.ModelMapper;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.time.format.DateTimeFormatter;
 import java.util.List;
 import java.util.stream.Collectors;
 
@@ -21,7 +23,10 @@ public class CourseServiceImpl implements CourseService {
 
     private final CourseRepository courseRepository;
     private final CourseClassRepository courseClassRepository;
+    private final CourseChapterService courseChapterService;
     private final ModelMapper modelMapper;
+
+    private static final DateTimeFormatter DATE_FORMATTER = DateTimeFormatter.ofPattern("dd/MM/yyyy");
 
     @Override
     @Transactional
@@ -40,7 +45,7 @@ public class CourseServiceImpl implements CourseService {
     }
 
     @Override
-    public CourseDto getCourseById(Long id) {
+    public CourseDto getCourseById(Integer id) {
         Course course = courseRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Course not found"));
         return toDto(course);
@@ -54,7 +59,7 @@ public class CourseServiceImpl implements CourseService {
     }
 
     @Override
-    public List<CourseDto> getCoursesByClassId(Long classId) {
+    public List<CourseDto> getCoursesByClassId(Integer classId) {
         return courseRepository.findByCourseClassId(classId).stream()
                 .map(this::toDto)
                 .collect(Collectors.toList());
@@ -62,7 +67,7 @@ public class CourseServiceImpl implements CourseService {
 
     @Override
     @Transactional
-    public CourseDto updateCourse(Long id, CreateCourseRequest request) {
+    public CourseDto updateCourse(Integer id, CreateCourseRequest request) {
         Course course = courseRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Course not found"));
 
@@ -82,7 +87,7 @@ public class CourseServiceImpl implements CourseService {
 
     @Override
     @Transactional
-    public void deleteCourse(Long id) {
+    public void deleteCourse(Integer id) {
         if (!courseRepository.existsById(id)) {
             throw new ResourceNotFoundException("Course not found");
         }
@@ -92,6 +97,16 @@ public class CourseServiceImpl implements CourseService {
     private CourseDto toDto(Course course) {
         CourseDto dto = modelMapper.map(course, CourseDto.class);
         dto.setClassId(course.getCourseClass().getId());
+        
+        // Set instructor name
+        if (course.getCourseClass().getInstructor() != null) {
+            dto.setInstructor(course.getCourseClass().getInstructor().getName());
+        }
+
+        // Set chapters with materials
+        List<CourseChapterDto> chapters = courseChapterService.getCourseChaptersByCourseId(course.getId());
+        dto.setChapters(chapters);
+
         return dto;
     }
 }

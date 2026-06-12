@@ -13,9 +13,9 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 public class SubmissionDto {
-    private Long id;
-    private Long assignmentId;
-    private Long studentId;
+    private Integer id;
+    private Integer assignmentId;
+    private Integer studentId;
     private String fileUrl;
     private String note;
     private BigDecimal grade;

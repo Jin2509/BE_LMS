@@ -34,7 +34,7 @@ public class ExamSubmissionServiceImpl implements ExamSubmissionService {
 
     @Override
     @Transactional
-    public ExamSubmissionDto createExamSubmission(CreateExamSubmissionRequest request, Long studentId) {
+    public ExamSubmissionDto createExamSubmission(CreateExamSubmissionRequest request, Integer studentId) {
         Exam exam = examRepository.findById(request.getExamId())
                 .orElseThrow(() -> new ResourceNotFoundException("Exam not found"));
 
@@ -64,14 +64,14 @@ public class ExamSubmissionServiceImpl implements ExamSubmissionService {
     }
 
     @Override
-    public ExamSubmissionDto getExamSubmissionById(Long id) {
+    public ExamSubmissionDto getExamSubmissionById(Integer id) {
         ExamSubmission submission = examSubmissionRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Exam submission not found"));
         return toDto(submission);
     }
 
     @Override
-    public List<ExamSubmissionDto> getExamSubmissionsByExamId(Long examId) {
+    public List<ExamSubmissionDto> getExamSubmissionsByExamId(Integer examId) {
         return examSubmissionRepository.findByExamId(examId).stream()
                 .map(this::toDto)
                 .collect(Collectors.toList());
@@ -79,7 +79,7 @@ public class ExamSubmissionServiceImpl implements ExamSubmissionService {
 
     @Override
     @Transactional
-    public void deleteExamSubmission(Long id) {
+    public void deleteExamSubmission(Integer id) {
         if (!examSubmissionRepository.existsById(id)) {
             throw new ResourceNotFoundException("Exam submission not found");
         }

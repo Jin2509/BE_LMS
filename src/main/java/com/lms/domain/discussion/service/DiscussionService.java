@@ -6,9 +6,9 @@ import com.lms.domain.discussion.dto.DiscussionDto;
 import java.util.List;
 
 public interface DiscussionService {
-    DiscussionDto createDiscussion(CreateDiscussionRequest request, Long authorId);
-    DiscussionDto getDiscussionById(Long id);
-    List<DiscussionDto> getDiscussionsByCourseId(Long courseId);
-    DiscussionDto updateDiscussion(Long id, CreateDiscussionRequest request);
-    void deleteDiscussion(Long id);
+    DiscussionDto createDiscussion(CreateDiscussionRequest request, Integer authorId);
+    DiscussionDto getDiscussionById(Integer id);
+    List<DiscussionDto> getDiscussionsByCourseId(Integer courseId);
+    DiscussionDto updateDiscussion(Integer id, CreateDiscussionRequest request);
+    void deleteDiscussion(Integer id);
 }

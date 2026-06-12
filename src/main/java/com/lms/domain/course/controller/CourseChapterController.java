@@ -23,22 +23,22 @@ public class CourseChapterController {
     }
 
     @GetMapping("/{id}")
-    public ApiResponse<CourseChapterDto> getCourseChapterById(@PathVariable Long id) {
+    public ApiResponse<CourseChapterDto> getCourseChapterById(@PathVariable Integer id) {
         return ApiResponse.success(courseChapterService.getCourseChapterById(id));
     }
 
     @GetMapping("/course/{courseId}")
-    public ApiResponse<List<CourseChapterDto>> getCourseChaptersByCourseId(@PathVariable Long courseId) {
+    public ApiResponse<List<CourseChapterDto>> getCourseChaptersByCourseId(@PathVariable Integer courseId) {
         return ApiResponse.success(courseChapterService.getCourseChaptersByCourseId(courseId));
     }
 
     @PutMapping("/{id}")
-    public ApiResponse<CourseChapterDto> updateCourseChapter(@PathVariable Long id, @Valid @RequestBody CreateCourseChapterRequest request) {
+    public ApiResponse<CourseChapterDto> updateCourseChapter(@PathVariable Integer id, @Valid @RequestBody CreateCourseChapterRequest request) {
         return ApiResponse.success(courseChapterService.updateCourseChapter(id, request));
     }
 
     @DeleteMapping("/{id}")
-    public ApiResponse<Void> deleteCourseChapter(@PathVariable Long id) {
+    public ApiResponse<Void> deleteCourseChapter(@PathVariable Integer id) {
         courseChapterService.deleteCourseChapter(id);
         return ApiResponse.success(null);
     }

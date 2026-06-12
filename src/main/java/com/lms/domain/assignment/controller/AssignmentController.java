@@ -23,22 +23,22 @@ public class AssignmentController {
     }
 
     @GetMapping("/{id}")
-    public ApiResponse<AssignmentDto> getAssignmentById(@PathVariable Long id) {
+    public ApiResponse<AssignmentDto> getAssignmentById(@PathVariable Integer id) {
         return ApiResponse.success(assignmentService.getAssignmentById(id));
     }
 
     @GetMapping("/course/{courseId}")
-    public ApiResponse<List<AssignmentDto>> getAssignmentsByCourseId(@PathVariable Long courseId) {
+    public ApiResponse<List<AssignmentDto>> getAssignmentsByCourseId(@PathVariable Integer courseId) {
         return ApiResponse.success(assignmentService.getAssignmentsByCourseId(courseId));
     }
 
     @PutMapping("/{id}")
-    public ApiResponse<AssignmentDto> updateAssignment(@PathVariable Long id, @Valid @RequestBody CreateAssignmentRequest request) {
+    public ApiResponse<AssignmentDto> updateAssignment(@PathVariable Integer id, @Valid @RequestBody CreateAssignmentRequest request) {
         return ApiResponse.success(assignmentService.updateAssignment(id, request));
     }
 
     @DeleteMapping("/{id}")
-    public ApiResponse<Void> deleteAssignment(@PathVariable Long id) {
+    public ApiResponse<Void> deleteAssignment(@PathVariable Integer id) {
         assignmentService.deleteAssignment(id);
         return ApiResponse.success(null);
     }

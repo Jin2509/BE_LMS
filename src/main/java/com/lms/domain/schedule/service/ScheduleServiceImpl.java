@@ -52,14 +52,14 @@ public class ScheduleServiceImpl implements ScheduleService {
     }
 
     @Override
-    public ScheduleDto getScheduleById(Long id) {
+    public ScheduleDto getScheduleById(Integer id) {
         Schedule schedule = scheduleRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Schedule not found"));
         return toDto(schedule);
     }
 
     @Override
-    public List<ScheduleDto> getSchedulesByCourseId(Long courseId) {
+    public List<ScheduleDto> getSchedulesByCourseId(Integer courseId) {
         return scheduleRepository.findByCourseId(courseId).stream()
                 .map(this::toDto)
                 .collect(Collectors.toList());
@@ -67,7 +67,7 @@ public class ScheduleServiceImpl implements ScheduleService {
 
     @Override
     @Transactional
-    public ScheduleDto updateSchedule(Long id, CreateScheduleRequest request) {
+    public ScheduleDto updateSchedule(Integer id, CreateScheduleRequest request) {
         Schedule schedule = scheduleRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Schedule not found"));
 
@@ -99,7 +99,7 @@ public class ScheduleServiceImpl implements ScheduleService {
 
     @Override
     @Transactional
-    public void deleteSchedule(Long id) {
+    public void deleteSchedule(Integer id) {
         if (!scheduleRepository.existsById(id)) {
             throw new ResourceNotFoundException("Schedule not found");
         }

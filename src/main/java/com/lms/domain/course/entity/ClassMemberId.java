@@ -12,6 +12,6 @@ import java.io.Serializable;
 @NoArgsConstructor
 @AllArgsConstructor
 public class ClassMemberId implements Serializable {
-    private Long classId;
-    private Long studentId;
+    private Integer classId;
+    private Integer studentId;
 }

@@ -12,11 +12,12 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 public class CourseMaterialDto {
-    private Long id;
-    private Long chapterId;
+    private Integer id;
+    private Integer chapterId;
     private String name;
     private String type;
     private String url;
     private String size;
     private LocalDateTime createdAt;
+    private String date;
 }

@@ -12,9 +12,9 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 public class DiscussionReplyDto {
-    private Long id;
-    private Long discussionId;
-    private Long authorId;
+    private Integer id;
+    private Integer discussionId;
+    private Integer authorId;
     private String content;
     private LocalDateTime createdAt;
 }

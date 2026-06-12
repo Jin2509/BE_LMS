@@ -18,22 +18,22 @@ public class DiscussionReplyController {
     private final DiscussionReplyService discussionReplyService;
 
     @PostMapping
-    public ApiResponse<DiscussionReplyDto> createDiscussionReply(@Valid @RequestBody CreateDiscussionReplyRequest request, @RequestParam Long authorId) {
+    public ApiResponse<DiscussionReplyDto> createDiscussionReply(@Valid @RequestBody CreateDiscussionReplyRequest request, @RequestParam Integer authorId) {
         return ApiResponse.success(discussionReplyService.createDiscussionReply(request, authorId));
     }
 
     @GetMapping("/{id}")
-    public ApiResponse<DiscussionReplyDto> getDiscussionReplyById(@PathVariable Long id) {
+    public ApiResponse<DiscussionReplyDto> getDiscussionReplyById(@PathVariable Integer id) {
         return ApiResponse.success(discussionReplyService.getDiscussionReplyById(id));
     }
 
     @GetMapping("/discussion/{discussionId}")
-    public ApiResponse<List<DiscussionReplyDto>> getDiscussionRepliesByDiscussionId(@PathVariable Long discussionId) {
+    public ApiResponse<List<DiscussionReplyDto>> getDiscussionRepliesByDiscussionId(@PathVariable Integer discussionId) {
         return ApiResponse.success(discussionReplyService.getDiscussionRepliesByDiscussionId(discussionId));
     }
 
     @DeleteMapping("/{id}")
-    public ApiResponse<Void> deleteDiscussionReply(@PathVariable Long id) {
+    public ApiResponse<Void> deleteDiscussionReply(@PathVariable Integer id) {
         discussionReplyService.deleteDiscussionReply(id);
         return ApiResponse.success(null);
     }

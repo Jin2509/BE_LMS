@@ -7,8 +7,8 @@ import java.util.List;
 
 public interface CourseChapterService {
     CourseChapterDto createCourseChapter(CreateCourseChapterRequest request);
-    CourseChapterDto getCourseChapterById(Long id);
-    List<CourseChapterDto> getCourseChaptersByCourseId(Long courseId);
-    CourseChapterDto updateCourseChapter(Long id, CreateCourseChapterRequest request);
-    void deleteCourseChapter(Long id);
+    CourseChapterDto getCourseChapterById(Integer id);
+    List<CourseChapterDto> getCourseChaptersByCourseId(Integer courseId);
+    CourseChapterDto updateCourseChapter(Integer id, CreateCourseChapterRequest request);
+    void deleteCourseChapter(Integer id);
 }

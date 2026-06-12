@@ -11,7 +11,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class UserProfileDto {
 
-    private Long id;
+    private Integer id;
     private String name;
     private String email;
     private String role;

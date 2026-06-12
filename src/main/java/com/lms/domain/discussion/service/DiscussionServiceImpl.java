@@ -28,7 +28,7 @@ public class DiscussionServiceImpl implements DiscussionService {
 
     @Override
     @Transactional
-    public DiscussionDto createDiscussion(CreateDiscussionRequest request, Long authorId) {
+    public DiscussionDto createDiscussion(CreateDiscussionRequest request, Integer authorId) {
         Course course = courseRepository.findById(request.getCourseId())
                 .orElseThrow(() -> new ResourceNotFoundException("Course not found"));
 
@@ -46,14 +46,14 @@ public class DiscussionServiceImpl implements DiscussionService {
     }
 
     @Override
-    public DiscussionDto getDiscussionById(Long id) {
+    public DiscussionDto getDiscussionById(Integer id) {
         Discussion discussion = discussionRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Discussion not found"));
         return toDto(discussion);
     }
 
     @Override
-    public List<DiscussionDto> getDiscussionsByCourseId(Long courseId) {
+    public List<DiscussionDto> getDiscussionsByCourseId(Integer courseId) {
         return discussionRepository.findByCourseId(courseId).stream()
                 .map(this::toDto)
                 .collect(Collectors.toList());
@@ -61,7 +61,7 @@ public class DiscussionServiceImpl implements DiscussionService {
 
     @Override
     @Transactional
-    public DiscussionDto updateDiscussion(Long id, CreateDiscussionRequest request) {
+    public DiscussionDto updateDiscussion(Integer id, CreateDiscussionRequest request) {
         Discussion discussion = discussionRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Discussion not found"));
 
@@ -80,7 +80,7 @@ public class DiscussionServiceImpl implements DiscussionService {
 
     @Override
     @Transactional
-    public void deleteDiscussion(Long id) {
+    public void deleteDiscussion(Integer id) {
         if (!discussionRepository.existsById(id)) {
             throw new ResourceNotFoundException("Discussion not found");
         }

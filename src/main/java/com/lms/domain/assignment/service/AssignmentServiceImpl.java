@@ -42,14 +42,14 @@ public class AssignmentServiceImpl implements AssignmentService {
     }
 
     @Override
-    public AssignmentDto getAssignmentById(Long id) {
+    public AssignmentDto getAssignmentById(Integer id) {
         Assignment assignment = assignmentRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Assignment not found"));
         return toDto(assignment);
     }
 
     @Override
-    public List<AssignmentDto> getAssignmentsByCourseId(Long courseId) {
+    public List<AssignmentDto> getAssignmentsByCourseId(Integer courseId) {
         return assignmentRepository.findByCourseId(courseId).stream()
                 .map(this::toDto)
                 .collect(Collectors.toList());
@@ -57,7 +57,7 @@ public class AssignmentServiceImpl implements AssignmentService {
 
     @Override
     @Transactional
-    public AssignmentDto updateAssignment(Long id, CreateAssignmentRequest request) {
+    public AssignmentDto updateAssignment(Integer id, CreateAssignmentRequest request) {
         Assignment assignment = assignmentRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Assignment not found"));
 
@@ -78,7 +78,7 @@ public class AssignmentServiceImpl implements AssignmentService {
 
     @Override
     @Transactional
-    public void deleteAssignment(Long id) {
+    public void deleteAssignment(Integer id) {
         if (!assignmentRepository.existsById(id)) {
             throw new ResourceNotFoundException("Assignment not found");
         }

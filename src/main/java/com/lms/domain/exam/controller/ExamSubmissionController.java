@@ -18,22 +18,22 @@ public class ExamSubmissionController {
     private final ExamSubmissionService examSubmissionService;
 
     @PostMapping
-    public ApiResponse<ExamSubmissionDto> createExamSubmission(@Valid @RequestBody CreateExamSubmissionRequest request, @RequestParam Long studentId) {
+    public ApiResponse<ExamSubmissionDto> createExamSubmission(@Valid @RequestBody CreateExamSubmissionRequest request, @RequestParam Integer studentId) {
         return ApiResponse.success(examSubmissionService.createExamSubmission(request, studentId));
     }
 
     @GetMapping("/{id}")
-    public ApiResponse<ExamSubmissionDto> getExamSubmissionById(@PathVariable Long id) {
+    public ApiResponse<ExamSubmissionDto> getExamSubmissionById(@PathVariable Integer id) {
         return ApiResponse.success(examSubmissionService.getExamSubmissionById(id));
     }
 
     @GetMapping("/exam/{examId}")
-    public ApiResponse<List<ExamSubmissionDto>> getExamSubmissionsByExamId(@PathVariable Long examId) {
+    public ApiResponse<List<ExamSubmissionDto>> getExamSubmissionsByExamId(@PathVariable Integer examId) {
         return ApiResponse.success(examSubmissionService.getExamSubmissionsByExamId(examId));
     }
 
     @DeleteMapping("/{id}")
-    public ApiResponse<Void> deleteExamSubmission(@PathVariable Long id) {
+    public ApiResponse<Void> deleteExamSubmission(@PathVariable Integer id) {
         examSubmissionService.deleteExamSubmission(id);
         return ApiResponse.success(null);
     }

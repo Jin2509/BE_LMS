@@ -12,8 +12,8 @@ import java.math.BigDecimal;
 @NoArgsConstructor
 @AllArgsConstructor
 public class ExamQuestionDto {
-    private Long id;
-    private Long examId;
+    private Integer id;
+    private Integer examId;
     private String text;
     private String type;
     private BigDecimal points;

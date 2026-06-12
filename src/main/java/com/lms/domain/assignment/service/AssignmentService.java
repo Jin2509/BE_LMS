@@ -7,8 +7,8 @@ import java.util.List;
 
 public interface AssignmentService {
     AssignmentDto createAssignment(CreateAssignmentRequest request);
-    AssignmentDto getAssignmentById(Long id);
-    List<AssignmentDto> getAssignmentsByCourseId(Long courseId);
-    AssignmentDto updateAssignment(Long id, CreateAssignmentRequest request);
-    void deleteAssignment(Long id);
+    AssignmentDto getAssignmentById(Integer id);
+    List<AssignmentDto> getAssignmentsByCourseId(Integer courseId);
+    AssignmentDto updateAssignment(Integer id, CreateAssignmentRequest request);
+    void deleteAssignment(Integer id);
 }

@@ -41,14 +41,14 @@ public class ExamQuestionServiceImpl implements ExamQuestionService {
     }
 
     @Override
-    public ExamQuestionDto getExamQuestionById(Long id) {
+    public ExamQuestionDto getExamQuestionById(Integer id) {
         ExamQuestion question = examQuestionRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Exam question not found"));
         return toDto(question);
     }
 
     @Override
-    public List<ExamQuestionDto> getExamQuestionsByExamId(Long examId) {
+    public List<ExamQuestionDto> getExamQuestionsByExamId(Integer examId) {
         return examQuestionRepository.findByExamId(examId).stream()
                 .map(this::toDto)
                 .collect(Collectors.toList());
@@ -56,7 +56,7 @@ public class ExamQuestionServiceImpl implements ExamQuestionService {
 
     @Override
     @Transactional
-    public ExamQuestionDto updateExamQuestion(Long id, CreateExamQuestionRequest request) {
+    public ExamQuestionDto updateExamQuestion(Integer id, CreateExamQuestionRequest request) {
         ExamQuestion question = examQuestionRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Exam question not found"));
 
@@ -76,7 +76,7 @@ public class ExamQuestionServiceImpl implements ExamQuestionService {
 
     @Override
     @Transactional
-    public void deleteExamQuestion(Long id) {
+    public void deleteExamQuestion(Integer id) {
         if (!examQuestionRepository.existsById(id)) {
             throw new ResourceNotFoundException("Exam question not found");
         }

@@ -12,9 +12,9 @@ import java.math.BigDecimal;
 @NoArgsConstructor
 @AllArgsConstructor
 public class ExamAnswerDto {
-    private Long id;
-    private Long submissionId;
-    private Long questionId;
+    private Integer id;
+    private Integer submissionId;
+    private Integer questionId;
     private String answerText;
     private String fileUrl;
     private BigDecimal score;

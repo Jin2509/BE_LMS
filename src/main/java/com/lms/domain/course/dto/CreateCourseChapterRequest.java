@@ -13,7 +13,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class CreateCourseChapterRequest {
     @NotNull
-    private Long courseId;
+    private Integer courseId;
     @NotBlank
     private String name;
     private Integer sortOrder;

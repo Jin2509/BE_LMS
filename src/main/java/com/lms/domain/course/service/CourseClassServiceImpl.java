@@ -41,7 +41,7 @@ public class CourseClassServiceImpl implements CourseClassService {
     }
 
     @Override
-    public CourseClassDto getCourseClassById(Long id) {
+    public CourseClassDto getCourseClassById(Integer id) {
         CourseClass courseClass = courseClassRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Course class not found"));
         return toDto(courseClass);
@@ -56,7 +56,7 @@ public class CourseClassServiceImpl implements CourseClassService {
 
     @Override
     @Transactional
-    public CourseClassDto updateCourseClass(Long id, CreateCourseClassRequest request) {
+    public CourseClassDto updateCourseClass(Integer id, CreateCourseClassRequest request) {
         CourseClass courseClass = courseClassRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Course class not found"));
 
@@ -77,7 +77,7 @@ public class CourseClassServiceImpl implements CourseClassService {
 
     @Override
     @Transactional
-    public void deleteCourseClass(Long id) {
+    public void deleteCourseClass(Integer id) {
         if (!courseClassRepository.existsById(id)) {
             throw new ResourceNotFoundException("Course class not found");
         }

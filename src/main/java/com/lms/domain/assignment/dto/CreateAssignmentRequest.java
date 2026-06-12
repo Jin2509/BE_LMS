@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 public class CreateAssignmentRequest {
     @NotNull
-    private Long courseId;
+    private Integer courseId;
     @NotBlank
     private String name;
     private String description;

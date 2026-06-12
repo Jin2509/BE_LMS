@@ -15,8 +15,8 @@ import java.time.LocalTime;
 @AllArgsConstructor
 public class CreateScheduleRequest {
     @NotNull
-    private Long courseId;
-    private Long instructorId;
+    private Integer courseId;
+    private Integer instructorId;
     @NotBlank
     private String title;
     @NotBlank

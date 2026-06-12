@@ -20,19 +20,19 @@ public class ProfileController {
 
     @GetMapping("/profile")
     public ResponseEntity<UserProfileDto> getProfile() {
-        Long currentUserId = 1L;
+        Integer currentUserId = 1;
         return ResponseEntity.ok(userService.getProfile(currentUserId));
     }
 
     @PutMapping("/profile")
     public ResponseEntity<UserProfileDto> updateProfile(@RequestBody UpdateProfileRequest request) {
-        Long currentUserId = 1L;
+        Integer currentUserId = 1;
         return ResponseEntity.ok(userService.updateProfile(currentUserId, request));
     }
 
     @PostMapping("/change-password")
     public ResponseEntity<Map<String, String>> changePassword(@RequestBody ChangePasswordRequest request) {
-        Long currentUserId = 1L;
+        Integer currentUserId = 1;
         try {
             userService.changePassword(currentUserId, request);
             return ResponseEntity.ok(Map.of("message", "Đổi mật khẩu thành công"));
@@ -43,7 +43,7 @@ public class ProfileController {
 
     @PostMapping("/avatar")
     public ResponseEntity<Map<String, String>> uploadAvatar(@RequestParam("file") MultipartFile file) {
-        Long currentUserId = 1L;
+        Integer currentUserId = 1;
         String avatarUrl = userService.uploadAvatar(currentUserId, file);
         return ResponseEntity.ok(Map.of("avatarUrl", avatarUrl));
     }

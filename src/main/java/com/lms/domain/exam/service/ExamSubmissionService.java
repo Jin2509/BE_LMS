@@ -6,8 +6,8 @@ import com.lms.domain.exam.dto.ExamSubmissionDto;
 import java.util.List;
 
 public interface ExamSubmissionService {
-    ExamSubmissionDto createExamSubmission(CreateExamSubmissionRequest request, Long studentId);
-    ExamSubmissionDto getExamSubmissionById(Long id);
-    List<ExamSubmissionDto> getExamSubmissionsByExamId(Long examId);
-    void deleteExamSubmission(Long id);
+    ExamSubmissionDto createExamSubmission(CreateExamSubmissionRequest request, Integer studentId);
+    ExamSubmissionDto getExamSubmissionById(Integer id);
+    List<ExamSubmissionDto> getExamSubmissionsByExamId(Integer examId);
+    void deleteExamSubmission(Integer id);
 }

@@ -12,9 +12,9 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 public class CourseClassDto {
-    private Long id;
+    private Integer id;
     private String name;
     private String semester;
-    private Long instructorId;
+    private Integer instructorId;
     private LocalDateTime createdAt;
 }

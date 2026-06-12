@@ -12,9 +12,9 @@ import java.time.LocalTime;
 @NoArgsConstructor
 @AllArgsConstructor
 public class ScheduleDto {
-    private Long id;
-    private Long courseId;
-    private Long instructorId;
+    private Integer id;
+    private Integer courseId;
+    private Integer instructorId;
     private String title;
     private String type;
     private Integer dayOfWeek;

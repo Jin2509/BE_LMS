@@ -28,7 +28,7 @@ public class DiscussionReplyServiceImpl implements DiscussionReplyService {
 
     @Override
     @Transactional
-    public DiscussionReplyDto createDiscussionReply(CreateDiscussionReplyRequest request, Long authorId) {
+    public DiscussionReplyDto createDiscussionReply(CreateDiscussionReplyRequest request, Integer authorId) {
         Discussion discussion = discussionRepository.findById(request.getDiscussionId())
                 .orElseThrow(() -> new ResourceNotFoundException("Discussion not found"));
 
@@ -45,14 +45,14 @@ public class DiscussionReplyServiceImpl implements DiscussionReplyService {
     }
 
     @Override
-    public DiscussionReplyDto getDiscussionReplyById(Long id) {
+    public DiscussionReplyDto getDiscussionReplyById(Integer id) {
         DiscussionReply reply = discussionReplyRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Discussion reply not found"));
         return toDto(reply);
     }
 
     @Override
-    public List<DiscussionReplyDto> getDiscussionRepliesByDiscussionId(Long discussionId) {
+    public List<DiscussionReplyDto> getDiscussionRepliesByDiscussionId(Integer discussionId) {
         return discussionReplyRepository.findByDiscussionId(discussionId).stream()
                 .map(this::toDto)
                 .collect(Collectors.toList());
@@ -60,7 +60,7 @@ public class DiscussionReplyServiceImpl implements DiscussionReplyService {
 
     @Override
     @Transactional
-    public void deleteDiscussionReply(Long id) {
+    public void deleteDiscussionReply(Integer id) {
         if (!discussionReplyRepository.existsById(id)) {
             throw new ResourceNotFoundException("Discussion reply not found");
         }

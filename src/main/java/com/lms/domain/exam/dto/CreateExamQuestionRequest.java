@@ -15,7 +15,7 @@ import java.math.BigDecimal;
 @AllArgsConstructor
 public class CreateExamQuestionRequest {
     @NotNull
-    private Long examId;
+    private Integer examId;
     @NotBlank
     private String text;
     private String type;

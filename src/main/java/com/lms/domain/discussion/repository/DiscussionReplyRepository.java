@@ -7,6 +7,6 @@ import org.springframework.stereotype.Repository;
 import java.util.List;
 
 @Repository
-public interface DiscussionReplyRepository extends JpaRepository<DiscussionReply, Long> {
-    List<DiscussionReply> findByDiscussionId(Long discussionId);
+public interface DiscussionReplyRepository extends JpaRepository<DiscussionReply, Integer> {
+    List<DiscussionReply> findByDiscussionId(Integer discussionId);
 }

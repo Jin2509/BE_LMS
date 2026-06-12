@@ -7,6 +7,6 @@ import org.springframework.stereotype.Repository;
 import java.util.List;
 
 @Repository
-public interface SubmissionRepository extends JpaRepository<Submission, Long> {
-    List<Submission> findByAssignmentId(Long assignmentId);
+public interface SubmissionRepository extends JpaRepository<Submission, Integer> {
+    List<Submission> findByAssignmentId(Integer assignmentId);
 }

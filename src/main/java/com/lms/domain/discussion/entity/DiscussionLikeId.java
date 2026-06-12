@@ -12,7 +12,7 @@ import java.io.Serializable;
 @NoArgsConstructor
 @AllArgsConstructor
 public class DiscussionLikeId implements Serializable {
-    private Long userId;
-    private Long targetId;
+    private Integer userId;
+    private Integer targetId;
     private String targetType;
 }

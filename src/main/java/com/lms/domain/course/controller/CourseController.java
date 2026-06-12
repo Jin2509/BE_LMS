@@ -1,12 +1,19 @@
 package com.lms.domain.course.controller;
 
 import com.lms.common.dto.ApiResponse;
+import com.lms.domain.course.dto.CourseChapterDto;
 import com.lms.domain.course.dto.CourseDto;
+import com.lms.domain.course.dto.CourseMaterialDto;
+import com.lms.domain.course.dto.CreateCourseChapterRequest;
 import com.lms.domain.course.dto.CreateCourseRequest;
+import com.lms.domain.course.service.CourseChapterService;
+import com.lms.domain.course.service.CourseMaterialService;
 import com.lms.domain.course.service.CourseService;
 import jakarta.validation.Valid;
+import lombok.Data;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.multipart.MultipartFile;
 
 import java.util.List;
 
@@ -16,6 +23,8 @@ import java.util.List;
 public class CourseController {
 
     private final CourseService courseService;
+    private final CourseChapterService courseChapterService;
+    private final CourseMaterialService courseMaterialService;
 
     @PostMapping
     public ApiResponse<CourseDto> createCourse(@Valid @RequestBody CreateCourseRequest request) {
@@ -23,7 +32,7 @@ public class CourseController {
     }
 
     @GetMapping("/{id}")
-    public ApiResponse<CourseDto> getCourseById(@PathVariable Long id) {
+    public ApiResponse<CourseDto> getCourseById(@PathVariable Integer id) {
         return ApiResponse.success(courseService.getCourseById(id));
     }
 
@@ -33,18 +42,62 @@ public class CourseController {
     }
 
     @GetMapping("/class/{classId}")
-    public ApiResponse<List<CourseDto>> getCoursesByClassId(@PathVariable Long classId) {
+    public ApiResponse<List<CourseDto>> getCoursesByClassId(@PathVariable Integer classId) {
         return ApiResponse.success(courseService.getCoursesByClassId(classId));
     }
 
     @PutMapping("/{id}")
-    public ApiResponse<CourseDto> updateCourse(@PathVariable Long id, @Valid @RequestBody CreateCourseRequest request) {
+    public ApiResponse<CourseDto> updateCourse(@PathVariable Integer id, @Valid @RequestBody CreateCourseRequest request) {
         return ApiResponse.success(courseService.updateCourse(id, request));
     }
 
     @DeleteMapping("/{id}")
-    public ApiResponse<Void> deleteCourse(@PathVariable Long id) {
+    public ApiResponse<Void> deleteCourse(@PathVariable Integer id) {
         courseService.deleteCourse(id);
         return ApiResponse.success(null);
+    }
+
+    // Chapter endpoints for frontend
+    @PostMapping("/{courseId}/chapters")
+    public ApiResponse<CourseChapterDto> createChapter(
+            @PathVariable Integer courseId,
+            @RequestBody CreateChapterRequest request) {
+        CreateCourseChapterRequest createRequest = new CreateCourseChapterRequest();
+        createRequest.setCourseId(courseId);
+        createRequest.setName(request.getName());
+        return ApiResponse.success(courseChapterService.createCourseChapter(createRequest));
+    }
+
+    // Material endpoints for frontend
+    @PostMapping("/{courseId}/chapters/{chapterId}/materials")
+    public ApiResponse<CourseMaterialDto> uploadMaterial(
+            @PathVariable Integer courseId,
+            @PathVariable Integer chapterId,
+            @RequestParam("file") MultipartFile file,
+            @RequestParam("name") String name) {
+        // Determine file type
+        String fileName = file.getOriginalFilename();
+        String type = "file";
+        if (fileName != null) {
+            String ext = fileName.substring(fileName.lastIndexOf(".") + 1).toLowerCase();
+            if (ext.equals("pdf")) type = "pdf";
+            else if (ext.equals("zip") || ext.equals("rar")) type = "zip";
+            else if (ext.equals("mp4") || ext.equals("avi") || ext.equals("mov")) type = "video";
+        }
+        return ApiResponse.success(courseMaterialService.createCourseMaterialWithFile(chapterId, name, type, file));
+    }
+
+    @DeleteMapping("/{courseId}/chapters/{chapterId}/materials/{materialId}")
+    public ApiResponse<Void> deleteMaterial(
+            @PathVariable Integer courseId,
+            @PathVariable Integer chapterId,
+            @PathVariable Integer materialId) {
+        courseMaterialService.deleteCourseMaterial(materialId);
+        return ApiResponse.success(null);
+    }
+
+    @Data
+    public static class CreateChapterRequest {
+        private String name;
     }
 }

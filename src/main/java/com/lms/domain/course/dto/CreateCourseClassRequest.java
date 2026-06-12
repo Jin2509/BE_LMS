@@ -15,5 +15,5 @@ public class CreateCourseClassRequest {
     private String name;
     @NotBlank
     private String semester;
-    private Long instructorId;
+    private Integer instructorId;
 }

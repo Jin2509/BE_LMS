@@ -13,8 +13,8 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 public class AssignmentDto {
-    private Long id;
-    private Long courseId;
+    private Integer id;
+    private Integer courseId;
     private String name;
     private String description;
     private LocalDateTime dueDate;

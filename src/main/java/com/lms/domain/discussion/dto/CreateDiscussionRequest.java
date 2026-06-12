@@ -13,7 +13,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class CreateDiscussionRequest {
     @NotNull
-    private Long courseId;
+    private Integer courseId;
     @NotBlank
     private String title;
     @NotBlank

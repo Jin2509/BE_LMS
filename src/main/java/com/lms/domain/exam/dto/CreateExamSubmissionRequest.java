@@ -14,7 +14,7 @@ import java.util.List;
 @AllArgsConstructor
 public class CreateExamSubmissionRequest {
     @NotNull
-    private Long examId;
+    private Integer examId;
     private List<ExamAnswerRequest> answers;
 
     @Data
@@ -23,7 +23,7 @@ public class CreateExamSubmissionRequest {
     @AllArgsConstructor
     public static class ExamAnswerRequest {
         @NotNull
-        private Long questionId;
+        private Integer questionId;
         private String answerText;
         private String fileUrl;
     }

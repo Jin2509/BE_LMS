@@ -13,7 +13,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class CreateCourseMaterialRequest {
     @NotNull
-    private Long chapterId;
+    private Integer chapterId;
     @NotBlank
     private String name;
     @NotBlank

@@ -7,9 +7,9 @@ import java.util.List;
 
 public interface CourseService {
     CourseDto createCourse(CreateCourseRequest request);
-    CourseDto getCourseById(Long id);
+    CourseDto getCourseById(Integer id);
     List<CourseDto> getAllCourses();
-    List<CourseDto> getCoursesByClassId(Long classId);
-    CourseDto updateCourse(Long id, CreateCourseRequest request);
-    void deleteCourse(Long id);
+    List<CourseDto> getCoursesByClassId(Integer classId);
+    CourseDto updateCourse(Integer id, CreateCourseRequest request);
+    void deleteCourse(Integer id);
 }

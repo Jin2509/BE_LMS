@@ -23,7 +23,7 @@ public class CourseClassController {
     }
 
     @GetMapping("/{id}")
-    public ApiResponse<CourseClassDto> getCourseClassById(@PathVariable Long id) {
+    public ApiResponse<CourseClassDto> getCourseClassById(@PathVariable Integer id) {
         return ApiResponse.success(courseClassService.getCourseClassById(id));
     }
 
@@ -33,12 +33,12 @@ public class CourseClassController {
     }
 
     @PutMapping("/{id}")
-    public ApiResponse<CourseClassDto> updateCourseClass(@PathVariable Long id, @Valid @RequestBody CreateCourseClassRequest request) {
+    public ApiResponse<CourseClassDto> updateCourseClass(@PathVariable Integer id, @Valid @RequestBody CreateCourseClassRequest request) {
         return ApiResponse.success(courseClassService.updateCourseClass(id, request));
     }
 
     @DeleteMapping("/{id}")
-    public ApiResponse<Void> deleteCourseClass(@PathVariable Long id) {
+    public ApiResponse<Void> deleteCourseClass(@PathVariable Integer id) {
         courseClassService.deleteCourseClass(id);
         return ApiResponse.success(null);
     }

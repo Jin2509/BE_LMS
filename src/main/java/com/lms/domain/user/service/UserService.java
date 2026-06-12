@@ -8,19 +8,19 @@ public interface UserService {
 
     Page<UserDto> getAllUsers(String search, String role, String status, int page, int limit);
 
-    UserDto getUserById(Long id);
+    UserDto getUserById(Integer id);
 
     UserDto createUser(UserDto request);
 
-    UserDto updateUser(Long id, UpdateProfileRequest request);
+    UserDto updateUser(Integer id, UpdateProfileRequest request);
 
-    void deleteUser(Long id);
+    void deleteUser(Integer id);
 
-    UserProfileDto getProfile(Long userId);
+    UserProfileDto getProfile(Integer userId);
 
-    UserProfileDto updateProfile(Long userId, UpdateProfileRequest request);
+    UserProfileDto updateProfile(Integer userId, UpdateProfileRequest request);
 
-    void changePassword(Long userId, ChangePasswordRequest request);
+    void changePassword(Integer userId, ChangePasswordRequest request);
 
-    String uploadAvatar(Long userId, MultipartFile file);
+    String uploadAvatar(Integer userId, MultipartFile file);
 }

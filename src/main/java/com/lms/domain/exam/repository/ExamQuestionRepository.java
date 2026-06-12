@@ -7,6 +7,6 @@ import org.springframework.stereotype.Repository;
 import java.util.List;
 
 @Repository
-public interface ExamQuestionRepository extends JpaRepository<ExamQuestion, Long> {
-    List<ExamQuestion> findByExamId(Long examId);
+public interface ExamQuestionRepository extends JpaRepository<ExamQuestion, Integer> {
+    List<ExamQuestion> findByExamId(Integer examId);
 }

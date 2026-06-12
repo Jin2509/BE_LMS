@@ -23,22 +23,22 @@ public class ExamController {
     }
 
     @GetMapping("/{id}")
-    public ApiResponse<ExamDto> getExamById(@PathVariable Long id) {
+    public ApiResponse<ExamDto> getExamById(@PathVariable Integer id) {
         return ApiResponse.success(examService.getExamById(id));
     }
 
     @GetMapping("/course/{courseId}")
-    public ApiResponse<List<ExamDto>> getExamsByCourseId(@PathVariable Long courseId) {
+    public ApiResponse<List<ExamDto>> getExamsByCourseId(@PathVariable Integer courseId) {
         return ApiResponse.success(examService.getExamsByCourseId(courseId));
     }
 
     @PutMapping("/{id}")
-    public ApiResponse<ExamDto> updateExam(@PathVariable Long id, @Valid @RequestBody CreateExamRequest request) {
+    public ApiResponse<ExamDto> updateExam(@PathVariable Integer id, @Valid @RequestBody CreateExamRequest request) {
         return ApiResponse.success(examService.updateExam(id, request));
     }
 
     @DeleteMapping("/{id}")
-    public ApiResponse<Void> deleteExam(@PathVariable Long id) {
+    public ApiResponse<Void> deleteExam(@PathVariable Integer id) {
         examService.deleteExam(id);
         return ApiResponse.success(null);
     }

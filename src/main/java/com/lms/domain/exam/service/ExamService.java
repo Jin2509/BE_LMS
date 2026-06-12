@@ -7,8 +7,8 @@ import java.util.List;
 
 public interface ExamService {
     ExamDto createExam(CreateExamRequest request);
-    ExamDto getExamById(Long id);
-    List<ExamDto> getExamsByCourseId(Long courseId);
-    ExamDto updateExam(Long id, CreateExamRequest request);
-    void deleteExam(Long id);
+    ExamDto getExamById(Integer id);
+    List<ExamDto> getExamsByCourseId(Integer courseId);
+    ExamDto updateExam(Integer id, CreateExamRequest request);
+    void deleteExam(Integer id);
 }
