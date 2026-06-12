@@ -1,0 +1,96 @@
+package com.lms.domain.exam.service;
+
+import com.lms.common.exception.ResourceNotFoundException;
+import com.lms.domain.course.entity.Course;
+import com.lms.domain.course.repository.CourseRepository;
+import com.lms.domain.exam.dto.CreateExamRequest;
+import com.lms.domain.exam.dto.ExamDto;
+import com.lms.domain.exam.entity.Exam;
+import com.lms.domain.exam.repository.ExamRepository;
+import lombok.RequiredArgsConstructor;
+import org.modelmapper.ModelMapper;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.math.BigDecimal;
+import java.util.List;
+import java.util.stream.Collectors;
+
+@Service
+@RequiredArgsConstructor
+public class ExamServiceImpl implements ExamService {
+
+    private final ExamRepository examRepository;
+    private final CourseRepository courseRepository;
+    private final ModelMapper modelMapper;
+
+    @Override
+    @Transactional
+    public ExamDto createExam(CreateExamRequest request) {
+        Course course = courseRepository.findById(request.getCourseId())
+                .orElseThrow(() -> new ResourceNotFoundException("Course not found"));
+
+        Exam exam = new Exam();
+        exam.setCourse(course);
+        exam.setName(request.getName());
+        exam.setDescription(request.getDescription());
+        exam.setDate(request.getDate());
+        exam.setDuration(request.getDuration());
+        exam.setTotalPoints(request.getTotalPoints() != null ? request.getTotalPoints() : BigDecimal.valueOf(10.00));
+        exam.setStatus("upcoming");
+
+        exam = examRepository.save(exam);
+        return toDto(exam);
+    }
+
+    @Override
+    public ExamDto getExamById(Long id) {
+        Exam exam = examRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("Exam not found"));
+        return toDto(exam);
+    }
+
+    @Override
+    public List<ExamDto> getExamsByCourseId(Long courseId) {
+        return examRepository.findByCourseId(courseId).stream()
+                .map(this::toDto)
+                .collect(Collectors.toList());
+    }
+
+    @Override
+    @Transactional
+    public ExamDto updateExam(Long id, CreateExamRequest request) {
+        Exam exam = examRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("Exam not found"));
+
+        if (!exam.getCourse().getId().equals(request.getCourseId())) {
+            Course newCourse = courseRepository.findById(request.getCourseId())
+                    .orElseThrow(() -> new ResourceNotFoundException("Course not found"));
+            exam.setCourse(newCourse);
+        }
+
+        exam.setName(request.getName());
+        exam.setDescription(request.getDescription());
+        exam.setDate(request.getDate());
+        exam.setDuration(request.getDuration());
+        exam.setTotalPoints(request.getTotalPoints() != null ? request.getTotalPoints() : exam.getTotalPoints());
+
+        exam = examRepository.save(exam);
+        return toDto(exam);
+    }
+
+    @Override
+    @Transactional
+    public void deleteExam(Long id) {
+        if (!examRepository.existsById(id)) {
+            throw new ResourceNotFoundException("Exam not found");
+        }
+        examRepository.deleteById(id);
+    }
+
+    private ExamDto toDto(Exam exam) {
+        ExamDto dto = modelMapper.map(exam, ExamDto.class);
+        dto.setCourseId(exam.getCourse().getId());
+        return dto;
+    }
+}

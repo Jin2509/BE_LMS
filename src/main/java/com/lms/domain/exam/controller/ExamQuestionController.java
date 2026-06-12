@@ -1,0 +1,45 @@
+package com.lms.domain.exam.controller;
+
+import com.lms.common.dto.ApiResponse;
+import com.lms.domain.exam.dto.CreateExamQuestionRequest;
+import com.lms.domain.exam.dto.ExamQuestionDto;
+import com.lms.domain.exam.service.ExamQuestionService;
+import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/exam-questions")
+@RequiredArgsConstructor
+public class ExamQuestionController {
+
+    private final ExamQuestionService examQuestionService;
+
+    @PostMapping
+    public ApiResponse<ExamQuestionDto> createExamQuestion(@Valid @RequestBody CreateExamQuestionRequest request) {
+        return ApiResponse.success(examQuestionService.createExamQuestion(request));
+    }
+
+    @GetMapping("/{id}")
+    public ApiResponse<ExamQuestionDto> getExamQuestionById(@PathVariable Long id) {
+        return ApiResponse.success(examQuestionService.getExamQuestionById(id));
+    }
+
+    @GetMapping("/exam/{examId}")
+    public ApiResponse<List<ExamQuestionDto>> getExamQuestionsByExamId(@PathVariable Long examId) {
+        return ApiResponse.success(examQuestionService.getExamQuestionsByExamId(examId));
+    }
+
+    @PutMapping("/{id}")
+    public ApiResponse<ExamQuestionDto> updateExamQuestion(@PathVariable Long id, @Valid @RequestBody CreateExamQuestionRequest request) {
+        return ApiResponse.success(examQuestionService.updateExamQuestion(id, request));
+    }
+
+    @DeleteMapping("/{id}")
+    public ApiResponse<Void> deleteExamQuestion(@PathVariable Long id) {
+        examQuestionService.deleteExamQuestion(id);
+        return ApiResponse.success(null);
+    }
+}

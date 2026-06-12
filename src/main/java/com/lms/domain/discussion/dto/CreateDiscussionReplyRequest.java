@@ -1,0 +1,19 @@
+package com.lms.domain.discussion.dto;
+
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+public class CreateDiscussionReplyRequest {
+    @NotNull
+    private Long discussionId;
+    @NotBlank
+    private String content;
+}

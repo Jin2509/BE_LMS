@@ -1,0 +1,25 @@
+package com.lms.domain.exam.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+public class ExamDto {
+    private Long id;
+    private Long courseId;
+    private String name;
+    private String description;
+    private LocalDateTime date;
+    private Integer duration;
+    private BigDecimal totalPoints;
+    private String status;
+    private LocalDateTime createdAt;
+}

@@ -1,0 +1,88 @@
+package com.lms.domain.course.service;
+
+import com.lms.common.exception.ResourceNotFoundException;
+import com.lms.domain.course.dto.CourseChapterDto;
+import com.lms.domain.course.dto.CreateCourseChapterRequest;
+import com.lms.domain.course.entity.Course;
+import com.lms.domain.course.entity.CourseChapter;
+import com.lms.domain.course.repository.CourseChapterRepository;
+import com.lms.domain.course.repository.CourseRepository;
+import lombok.RequiredArgsConstructor;
+import org.modelmapper.ModelMapper;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.util.List;
+import java.util.stream.Collectors;
+
+@Service
+@RequiredArgsConstructor
+public class CourseChapterServiceImpl implements CourseChapterService {
+
+    private final CourseChapterRepository courseChapterRepository;
+    private final CourseRepository courseRepository;
+    private final ModelMapper modelMapper;
+
+    @Override
+    @Transactional
+    public CourseChapterDto createCourseChapter(CreateCourseChapterRequest request) {
+        Course course = courseRepository.findById(request.getCourseId())
+                .orElseThrow(() -> new ResourceNotFoundException("Course not found"));
+
+        CourseChapter chapter = new CourseChapter();
+        chapter.setCourse(course);
+        chapter.setName(request.getName());
+        chapter.setSortOrder(request.getSortOrder() != null ? request.getSortOrder() : 0);
+
+        chapter = courseChapterRepository.save(chapter);
+        return toDto(chapter);
+    }
+
+    @Override
+    public CourseChapterDto getCourseChapterById(Long id) {
+        CourseChapter chapter = courseChapterRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("Course chapter not found"));
+        return toDto(chapter);
+    }
+
+    @Override
+    public List<CourseChapterDto> getCourseChaptersByCourseId(Long courseId) {
+        return courseChapterRepository.findByCourseId(courseId).stream()
+                .map(this::toDto)
+                .collect(Collectors.toList());
+    }
+
+    @Override
+    @Transactional
+    public CourseChapterDto updateCourseChapter(Long id, CreateCourseChapterRequest request) {
+        CourseChapter chapter = courseChapterRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("Course chapter not found"));
+
+        if (!chapter.getCourse().getId().equals(request.getCourseId())) {
+            Course newCourse = courseRepository.findById(request.getCourseId())
+                    .orElseThrow(() -> new ResourceNotFoundException("Course not found"));
+            chapter.setCourse(newCourse);
+        }
+
+        chapter.setName(request.getName());
+        chapter.setSortOrder(request.getSortOrder() != null ? request.getSortOrder() : chapter.getSortOrder());
+
+        chapter = courseChapterRepository.save(chapter);
+        return toDto(chapter);
+    }
+
+    @Override
+    @Transactional
+    public void deleteCourseChapter(Long id) {
+        if (!courseChapterRepository.existsById(id)) {
+            throw new ResourceNotFoundException("Course chapter not found");
+        }
+        courseChapterRepository.deleteById(id);
+    }
+
+    private CourseChapterDto toDto(CourseChapter chapter) {
+        CourseChapterDto dto = modelMapper.map(chapter, CourseChapterDto.class);
+        dto.setCourseId(chapter.getCourse().getId());
+        return dto;
+    }
+}

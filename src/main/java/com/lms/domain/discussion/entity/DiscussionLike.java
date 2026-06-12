@@ -1,0 +1,25 @@
+package com.lms.domain.discussion.entity;
+
+import com.lms.domain.user.entity.User;
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Entity
+@Table(name = "discussion_likes")
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+public class DiscussionLike {
+
+    @EmbeddedId
+    private DiscussionLikeId id;
+
+    @ManyToOne(fetch = FetchType.LAZY)
+    @MapsId("userId")
+    @JoinColumn(name = "user_id")
+    private User user;
+}

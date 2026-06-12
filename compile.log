@@ -1,0 +1,1741 @@
+Apache Maven 3.9.15 (98b2cdbfdb5f1ac8781f537ea9acccaed7922349)
+Maven home: /opt/homebrew/Cellar/maven/3.9.15/libexec
+Java version: 25.0.2, vendor: Homebrew, runtime: /opt/homebrew/Cellar/openjdk/25.0.2/libexec/openjdk.jdk/Contents/Home
+Default locale: vi_VN, platform encoding: UTF-8
+OS name: "mac os x", version: "26.5", arch: "aarch64", family: "mac"
+[DEBUG] Created new class realm maven.api
+[DEBUG] Importing foreign packages into class realm maven.api
+[DEBUG]   Imported: javax.annotation.* < plexus.core
+[DEBUG]   Imported: javax.annotation.security.* < plexus.core
+[DEBUG]   Imported: javax.inject.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.artifact < plexus.core
+[DEBUG]   Imported: org.apache.maven.classrealm < plexus.core
+[DEBUG]   Imported: org.apache.maven.cli < plexus.core
+[DEBUG]   Imported: org.apache.maven.configuration < plexus.core
+[DEBUG]   Imported: org.apache.maven.exception < plexus.core
+[DEBUG]   Imported: org.apache.maven.execution < plexus.core
+[DEBUG]   Imported: org.apache.maven.execution.scope < plexus.core
+[DEBUG]   Imported: org.apache.maven.graph < plexus.core
+[DEBUG]   Imported: org.apache.maven.lifecycle < plexus.core
+[DEBUG]   Imported: org.apache.maven.model < plexus.core
+[DEBUG]   Imported: org.apache.maven.monitor < plexus.core
+[DEBUG]   Imported: org.apache.maven.plugin < plexus.core
+[DEBUG]   Imported: org.apache.maven.profiles < plexus.core
+[DEBUG]   Imported: org.apache.maven.project < plexus.core
+[DEBUG]   Imported: org.apache.maven.reporting < plexus.core
+[DEBUG]   Imported: org.apache.maven.repository < plexus.core
+[DEBUG]   Imported: org.apache.maven.rtinfo < plexus.core
+[DEBUG]   Imported: org.apache.maven.settings < plexus.core
+[DEBUG]   Imported: org.apache.maven.toolchain < plexus.core
+[DEBUG]   Imported: org.apache.maven.usability < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.authentication < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.authorization < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.events < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.observers < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.proxy < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.repository < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.resource < plexus.core
+[DEBUG]   Imported: org.codehaus.classworlds < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.* < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.classworlds < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.component < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.configuration < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.container < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.context < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.lifecycle < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.logging < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.personality < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.Xpp3Dom < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlPullParser < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlPullParserException < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlSerializer < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.* < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.artifact < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.collection < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.deployment < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.graph < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.impl < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.installation < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.internal.impl < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.metadata < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.repository < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.resolution < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.spi < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.transfer < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.util < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.version < plexus.core
+[DEBUG]   Imported: org.fusesource.jansi.* < plexus.core
+[DEBUG]   Imported: org.slf4j.* < plexus.core
+[DEBUG]   Imported: org.slf4j.event.* < plexus.core
+[DEBUG]   Imported: org.slf4j.helpers.* < plexus.core
+[DEBUG]   Imported: org.slf4j.spi.* < plexus.core
+[DEBUG] Populating class realm maven.api
+[DEBUG] Created adapter factory; available factories [file-lock, rwlock-local, semaphore-local, noop]; available name mappers [discriminating, file-gaecv, file-gav, file-hgaecv, file-hgav, file-static, gaecv, gav, static]
+[INFO] Error stacktraces are turned on.
+[DEBUG] Message scheme: color
+[DEBUG] Message styles: debug info warning error success failure strong mojo project
+[DEBUG] Reading global settings from /opt/homebrew/Cellar/maven/3.9.15/libexec/conf/settings.xml
+[DEBUG] Reading user settings from /Users/maiphutan/.m2/settings.xml
+[DEBUG] Reading global toolchains from /opt/homebrew/Cellar/maven/3.9.15/libexec/conf/toolchains.xml
+[DEBUG] Reading user toolchains from /Users/maiphutan/.m2/toolchains.xml
+[DEBUG] Using local repository at /Users/maiphutan/.m2/repository
+[DEBUG] Using manager EnhancedLocalRepositoryManager with priority 10.0 for /Users/maiphutan/.m2/repository
+[INFO] Scanning for projects...
+[DEBUG] Creating adapter using nameMapper 'gaecv' and factory 'rwlock-local'
+[DEBUG] Extension realms for project com.lms:lms-be:jar:0.0.1-SNAPSHOT: (none)
+[DEBUG] Looking up lifecycle mappings for packaging jar from ClassRealm[plexus.core, parent: null]
+[DEBUG] Extension realms for project org.springframework.boot:spring-boot-starter-parent:pom:3.5.15: (none)
+[DEBUG] Looking up lifecycle mappings for packaging pom from ClassRealm[plexus.core, parent: null]
+[DEBUG] Extension realms for project org.springframework.boot:spring-boot-dependencies:pom:3.5.15: (none)
+[DEBUG] Looking up lifecycle mappings for packaging pom from ClassRealm[plexus.core, parent: null]
+[DEBUG] === REACTOR BUILD PLAN ================================================
+[DEBUG] Project: com.lms:lms-be:jar:0.0.1-SNAPSHOT
+[DEBUG] Tasks:   [compile]
+[DEBUG] Style:   Regular
+[DEBUG] =======================================================================
+[INFO] 
+[INFO] ---------------------------< com.lms:lms-be >---------------------------
+[INFO] Building lms-be 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] === PROJECT BUILD PLAN ================================================
+[DEBUG] Project:       com.lms:lms-be:0.0.1-SNAPSHOT
+[DEBUG] Dependencies (collect): []
+[DEBUG] Dependencies (resolve): [compile]
+[DEBUG] Repositories (dependencies): [central (https://repo.maven.apache.org/maven2, default, releases)]
+[DEBUG] Repositories (plugins)     : [central (https://repo.maven.apache.org/maven2, default, releases)]
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-resources-plugin:3.3.1:resources (default-resources)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <addDefaultExcludes default-value="true"/>
+  <buildFilters default-value="${project.build.filters}"/>
+  <delimiters>
+    <delimiter>@</delimiter>
+  </delimiters>
+  <encoding default-value="${project.build.sourceEncoding}"/>
+  <escapeWindowsPaths default-value="true"/>
+  <fileNameFiltering default-value="false"/>
+  <includeEmptyDirs default-value="false"/>
+  <outputDirectory default-value="${project.build.outputDirectory}"/>
+  <overwrite default-value="false"/>
+  <project default-value="${project}"/>
+  <propertiesEncoding>UTF-8</propertiesEncoding>
+  <resources default-value="${project.resources}"/>
+  <session default-value="${session}"/>
+  <skip default-value="false">${maven.resources.skip}</skip>
+  <supportMultiLineFiltering default-value="false"/>
+  <useBuildFilters default-value="true"/>
+  <useDefaultDelimiters default-value="true">false</useDefaultDelimiters>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-compiler-plugin:3.14.1:compile (default-compile)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <annotationProcessorPaths>
+    <path>
+      <groupId>org.projectlombok</groupId>
+      <artifactId>lombok</artifactId>
+    </path>
+  </annotationProcessorPaths>
+  <annotationProcessorPathsUseDepMgmt default-value="false"/>
+  <basedir default-value="${basedir}"/>
+  <buildDirectory default-value="${project.build.directory}"/>
+  <compilePath default-value="${project.compileClasspathElements}"/>
+  <compileSourceRoots default-value="${project.compileSourceRoots}"/>
+  <compilerId default-value="javac">${maven.compiler.compilerId}</compilerId>
+  <compilerReuseStrategy default-value="${reuseCreated}">${maven.compiler.compilerReuseStrategy}</compilerReuseStrategy>
+  <compilerVersion>${maven.compiler.compilerVersion}</compilerVersion>
+  <createMissingPackageInfoClass default-value="true">${maven.compiler.createMissingPackageInfoClass}</createMissingPackageInfoClass>
+  <debug default-value="true">${maven.compiler.debug}</debug>
+  <debugFileName default-value="javac"/>
+  <debuglevel>${maven.compiler.debuglevel}</debuglevel>
+  <enablePreview default-value="false">${maven.compiler.enablePreview}</enablePreview>
+  <encoding default-value="${project.build.sourceEncoding}">${encoding}</encoding>
+  <executable>${maven.compiler.executable}</executable>
+  <failOnError default-value="true">${maven.compiler.failOnError}</failOnError>
+  <failOnWarning default-value="false">${maven.compiler.failOnWarning}</failOnWarning>
+  <fileExtensions default-value="class,jar"/>
+  <forceJavacCompilerUse default-value="false">${maven.compiler.forceJavacCompilerUse}</forceJavacCompilerUse>
+  <forceLegacyJavacApi default-value="false">${maven.compiler.forceLegacyJavacApi}</forceLegacyJavacApi>
+  <fork default-value="false">${maven.compiler.fork}</fork>
+  <generatedSourcesDirectory default-value="${project.build.directory}/generated-sources/annotations"/>
+  <implicit>${maven.compiler.implicit}</implicit>
+  <maxmem>${maven.compiler.maxmem}</maxmem>
+  <meminitial>${maven.compiler.meminitial}</meminitial>
+  <moduleVersion default-value="${project.version}">${maven.compiler.moduleVersion}</moduleVersion>
+  <mojoExecution default-value="${mojoExecution}"/>
+  <optimize default-value="false">${maven.compiler.optimize}</optimize>
+  <outputDirectory default-value="${project.build.outputDirectory}">${maven.compiler.outputDirectory}</outputDirectory>
+  <outputTimestamp default-value="${project.build.outputTimestamp}"/>
+  <parameters default-value="false">true</parameters>
+  <proc>${maven.compiler.proc}</proc>
+  <project default-value="${project}"/>
+  <projectArtifact default-value="${project.artifact}"/>
+  <release>${maven.compiler.release}</release>
+  <session default-value="${session}"/>
+  <showCompilationChanges default-value="false">${maven.compiler.showCompilationChanges}</showCompilationChanges>
+  <showDeprecation default-value="false">${maven.compiler.showDeprecation}</showDeprecation>
+  <showWarnings default-value="true">${maven.compiler.showWarnings}</showWarnings>
+  <skipMain>${maven.main.skip}</skipMain>
+  <skipMultiThreadWarning default-value="false">${maven.compiler.skipMultiThreadWarning}</skipMultiThreadWarning>
+  <source default-value="1.8">25</source>
+  <staleMillis default-value="0">${lastModGranularityMs}</staleMillis>
+  <target default-value="1.8">25</target>
+  <useIncrementalCompilation default-value="true">${maven.compiler.useIncrementalCompilation}</useIncrementalCompilation>
+  <useModuleVersion default-value="true">${maven.compiler.useModuleVersion}</useModuleVersion>
+  <verbose default-value="false">${maven.compiler.verbose}</verbose>
+</configuration>
+[DEBUG] =======================================================================
+[DEBUG] Using mirror maven-default-http-blocker (http://0.0.0.0/) for vaadin-snapshots (http://oss.sonatype.org/content/repositories/vaadin-snapshots/).
+[DEBUG] Using mirror maven-default-http-blocker (http://0.0.0.0/) for vaadin-releases (http://oss.sonatype.org/content/repositories/vaadin-releases/).
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=664792, ConflictMarker.markTime=226000, ConflictMarker.nodeCount=296, ConflictIdSorter.graphTime=371292, ConflictIdSorter.topsortTime=154291, ConflictIdSorter.conflictIdCount=115, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=8170666, ConflictResolver.conflictItemCount=240, DfDependencyCollector.collectTime=584448792, DfDependencyCollector.transformTime=10385916}
+[DEBUG] com.lms:lms-be:jar:0.0.1-SNAPSHOT
+[DEBUG]    org.springframework.boot:spring-boot-starter-web:jar:3.5.15:compile
+[DEBUG]       org.springframework.boot:spring-boot-starter:jar:3.5.15:compile (version managed from 3.5.15)
+[DEBUG]          org.springframework.boot:spring-boot-starter-logging:jar:3.5.15:compile (version managed from 3.5.15)
+[DEBUG]             ch.qos.logback:logback-classic:jar:1.5.34:compile (version managed from 1.5.34)
+[DEBUG]                ch.qos.logback:logback-core:jar:1.5.34:compile (version managed from 1.5.34)
+[DEBUG]             org.apache.logging.log4j:log4j-to-slf4j:jar:2.24.3:compile (version managed from 2.24.3)
+[DEBUG]                org.apache.logging.log4j:log4j-api:jar:2.24.3:compile (version managed from 2.24.3)
+[DEBUG]             org.slf4j:jul-to-slf4j:jar:2.0.18:compile (version managed from 2.0.18)
+[DEBUG]          jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile (version managed from 2.1.1)
+[DEBUG]          org.yaml:snakeyaml:jar:2.4:compile (version managed from 2.4)
+[DEBUG]       org.springframework.boot:spring-boot-starter-json:jar:3.5.15:compile (version managed from 3.5.15)
+[DEBUG]          com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.21.4:compile (version managed from 2.21.4)
+[DEBUG]          com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.21.4:compile (version managed from 2.21.4)
+[DEBUG]          com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.21.4:compile (version managed from 2.21.4)
+[DEBUG]       org.springframework.boot:spring-boot-starter-tomcat:jar:3.5.15:compile (version managed from 3.5.15)
+[DEBUG]          org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.55:compile (version managed from 10.1.55)
+[DEBUG]          org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.55:compile (version managed from 10.1.55)
+[DEBUG]       org.springframework:spring-web:jar:6.2.19:compile (version managed from 6.2.19)
+[DEBUG]          org.springframework:spring-beans:jar:6.2.19:compile (version managed from 6.2.19)
+[DEBUG]          io.micrometer:micrometer-observation:jar:1.15.12:compile (version managed from 1.15.12)
+[DEBUG]             io.micrometer:micrometer-commons:jar:1.15.12:compile (version managed from 1.15.12)
+[DEBUG]       org.springframework:spring-webmvc:jar:6.2.19:compile (version managed from 6.2.19)
+[DEBUG]          org.springframework:spring-context:jar:6.2.19:compile (version managed from 6.2.19)
+[DEBUG]          org.springframework:spring-expression:jar:6.2.19:compile (version managed from 6.2.19)
+[DEBUG]    org.springframework.boot:spring-boot-starter-security:jar:3.5.15:compile
+[DEBUG]       org.springframework:spring-aop:jar:6.2.19:compile (version managed from 6.2.19)
+[DEBUG]       org.springframework.security:spring-security-config:jar:6.5.11:compile (version managed from 6.5.11)
+[DEBUG]       org.springframework.security:spring-security-web:jar:6.5.11:compile (version managed from 6.5.11)
+[DEBUG]    io.jsonwebtoken:jjwt-api:jar:0.12.6:compile
+[DEBUG]    io.jsonwebtoken:jjwt-impl:jar:0.12.6:runtime
+[DEBUG]    io.jsonwebtoken:jjwt-jackson:jar:0.12.6:runtime
+[DEBUG]       com.fasterxml.jackson.core:jackson-databind:jar:2.21.4:compile (version managed from 2.12.7.1)
+[DEBUG]          com.fasterxml.jackson.core:jackson-annotations:jar:2.21:compile (version managed from 2.21)
+[DEBUG]          com.fasterxml.jackson.core:jackson-core:jar:2.21.4:compile (version managed from 2.21.4)
+[DEBUG]    org.springframework.boot:spring-boot-starter-data-jpa:jar:3.5.15:compile
+[DEBUG]       org.springframework.boot:spring-boot-starter-jdbc:jar:3.5.15:compile (version managed from 3.5.15)
+[DEBUG]          com.zaxxer:HikariCP:jar:6.3.3:compile (version managed from 6.3.3)
+[DEBUG]          org.springframework:spring-jdbc:jar:6.2.19:compile (version managed from 6.2.19)
+[DEBUG]       org.hibernate.orm:hibernate-core:jar:6.6.53.Final:compile (version managed from 6.6.53.Final)
+[DEBUG]          jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile (version managed from 3.1.0)
+[DEBUG]          jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile (version managed from 2.0.1)
+[DEBUG]          org.jboss.logging:jboss-logging:jar:3.6.3.Final:compile (version managed from 3.5.0.Final)
+[DEBUG]          org.hibernate.common:hibernate-commons-annotations:jar:7.0.3.Final:runtime
+[DEBUG]          io.smallrye:jandex:jar:3.2.0:runtime
+[DEBUG]          com.fasterxml:classmate:jar:1.7.3:compile (version managed from 1.5.1)
+[DEBUG]          net.bytebuddy:byte-buddy:jar:1.17.8:runtime (version managed from 1.17.8)
+[DEBUG]          org.glassfish.jaxb:jaxb-runtime:jar:4.0.9:runtime (version managed from 4.0.2)
+[DEBUG]             org.glassfish.jaxb:jaxb-core:jar:4.0.9:runtime (version managed from 4.0.9)
+[DEBUG]                org.eclipse.angus:angus-activation:jar:2.0.3:runtime (version managed from 2.0.3)
+[DEBUG]                org.glassfish.jaxb:txw2:jar:4.0.9:runtime (version managed from 4.0.9)
+[DEBUG]                com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime (version managed from 4.1.2)
+[DEBUG]          jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime (version managed from 2.0.1)
+[DEBUG]          org.antlr:antlr4-runtime:jar:4.13.2:compile
+[DEBUG]       org.springframework.data:spring-data-jpa:jar:3.5.12:compile (version managed from 3.5.12)
+[DEBUG]          org.springframework.data:spring-data-commons:jar:3.5.12:compile (version managed from 3.5.12)
+[DEBUG]          org.springframework:spring-orm:jar:6.2.19:compile (version managed from 6.2.19)
+[DEBUG]          org.springframework:spring-tx:jar:6.2.19:compile (version managed from 6.2.19)
+[DEBUG]          org.slf4j:slf4j-api:jar:2.0.18:compile (version managed from 2.0.18)
+[DEBUG]       org.springframework:spring-aspects:jar:6.2.19:compile (version managed from 6.2.19)
+[DEBUG]          org.aspectj:aspectjweaver:jar:1.9.25.1:compile (version managed from 1.9.22.1)
+[DEBUG]    com.mysql:mysql-connector-j:jar:9.7.0:runtime (exclusions managed from [com.google.protobuf:protobuf-java:*:*])
+[DEBUG]    com.microsoft.sqlserver:mssql-jdbc:jar:12.10.2.jre11:runtime
+[DEBUG]    org.springframework.boot:spring-boot-starter-validation:jar:3.5.15:compile
+[DEBUG]       org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.55:compile (version managed from 10.1.55)
+[DEBUG]       org.hibernate.validator:hibernate-validator:jar:8.0.3.Final:compile (version managed from 8.0.3.Final)
+[DEBUG]          jakarta.validation:jakarta.validation-api:jar:3.0.2:compile (version managed from 3.0.2)
+[DEBUG]    org.springdoc:springdoc-openapi-starter-webmvc-ui:jar:2.8.8:compile
+[DEBUG]       org.springdoc:springdoc-openapi-starter-webmvc-api:jar:2.8.8:compile
+[DEBUG]          org.springdoc:springdoc-openapi-starter-common:jar:2.8.8:compile
+[DEBUG]             io.swagger.core.v3:swagger-core-jakarta:jar:2.2.30:compile
+[DEBUG]                org.apache.commons:commons-lang3:jar:3.17.0:compile (version managed from 3.17.0)
+[DEBUG]                io.swagger.core.v3:swagger-annotations-jakarta:jar:2.2.30:compile
+[DEBUG]                io.swagger.core.v3:swagger-models-jakarta:jar:2.2.30:compile
+[DEBUG]                com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:jar:2.21.4:compile (version managed from 2.18.2)
+[DEBUG]       org.webjars:swagger-ui:jar:5.21.0:compile
+[DEBUG]       org.webjars:webjars-locator-lite:jar:1.1.3:compile (version managed from 1.0.1)
+[DEBUG]          org.jspecify:jspecify:jar:1.0.0:compile (version managed from 1.0.0)
+[DEBUG]    org.modelmapper:modelmapper:jar:3.2.1:compile
+[DEBUG]    org.projectlombok:lombok:jar:1.18.46:compile (optional)
+[DEBUG]    org.springframework.boot:spring-boot-devtools:jar:3.5.15:runtime (optional)
+[DEBUG]       org.springframework.boot:spring-boot:jar:3.5.15:compile (version managed from 3.5.15)
+[DEBUG]       org.springframework.boot:spring-boot-autoconfigure:jar:3.5.15:compile (version managed from 3.5.15)
+[DEBUG]    org.springframework.boot:spring-boot-starter-test:jar:3.5.15:test
+[DEBUG]       org.springframework.boot:spring-boot-test:jar:3.5.15:test (version managed from 3.5.15)
+[DEBUG]       org.springframework.boot:spring-boot-test-autoconfigure:jar:3.5.15:test (version managed from 3.5.15)
+[DEBUG]       com.jayway.jsonpath:json-path:jar:2.9.0:test (version managed from 2.9.0)
+[DEBUG]       jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.5:compile (version managed from 4.0.5)
+[DEBUG]          jakarta.activation:jakarta.activation-api:jar:2.1.4:compile (version managed from 2.1.4)
+[DEBUG]       net.minidev:json-smart:jar:2.5.2:test (version managed from 2.5.2)
+[DEBUG]          net.minidev:accessors-smart:jar:2.5.2:test
+[DEBUG]             org.ow2.asm:asm:jar:9.7.1:test
+[DEBUG]       org.assertj:assertj-core:jar:3.27.7:test (version managed from 3.27.7)
+[DEBUG]       org.awaitility:awaitility:jar:4.2.2:test (version managed from 4.2.2)
+[DEBUG]       org.hamcrest:hamcrest:jar:3.0:test (version managed from 3.0)
+[DEBUG]       org.junit.jupiter:junit-jupiter:jar:5.12.2:test (version managed from 5.12.2)
+[DEBUG]          org.junit.jupiter:junit-jupiter-api:jar:5.12.2:test (version managed from 5.12.2)
+[DEBUG]             org.opentest4j:opentest4j:jar:1.3.0:test
+[DEBUG]             org.junit.platform:junit-platform-commons:jar:1.12.2:test (version managed from 1.12.2)
+[DEBUG]             org.apiguardian:apiguardian-api:jar:1.1.2:test
+[DEBUG]          org.junit.jupiter:junit-jupiter-params:jar:5.12.2:test (version managed from 5.12.2)
+[DEBUG]          org.junit.jupiter:junit-jupiter-engine:jar:5.12.2:test (version managed from 5.12.2)
+[DEBUG]             org.junit.platform:junit-platform-engine:jar:1.12.2:test (version managed from 1.12.2)
+[DEBUG]       org.mockito:mockito-core:jar:5.17.0:test (version managed from 5.17.0)
+[DEBUG]          net.bytebuddy:byte-buddy-agent:jar:1.17.8:test (version managed from 1.15.11)
+[DEBUG]          org.objenesis:objenesis:jar:3.3:test
+[DEBUG]       org.mockito:mockito-junit-jupiter:jar:5.17.0:test (version managed from 5.17.0)
+[DEBUG]       org.skyscreamer:jsonassert:jar:1.5.3:test (version managed from 1.5.3)
+[DEBUG]          com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[DEBUG]       org.springframework:spring-core:jar:6.2.19:compile (version managed from 6.2.19)
+[DEBUG]          org.springframework:spring-jcl:jar:6.2.19:compile (version managed from 6.2.19)
+[DEBUG]       org.springframework:spring-test:jar:6.2.19:test (version managed from 6.2.19)
+[DEBUG]       org.xmlunit:xmlunit-core:jar:2.10.4:test (version managed from 2.10.4)
+[DEBUG]    org.springframework.security:spring-security-test:jar:6.5.11:test
+[DEBUG]       org.springframework.security:spring-security-core:jar:6.5.11:compile (version managed from 6.5.11)
+[DEBUG]          org.springframework.security:spring-security-crypto:jar:6.5.11:compile (version managed from 6.5.11)
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ lms-be ---
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=106459, ConflictMarker.markTime=28458, ConflictMarker.nodeCount=13, ConflictIdSorter.graphTime=38833, ConflictIdSorter.topsortTime=7292, ConflictIdSorter.conflictIdCount=9, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=139250, ConflictResolver.conflictItemCount=13, DfDependencyCollector.collectTime=40262667, DfDependencyCollector.transformTime=331083}
+[DEBUG] org.apache.maven.plugins:maven-resources-plugin:jar:3.3.1
+[DEBUG]    org.codehaus.plexus:plexus-interpolation:jar:1.26:runtime
+[DEBUG]    org.codehaus.plexus:plexus-utils:jar:3.5.1:compile
+[DEBUG]    org.apache.maven.shared:maven-filtering:jar:3.3.1:compile
+[DEBUG]       javax.inject:javax.inject:jar:1:compile
+[DEBUG]       org.slf4j:slf4j-api:jar:1.7.36:compile
+[DEBUG]       org.sonatype.plexus:plexus-build-api:jar:0.0.7:compile
+[DEBUG]    commons-io:commons-io:jar:2.11.0:compile
+[DEBUG]    org.apache.commons:commons-lang3:jar:3.12.0:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[DEBUG]   Included: org.apache.maven.plugins:maven-resources-plugin:jar:3.3.1
+[DEBUG]   Included: org.codehaus.plexus:plexus-interpolation:jar:1.26
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:3.5.1
+[DEBUG]   Included: org.apache.maven.shared:maven-filtering:jar:3.3.1
+[DEBUG]   Included: org.sonatype.plexus:plexus-build-api:jar:0.0.7
+[DEBUG]   Included: commons-io:commons-io:jar:2.11.0
+[DEBUG]   Included: org.apache.commons:commons-lang3:jar:3.12.0
+[DEBUG] Loading mojo org.apache.maven.plugins:maven-resources-plugin:3.3.1:resources from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@5bc2b487]
+[DEBUG] Configuring mojo execution 'org.apache.maven.plugins:maven-resources-plugin:3.3.1:resources:default-resources' with basic configurator -->
+[DEBUG]   (f) addDefaultExcludes = true
+[DEBUG]   (f) buildFilters = []
+[DEBUG]   (s) delimiters = [@]
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) escapeWindowsPaths = true
+[DEBUG]   (f) fileNameFiltering = false
+[DEBUG]   (s) includeEmptyDirs = false
+[DEBUG]   (s) outputDirectory = /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/target/classes
+[DEBUG]   (s) overwrite = false
+[DEBUG]   (f) project = MavenProject: com.lms:lms-be:0.0.1-SNAPSHOT @ /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/pom.xml
+[DEBUG]   (f) propertiesEncoding = UTF-8
+[DEBUG]   (s) resources = [Resource {targetPath: null, filtering: true, FileSet {directory: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/resources, PatternSet [includes: {**/application*.yml, **/application*.yaml, **/application*.properties}, excludes: {}]}}, Resource {targetPath: null, filtering: false, FileSet {directory: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/resources, PatternSet [includes: {}, excludes: {**/application*.yml, **/application*.yaml, **/application*.properties}]}}]
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@26586b74
+[DEBUG]   (f) skip = false
+[DEBUG]   (f) supportMultiLineFiltering = false
+[DEBUG]   (f) useBuildFilters = true
+[DEBUG]   (s) useDefaultDelimiters = false
+[DEBUG] -- end configuration --
+[DEBUG] properties used:
+[DEBUG] activemq.version: 6.1.8
+[DEBUG] angus-mail.version: 2.0.5
+[DEBUG] apple.awt.application.name: Launcher
+[DEBUG] artemis.version: 2.40.0
+[DEBUG] aspectj.version: 1.9.25.1
+[DEBUG] assertj.version: 3.27.7
+[DEBUG] awaitility.version: 4.2.2
+[DEBUG] brave.version: 6.1.0
+[DEBUG] build-helper-maven-plugin.version: 3.6.1
+[DEBUG] byte-buddy.version: 1.17.8
+[DEBUG] cache2k.version: 2.6.1.Final
+[DEBUG] caffeine.version: 3.2.4
+[DEBUG] cassandra-driver.version: 4.19.3
+[DEBUG] classmate.version: 1.7.3
+[DEBUG] classworlds.conf: /opt/homebrew/Cellar/maven/3.9.15/libexec/bin/m2.conf
+[DEBUG] commons-codec.version: 1.18.0
+[DEBUG] commons-dbcp2.version: 2.13.0
+[DEBUG] commons-lang3.version: 3.17.0
+[DEBUG] commons-pool.version: 1.6
+[DEBUG] commons-pool2.version: 2.12.1
+[DEBUG] couchbase-client.version: 3.8.3
+[DEBUG] crac.version: 1.5.0
+[DEBUG] cyclonedx-maven-plugin.version: 2.9.1
+[DEBUG] db2-jdbc.version: 12.1.4.0
+[DEBUG] dependency-management-plugin.version: 1.1.7
+[DEBUG] derby.version: 10.16.1.1
+[DEBUG] ehcache3.version: 3.10.9
+[DEBUG] elasticsearch-client.version: 8.18.8
+[DEBUG] env.AI_AGENT: TRAE
+[DEBUG] env.BUN_INSTALL: /Users/maiphutan/.bun
+[DEBUG] env.CODELLDB_LAUNCH_CONNECT_FILE: /Users/maiphutan/Library/Application Support/Trae/User/workspaceStorage/5e43ab77dfa1ed433a5e967467251ab9/vadimcn.vscode-lldb/rpcaddress.txt
+[DEBUG] env.COLORTERM: truecolor
+[DEBUG] env.COMMAND_MODE: unix2003
+[DEBUG] env.FILESYSTEM_CASE_SENSITIVE: false
+[DEBUG] env.FPATH: /opt/homebrew/share/zsh/site-functions:/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions
+[DEBUG] env.GIT_ASKPASS: /Applications/Trae.app/Contents/Resources/app/extensions/git/dist/askpass.sh
+[DEBUG] env.GIT_PAGER: 
+[DEBUG] env.HOME: /Users/maiphutan
+[DEBUG] env.HOMEBREW_CELLAR: /opt/homebrew/Cellar
+[DEBUG] env.HOMEBREW_PREFIX: /opt/homebrew
+[DEBUG] env.HOMEBREW_REPOSITORY: /opt/homebrew
+[DEBUG] env.INFOPATH: /opt/homebrew/share/info:/opt/homebrew/share/info:
+[DEBUG] env.JAVA_HOME: /opt/homebrew/opt/openjdk/libexec/openjdk.jdk/Contents/Home
+[DEBUG] env.LANG: C.UTF-8
+[DEBUG] env.LOGNAME: maiphutan
+[DEBUG] env.LaunchInstanceID: B890DB17-6C21-4058-BFD3-672DC01E71BF
+[DEBUG] env.MAVEN_CMD_LINE_ARGS:  compile -X
+[DEBUG] env.MAVEN_PROJECTBASEDIR: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225
+[DEBUG] env.MallocNanoZone: 0
+[DEBUG] env.OLDPWD: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225
+[DEBUG] env.OSLogRateLimit: 64
+[DEBUG] env.PAGER: 
+[DEBUG] env.PATH: /Users/maiphutan/.trae/tools/trae-gopls/current:/Users/maiphutan/.trae/sdks/workspaces/5e43ab77/versions/node/current:/Users/maiphutan/.trae/sdks/versions/node/current:/Users/maiphutan/.bun/bin:/Users/maiphutan/.trae/sdks/workspaces/5e43ab77/versions/node/current:/Users/maiphutan/.trae/sdks/versions/node/current:/Users/maiphutan/.trae/tools/trae-gopls/current:/Users/maiphutan/.trae/extensions/vadimcn.vscode-lldb-1.12.2/bin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/Applications/Wireshark.app/Contents/MacOS:/Applications/VMware Fusion.app/Contents/Public:/usr/local/share/dotnet:~/.dotnet/tools:/Applications/Trae.app/Contents/Resources/app/bin:/Users/maiphutan/.trae/extensions/vadimcn.vscode-lldb-1.12.2/bin:/Users/maiphutan/.trae/tools/trae-gopls/current:/Users/maiphutan/.trae/sdks/workspaces/5e43ab77/versions/node/current:/Users/maiphutan/.trae/sdks/versions/node/current:/Users/maiphutan/.bun/bin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/Users/maiphutan/.trae/extensions/vscjava.vscode-java-debug-0.59.0-universal/bundled/scripts/noConfigScripts:/Applications/Trae.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin
+[DEBUG] env.PWD: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225
+[DEBUG] env.SAFE_RM_ALLOWED_PATH: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225:/Users/maiphutan/.trae/memory:/Users/maiphutan/Library/Application Support/Trae/ModularData/ai-agent/hooks_env:/private/tmp:/private/var/folders:/private/var/folders/4h/34f6_xfd1993fv83rp7022p80000gn/T:/Users/maiphutan/Library/Caches:/Users/maiphutan/.cache:/Users/maiphutan/.local/lib:/Users/maiphutan/.local/bin:/Users/maiphutan/.local/share:/Users/maiphutan/go:/Users/maiphutan/.gvm:/Users/maiphutan/Library/Application Support/go:/Users/maiphutan/.local/share/go:/Users/maiphutan/.m2:/Users/maiphutan/.gradle:/Users/maiphutan/.sdkman:/Users/maiphutan/miniconda3:/Users/maiphutan/.conda:/Users/maiphutan/.pyenv:/Users/maiphutan/Library/Python:/Users/maiphutan/.npm:/Users/maiphutan/Library/pnpm:/Users/maiphutan/.fnm:/Users/maiphutan/.nvm:/Users/maiphutan/.rustup:/Users/maiphutan/.cargo:/Users/maiphutan/.cmake:/Users/maiphutan/.llvm:/Users/maiphutan/.bazel:/Users/maiphutan/.gitlog:/Users/maiphuta export SAFE_RM_ALLOWED_PATH=/Ury
+[DEBUG] env.SAFE_RM_AUTO_ADD_TEMP: 1
+[DEBUG] env.SAFE_RM_DENIED_PATH: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/.vscode:/Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/.trae/mcp.json:/Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/.git
+[DEBUG] env.SAFE_RM_PROTECTION_FLAG: /tmp/safe-rm-protection-flag-d06bcb7b-304a-4df6-ae35-ec76c1baa34d
+[DEBUG] env.SAFE_RM_SOURCE_FLAG: /tmp/safe-rm-source-flag-bfe94a44-b230-4911-b6cb-bb47d6f73ab3
+[DEBUG] env.SECURITYSESSIONID: 186b7
+[DEBUG] env.SHELL: /bin/zsh
+[DEBUG] env.SHLVL: 2
+[DEBUG] env.SSH_AUTH_SOCK: /var/run/com.apple.launchd.ZT1UkIxLkm/Listeners
+[DEBUG] env.TERM: xterm-256color
+[DEBUG] env.TERM_PRODUCT: Trae
+[DEBUG] env.TERM_PROGRAM: vscode
+[DEBUG] env.TERM_PROGRAM_VERSION: 1.107.1
+[DEBUG] env.TMPDIR: /var/folders/4h/34f6_xfd1993fv83rp7022p80000gn/T/
+[DEBUG] env.TRAE_AI_SHELL_ID: 5
+[DEBUG] env.TRAE_BRAND_NAME: Trae
+[DEBUG] env.TRAE_JWT_TOKEN_PATH: /Users/maiphutan/.trae/trae-jwt-token
+[DEBUG] env.TRAE_SANDBOX_CLI_PATH: /Applications/Trae.app/Contents/Resources/app/modules/sandbox/trae-sandbox
+[DEBUG] env.TRAE_SANDBOX_CONFIG_NAME: 6a2adb8dafe67175050da7fe
+[DEBUG] env.TRAE_SANDBOX_DUMP_DIR: /Users/maiphutan/Library/Application Support/Trae/Crashpad/sandbox-pending
+[DEBUG] env.TRAE_SANDBOX_LOG_DIR: /Users/maiphutan/Library/Application Support/Trae/logs/20260607T220127/Modular
+[DEBUG] env.TRAE_SANDBOX_SOURCE_FLAG_PATH: /tmp/sandbox-source-flag-079d0f7a-fec3-4950-a372-fca13b69a14b
+[DEBUG] env.TRAE_SANDBOX_STORAGE_PATH: /Users/maiphutan/Library/Application Support/Trae/ModularData/ai-agent/sandbox
+[DEBUG] env.TRAE_SANDBOX_TRACE_FILE: /tmp/trae_sandbox_trace_a8915860-df64-4510-9b3b-bd6c2cc701f5.jsonl
+[DEBUG] env.USER: maiphutan
+[DEBUG] env.USER_ZDOTDIR: /Users/maiphutan
+[DEBUG] env.VSCODE_GIT_ASKPASS_EXTRA_ARGS: 
+[DEBUG] env.VSCODE_GIT_ASKPASS_MAIN: /Applications/Trae.app/Contents/Resources/app/extensions/git/dist/askpass-main.js
+[DEBUG] env.VSCODE_GIT_ASKPASS_NODE: /Applications/Trae.app/Contents/Frameworks/Trae Helper (Plugin).app/Contents/MacOS/Trae Helper (Plugin)
+[DEBUG] env.VSCODE_GIT_IPC_HANDLE: /var/folders/4h/34f6_xfd1993fv83rp7022p80000gn/T/vscode-git-bb078e17cf.sock
+[DEBUG] env.VSCODE_INJECTION: 1
+[DEBUG] env.VSCODE_JAVA_EXEC: /Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home/bin/java
+[DEBUG] env.VSCODE_JDWP_ADAPTER_ENDPOINTS: /Users/maiphutan/.trae/extensions/vscjava.vscode-java-debug-0.59.0-universal/.noConfigDebugAdapterEndpoints/endpoint-d48880a965bea288.txt
+[DEBUG] env.VSCODE_PROFILE_INITIALIZED: 1
+[DEBUG] env.VSCODE_PYTHON_AUTOACTIVATE_GUARD: 1
+[DEBUG] env.XPC_FLAGS: 0x0
+[DEBUG] env.XPC_SERVICE_NAME: 0
+[DEBUG] env.ZDOTDIR: /Users/maiphutan
+[DEBUG] env.__CFBundleIdentifier: com.trae.app
+[DEBUG] env.__CF_USER_TEXT_ENCODING: 0x1F5:0x1E:0x61
+[DEBUG] env.isArchMatched: 1
+[DEBUG] file.encoding: UTF-8
+[DEBUG] file.separator: /
+[DEBUG] flyway.version: 11.7.2
+[DEBUG] freemarker.version: 2.3.34
+[DEBUG] ftp.nonProxyHosts: local|*.local|169.254/16|*.169.254/16
+[DEBUG] git-commit-id-maven-plugin.version: 9.0.2
+[DEBUG] glassfish-jaxb.version: 4.0.9
+[DEBUG] glassfish-jstl.version: 3.0.1
+[DEBUG] graphql-java.version: 24.3
+[DEBUG] groovy.version: 4.0.32
+[DEBUG] gson.version: 2.13.2
+[DEBUG] h2.version: 2.3.232
+[DEBUG] hamcrest.version: 3.0
+[DEBUG] hazelcast.version: 5.5.0
+[DEBUG] hibernate-validator.version: 8.0.3.Final
+[DEBUG] hibernate.version: 6.6.53.Final
+[DEBUG] hikaricp.version: 6.3.3
+[DEBUG] hsqldb.version: 2.7.3
+[DEBUG] htmlunit.version: 4.11.1
+[DEBUG] http.nonProxyHosts: local|*.local|169.254/16|*.169.254/16
+[DEBUG] httpasyncclient.version: 4.1.5
+[DEBUG] httpclient5.version: 5.5.2
+[DEBUG] httpcore.version: 4.4.16
+[DEBUG] httpcore5.version: 5.3.6
+[DEBUG] infinispan.version: 15.2.6.Final
+[DEBUG] influxdb-java.version: 2.25
+[DEBUG] jackson-bom.version: 2.21.4
+[DEBUG] jakarta-activation.version: 2.1.4
+[DEBUG] jakarta-annotation.version: 2.1.1
+[DEBUG] jakarta-inject.version: 2.0.1
+[DEBUG] jakarta-jms.version: 3.1.0
+[DEBUG] jakarta-json-bind.version: 3.0.2
+[DEBUG] jakarta-json.version: 2.1.3
+[DEBUG] jakarta-mail.version: 2.1.5
+[DEBUG] jakarta-management.version: 1.1.4
+[DEBUG] jakarta-persistence.version: 3.1.0
+[DEBUG] jakarta-servlet-jsp-jstl.version: 3.0.2
+[DEBUG] jakarta-servlet.version: 6.0.0
+[DEBUG] jakarta-transaction.version: 2.0.1
+[DEBUG] jakarta-validation.version: 3.0.2
+[DEBUG] jakarta-websocket.version: 2.1.1
+[DEBUG] jakarta-ws-rs.version: 3.1.0
+[DEBUG] jakarta-xml-bind.version: 4.0.5
+[DEBUG] jakarta-xml-soap.version: 3.0.2
+[DEBUG] jakarta-xml-ws.version: 4.0.3
+[DEBUG] janino.version: 3.1.12
+[DEBUG] java.class.path: /opt/homebrew/Cellar/maven/3.9.15/libexec/boot/plexus-classworlds-2.9.0.jar
+[DEBUG] java.class.version: 69.0
+[DEBUG] java.home: /opt/homebrew/Cellar/openjdk/25.0.2/libexec/openjdk.jdk/Contents/Home
+[DEBUG] java.io.tmpdir: /var/folders/4h/34f6_xfd1993fv83rp7022p80000gn/T/
+[DEBUG] java.library.path: /Users/maiphutan/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.
+[DEBUG] java.runtime.name: OpenJDK Runtime Environment
+[DEBUG] java.runtime.version: 25.0.2
+[DEBUG] java.specification.name: Java Platform API Specification
+[DEBUG] java.specification.vendor: Oracle Corporation
+[DEBUG] java.specification.version: 25
+[DEBUG] java.vendor: Homebrew
+[DEBUG] java.vendor.url: https://github.com/Homebrew/homebrew-core/issues
+[DEBUG] java.vendor.url.bug: https://github.com/Homebrew/homebrew-core/issues
+[DEBUG] java.vendor.version: Homebrew
+[DEBUG] java.version: 25.0.2
+[DEBUG] java.version.date: 2026-01-20
+[DEBUG] java.vm.compressedOopsMode: Zero based
+[DEBUG] java.vm.info: mixed mode, sharing
+[DEBUG] java.vm.name: OpenJDK 64-Bit Server VM
+[DEBUG] java.vm.specification.name: Java Virtual Machine Specification
+[DEBUG] java.vm.specification.vendor: Oracle Corporation
+[DEBUG] java.vm.specification.version: 25
+[DEBUG] java.vm.vendor: Homebrew
+[DEBUG] java.vm.version: 25.0.2
+[DEBUG] javax-cache.version: 1.1.1
+[DEBUG] javax-money.version: 1.1
+[DEBUG] jaxen.version: 2.0.6
+[DEBUG] jaybird.version: 6.0.5
+[DEBUG] jboss-logging.version: 3.6.3.Final
+[DEBUG] jdk.debug: release
+[DEBUG] jdom2.version: 2.0.6.1
+[DEBUG] jedis.version: 6.0.0
+[DEBUG] jersey.version: 3.1.11
+[DEBUG] jetty-reactive-httpclient.version: 4.0.14
+[DEBUG] jetty.version: 12.0.36
+[DEBUG] jjwt.version: 0.12.6
+[DEBUG] jmustache.version: 1.16
+[DEBUG] jooq.version: 3.19.35
+[DEBUG] json-path.version: 2.9.0
+[DEBUG] json-smart.version: 2.5.2
+[DEBUG] jsonassert.version: 1.5.3
+[DEBUG] jtds.version: 1.3.1
+[DEBUG] junit-jupiter.version: 5.12.2
+[DEBUG] junit.version: 4.13.2
+[DEBUG] kafka.version: 3.9.2
+[DEBUG] kotlin-coroutines.version: 1.8.1
+[DEBUG] kotlin-serialization.version: 1.6.3
+[DEBUG] kotlin.version: 1.9.25
+[DEBUG] lettuce.version: 6.6.0.RELEASE
+[DEBUG] library.jansi.path: /opt/homebrew/Cellar/maven/3.9.15/libexec/lib/jansi-native
+[DEBUG] line.separator: 
+
+[DEBUG] liquibase.version: 4.31.1
+[DEBUG] log4j2.version: 2.24.3
+[DEBUG] logback.version: 1.5.34
+[DEBUG] lombok.version: 1.18.46
+[DEBUG] mariadb.version: 3.5.8
+[DEBUG] maven-antrun-plugin.version: 3.1.0
+[DEBUG] maven-assembly-plugin.version: 3.7.1
+[DEBUG] maven-clean-plugin.version: 3.4.1
+[DEBUG] maven-compiler-plugin.version: 3.14.1
+[DEBUG] maven-dependency-plugin.version: 3.8.1
+[DEBUG] maven-deploy-plugin.version: 3.1.4
+[DEBUG] maven-enforcer-plugin.version: 3.5.0
+[DEBUG] maven-failsafe-plugin.version: 3.5.6
+[DEBUG] maven-help-plugin.version: 3.5.1
+[DEBUG] maven-install-plugin.version: 3.1.4
+[DEBUG] maven-invoker-plugin.version: 3.9.1
+[DEBUG] maven-jar-plugin.version: 3.4.2
+[DEBUG] maven-javadoc-plugin.version: 3.11.3
+[DEBUG] maven-resources-plugin.version: 3.3.1
+[DEBUG] maven-shade-plugin.version: 3.6.2
+[DEBUG] maven-source-plugin.version: 3.3.1
+[DEBUG] maven-surefire-plugin.version: 3.5.6
+[DEBUG] maven-war-plugin.version: 3.4.0
+[DEBUG] maven.build.timestamp: 2026-06-12T03:02:39Z
+[DEBUG] maven.build.version: Apache Maven 3.9.15 (98b2cdbfdb5f1ac8781f537ea9acccaed7922349)
+[DEBUG] maven.compiler.release: 25
+[DEBUG] maven.conf: /opt/homebrew/Cellar/maven/3.9.15/libexec/conf
+[DEBUG] maven.home: /opt/homebrew/Cellar/maven/3.9.15/libexec
+[DEBUG] maven.multiModuleProjectDirectory: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225
+[DEBUG] maven.version: 3.9.15
+[DEBUG] micrometer-tracing.version: 1.5.12
+[DEBUG] micrometer.version: 1.15.12
+[DEBUG] mockito.version: 5.17.0
+[DEBUG] mongodb.version: 5.5.2
+[DEBUG] mssql-jdbc.version: 12.10.2.jre11
+[DEBUG] mysql.version: 9.7.0
+[DEBUG] native-build-tools-plugin.version: 0.10.6
+[DEBUG] native.encoding: UTF-8
+[DEBUG] nekohtml.version: 1.9.22
+[DEBUG] neo4j-java-driver.version: 5.28.13
+[DEBUG] netty.version: 4.1.135.Final
+[DEBUG] opentelemetry.version: 1.49.0
+[DEBUG] oracle-database.version: 23.7.0.25.01
+[DEBUG] oracle-r2dbc.version: 1.3.0
+[DEBUG] os.arch: aarch64
+[DEBUG] os.name: Mac OS X
+[DEBUG] os.version: 26.5
+[DEBUG] path.separator: :
+[DEBUG] pooled-jms.version: 3.1.9
+[DEBUG] postgresql.version: 42.7.11
+[DEBUG] project.baseUri: file:/Users/maiphutan/Downloads/Tài%20liệu/DOAN_LMS_BE_225/
+[DEBUG] project.build.sourceEncoding: UTF-8
+[DEBUG] project.reporting.outputEncoding: UTF-8
+[DEBUG] prometheus-client.version: 1.3.10
+[DEBUG] prometheus-simpleclient.version: 0.16.0
+[DEBUG] pulsar-reactive.version: 0.6.0
+[DEBUG] pulsar.version: 4.0.11
+[DEBUG] quartz.version: 2.5.2
+[DEBUG] querydsl.version: 5.1.0
+[DEBUG] r2dbc-h2.version: 1.0.1.RELEASE
+[DEBUG] r2dbc-mariadb.version: 1.3.0
+[DEBUG] r2dbc-mssql.version: 1.0.4.RELEASE
+[DEBUG] r2dbc-mysql.version: 1.4.2
+[DEBUG] r2dbc-pool.version: 1.0.2.RELEASE
+[DEBUG] r2dbc-postgresql.version: 1.0.9.RELEASE
+[DEBUG] r2dbc-proxy.version: 1.1.6.RELEASE
+[DEBUG] r2dbc-spi.version: 1.0.0.RELEASE
+[DEBUG] rabbit-amqp-client.version: 5.25.0
+[DEBUG] rabbit-stream-client.version: 0.23.0
+[DEBUG] reactive-streams.version: 1.0.4
+[DEBUG] reactor-bom.version: 2024.0.18
+[DEBUG] resource.delimiter: @
+[DEBUG] rest-assured.version: 5.5.7
+[DEBUG] rsocket.version: 1.1.5
+[DEBUG] rxjava3.version: 3.1.12
+[DEBUG] saaj-impl.version: 3.0.6
+[DEBUG] selenium-htmlunit.version: 4.30.0
+[DEBUG] selenium.version: 4.31.0
+[DEBUG] sendgrid.version: 4.10.3
+[DEBUG] slf4j.version: 2.0.18
+[DEBUG] snakeyaml.version: 2.4
+[DEBUG] socksNonProxyHosts: local|*.local|169.254/16|*.169.254/16
+[DEBUG] spring-amqp.version: 3.2.11
+[DEBUG] spring-authorization-server.version: 1.5.8
+[DEBUG] spring-batch.version: 5.2.6
+[DEBUG] spring-boot.run.main-class: ${start-class}
+[DEBUG] spring-data-bom.version: 2025.0.12
+[DEBUG] spring-framework.version: 6.2.19
+[DEBUG] spring-graphql.version: 1.4.6
+[DEBUG] spring-hateoas.version: 2.5.3
+[DEBUG] spring-integration.version: 6.5.9
+[DEBUG] spring-kafka.version: 3.3.16
+[DEBUG] spring-ldap.version: 3.3.8
+[DEBUG] spring-pulsar.version: 1.2.18
+[DEBUG] spring-restdocs.version: 3.0.6
+[DEBUG] spring-retry.version: 2.0.13
+[DEBUG] spring-security.version: 6.5.11
+[DEBUG] spring-session.version: 3.5.7
+[DEBUG] spring-ws.version: 4.1.4
+[DEBUG] sqlite-jdbc.version: 3.49.1.0
+[DEBUG] stderr.encoding: UTF-8
+[DEBUG] stdin.encoding: UTF-8
+[DEBUG] stdout.encoding: UTF-8
+[DEBUG] sun.arch.data.model: 64
+[DEBUG] sun.boot.library.path: /opt/homebrew/Cellar/openjdk/25.0.2/libexec/openjdk.jdk/Contents/Home/lib
+[DEBUG] sun.cpu.endian: little
+[DEBUG] sun.io.unicode.encoding: UnicodeBig
+[DEBUG] sun.java.command: org.codehaus.plexus.classworlds.launcher.Launcher compile -X
+[DEBUG] sun.java.launcher: SUN_STANDARD
+[DEBUG] sun.jnu.encoding: UTF-8
+[DEBUG] sun.management.compiler: HotSpot 64-Bit Tiered Compilers
+[DEBUG] testcontainers-redis-module.version: 2.2.4
+[DEBUG] testcontainers.version: 1.21.4
+[DEBUG] thymeleaf-extras-data-attribute.version: 2.0.1
+[DEBUG] thymeleaf-extras-springsecurity.version: 3.1.5.RELEASE
+[DEBUG] thymeleaf-layout-dialect.version: 3.4.0
+[DEBUG] thymeleaf.version: 3.1.5.RELEASE
+[DEBUG] tomcat.version: 10.1.55
+[DEBUG] unboundid-ldapsdk.version: 7.0.4
+[DEBUG] undertow.version: 2.3.24.Final
+[DEBUG] user.country: VN
+[DEBUG] user.dir: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225
+[DEBUG] user.home: /Users/maiphutan
+[DEBUG] user.language: vi
+[DEBUG] user.name: maiphutan
+[DEBUG] versions-maven-plugin.version: 2.18.0
+[DEBUG] vibur.version: 26.0
+[DEBUG] webjars-locator-core.version: 0.59
+[DEBUG] webjars-locator-lite.version: 1.1.3
+[DEBUG] wsdl4j.version: 1.6.3
+[DEBUG] xml-maven-plugin.version: 1.1.0
+[DEBUG] xmlunit2.version: 2.10.4
+[DEBUG] yasson.version: 3.0.4
+[DEBUG] zipkin-reporter.version: 3.5.3
+[DEBUG] Using 'UTF-8' encoding to copy filtered resources.
+[DEBUG] Using 'UTF-8' encoding to copy filtered properties files.
+[DEBUG] resource with targetPath null
+directory /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/resources
+excludes []
+includes [**/application*.yml, **/application*.yaml, **/application*.properties]
+[DEBUG] ignoreDelta true
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[DEBUG] Copying file application-prod.yml
+[DEBUG] file application-prod.yml has a filtered file extension
+[DEBUG] Using 'UTF-8' encoding to copy filtered resource 'application-prod.yml'.
+[DEBUG] filtering /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/resources/application-prod.yml to /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/target/classes/application-prod.yml
+[DEBUG] Copying file application-dev.yml
+[DEBUG] file application-dev.yml has a filtered file extension
+[DEBUG] Using 'UTF-8' encoding to copy filtered resource 'application-dev.yml'.
+[DEBUG] filtering /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/resources/application-dev.yml to /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/target/classes/application-dev.yml
+[DEBUG] Copying file application.yml
+[DEBUG] file application.yml has a filtered file extension
+[DEBUG] Using 'UTF-8' encoding to copy filtered resource 'application.yml'.
+[DEBUG] filtering /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/resources/application.yml to /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/target/classes/application.yml
+[DEBUG] resource with targetPath null
+directory /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/resources
+excludes [**/application*.yml, **/application*.yaml, **/application*.properties]
+includes []
+[DEBUG] ignoreDelta true
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[DEBUG] no user filter components
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ lms-be ---
+[DEBUG] Using mirror maven-default-http-blocker (http://0.0.0.0/) for apache.snapshots (http://repository.apache.org/snapshots).
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=34209, ConflictMarker.markTime=15208, ConflictMarker.nodeCount=23, ConflictIdSorter.graphTime=21625, ConflictIdSorter.topsortTime=10417, ConflictIdSorter.conflictIdCount=14, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=145583, ConflictResolver.conflictItemCount=23, DfDependencyCollector.collectTime=38412584, DfDependencyCollector.transformTime=238000}
+[DEBUG] org.apache.maven.plugins:maven-compiler-plugin:jar:3.14.1
+[DEBUG]    org.ow2.asm:asm:jar:9.8:compile
+[DEBUG]    org.apache.maven.shared:maven-shared-utils:jar:3.4.2:compile
+[DEBUG]       org.slf4j:slf4j-api:jar:1.7.36:compile
+[DEBUG]       commons-io:commons-io:jar:2.11.0:compile
+[DEBUG]    org.apache.maven.shared:maven-shared-incremental:jar:1.1:compile
+[DEBUG]    org.codehaus.plexus:plexus-java:jar:1.5.0:compile
+[DEBUG]       com.thoughtworks.qdox:qdox:jar:2.2.0:compile
+[DEBUG]    org.codehaus.plexus:plexus-compiler-api:jar:2.15.0:compile
+[DEBUG]    org.codehaus.plexus:plexus-compiler-manager:jar:2.15.0:compile
+[DEBUG]       javax.inject:javax.inject:jar:1:compile
+[DEBUG]       org.codehaus.plexus:plexus-xml:jar:3.0.1:compile (version managed from default)
+[DEBUG]    org.codehaus.plexus:plexus-compiler-javac:jar:2.15.0:runtime
+[DEBUG]    org.codehaus.plexus:plexus-utils:jar:4.0.2:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.14.1
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.14.1
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.14.1
+[DEBUG]   Included: org.apache.maven.plugins:maven-compiler-plugin:jar:3.14.1
+[DEBUG]   Included: org.ow2.asm:asm:jar:9.8
+[DEBUG]   Included: org.apache.maven.shared:maven-shared-utils:jar:3.4.2
+[DEBUG]   Included: commons-io:commons-io:jar:2.11.0
+[DEBUG]   Included: org.apache.maven.shared:maven-shared-incremental:jar:1.1
+[DEBUG]   Included: org.codehaus.plexus:plexus-java:jar:1.5.0
+[DEBUG]   Included: com.thoughtworks.qdox:qdox:jar:2.2.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-api:jar:2.15.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-manager:jar:2.15.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-xml:jar:3.0.1
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-javac:jar:2.15.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:4.0.2
+[DEBUG] Loading mojo org.apache.maven.plugins:maven-compiler-plugin:3.14.1:compile from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-compiler-plugin:3.14.1, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@5bc2b487]
+[DEBUG] Configuring mojo execution 'org.apache.maven.plugins:maven-compiler-plugin:3.14.1:compile:default-compile' with basic configurator -->
+[DEBUG]   (s) groupId = org.projectlombok
+[DEBUG]   (s) artifactId = lombok
+[DEBUG]   (f) annotationProcessorPaths = [org.projectlombok:lombok.jar]
+[DEBUG]   (f) annotationProcessorPathsUseDepMgmt = false
+[DEBUG]   (f) basedir = /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225
+[DEBUG]   (f) buildDirectory = /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/target
+[DEBUG]   (f) compilePath = [/Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/target/classes, /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.5.15/spring-boot-starter-web-3.5.15.jar, /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter/3.5.15/spring-boot-starter-3.5.15.jar, /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.5.15/spring-boot-starter-logging-3.5.15.jar, /Users/maiphutan/.m2/repository/ch/qos/logback/logback-classic/1.5.34/logback-classic-1.5.34.jar, /Users/maiphutan/.m2/repository/ch/qos/logback/logback-core/1.5.34/logback-core-1.5.34.jar, /Users/maiphutan/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar, /Users/maiphutan/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar, /Users/maiphutan/.m2/repository/org/slf4j/jul-to-slf4j/2.0.18/jul-to-slf4j-2.0.18.jar, /Users/maiphutan/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar, /Users/maiphutan/.m2/repository/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar, /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.5.15/spring-boot-starter-json-3.5.15.jar, /Users/maiphutan/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.4/jackson-datatype-jdk8-2.21.4.jar, /Users/maiphutan/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.4/jackson-datatype-jsr310-2.21.4.jar, /Users/maiphutan/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.21.4/jackson-module-parameter-names-2.21.4.jar, /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.5.15/spring-boot-starter-tomcat-3.5.15.jar, /Users/maiphutan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.55/tomcat-embed-core-10.1.55.jar, /Users/maiphutan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.55/tomcat-embed-websocket-10.1.55.jar, /Users/maiphutan/.m2/repository/org/springframework/spring-web/6.2.19/spring-web-6.2.19.jar, /Users/maiphutan/.m2/repository/org/springframework/spring-beans/6.2.19/spring-beans-6.2.19.jar, /Users/maiphutan/.m2/repository/io/micrometer/micrometer-observation/1.15.12/micrometer-observation-1.15.12.jar, /Users/maiphutan/.m2/repository/io/micrometer/micrometer-commons/1.15.12/micrometer-commons-1.15.12.jar, /Users/maiphutan/.m2/repository/org/springframework/spring-webmvc/6.2.19/spring-webmvc-6.2.19.jar, /Users/maiphutan/.m2/repository/org/springframework/spring-context/6.2.19/spring-context-6.2.19.jar, /Users/maiphutan/.m2/repository/org/springframework/spring-expression/6.2.19/spring-expression-6.2.19.jar, /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-security/3.5.15/spring-boot-starter-security-3.5.15.jar, /Users/maiphutan/.m2/repository/org/springframework/spring-aop/6.2.19/spring-aop-6.2.19.jar, /Users/maiphutan/.m2/repository/org/springframework/security/spring-security-config/6.5.11/spring-security-config-6.5.11.jar, /Users/maiphutan/.m2/repository/org/springframework/security/spring-security-web/6.5.11/spring-security-web-6.5.11.jar, /Users/maiphutan/.m2/repository/io/jsonwebtoken/jjwt-api/0.12.6/jjwt-api-0.12.6.jar, /Users/maiphutan/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.21.4/jackson-databind-2.21.4.jar, /Users/maiphutan/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar, /Users/maiphutan/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.21.4/jackson-core-2.21.4.jar, /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.5.15/spring-boot-starter-data-jpa-3.5.15.jar, /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.5.15/spring-boot-starter-jdbc-3.5.15.jar, /Users/maiphutan/.m2/repository/com/zaxxer/HikariCP/6.3.3/HikariCP-6.3.3.jar, /Users/maiphutan/.m2/repository/org/springframework/spring-jdbc/6.2.19/spring-jdbc-6.2.19.jar, /Users/maiphutan/.m2/repository/org/hibernate/orm/hibernate-core/6.6.53.Final/hibernate-core-6.6.53.Final.jar, /Users/maiphutan/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar, /Users/maiphutan/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar, /Users/maiphutan/.m2/repository/org/jboss/logging/jboss-logging/3.6.3.Final/jboss-logging-3.6.3.Final.jar, /Users/maiphutan/.m2/repository/com/fasterxml/classmate/1.7.3/classmate-1.7.3.jar, /Users/maiphutan/.m2/repository/org/antlr/antlr4-runtime/4.13.2/antlr4-runtime-4.13.2.jar, /Users/maiphutan/.m2/repository/org/springframework/data/spring-data-jpa/3.5.12/spring-data-jpa-3.5.12.jar, /Users/maiphutan/.m2/repository/org/springframework/data/spring-data-commons/3.5.12/spring-data-commons-3.5.12.jar, /Users/maiphutan/.m2/repository/org/springframework/spring-orm/6.2.19/spring-orm-6.2.19.jar, /Users/maiphutan/.m2/repository/org/springframework/spring-tx/6.2.19/spring-tx-6.2.19.jar, /Users/maiphutan/.m2/repository/org/slf4j/slf4j-api/2.0.18/slf4j-api-2.0.18.jar, /Users/maiphutan/.m2/repository/org/springframework/spring-aspects/6.2.19/spring-aspects-6.2.19.jar, /Users/maiphutan/.m2/repository/org/aspectj/aspectjweaver/1.9.25.1/aspectjweaver-1.9.25.1.jar, /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-validation/3.5.15/spring-boot-starter-validation-3.5.15.jar, /Users/maiphutan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.55/tomcat-embed-el-10.1.55.jar, /Users/maiphutan/.m2/repository/org/hibernate/validator/hibernate-validator/8.0.3.Final/hibernate-validator-8.0.3.Final.jar, /Users/maiphutan/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar, /Users/maiphutan/.m2/repository/org/springdoc/springdoc-openapi-starter-webmvc-ui/2.8.8/springdoc-openapi-starter-webmvc-ui-2.8.8.jar, /Users/maiphutan/.m2/repository/org/springdoc/springdoc-openapi-starter-webmvc-api/2.8.8/springdoc-openapi-starter-webmvc-api-2.8.8.jar, /Users/maiphutan/.m2/repository/org/springdoc/springdoc-openapi-starter-common/2.8.8/springdoc-openapi-starter-common-2.8.8.jar, /Users/maiphutan/.m2/repository/io/swagger/core/v3/swagger-core-jakarta/2.2.30/swagger-core-jakarta-2.2.30.jar, /Users/maiphutan/.m2/repository/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar, /Users/maiphutan/.m2/repository/io/swagger/core/v3/swagger-annotations-jakarta/2.2.30/swagger-annotations-jakarta-2.2.30.jar, /Users/maiphutan/.m2/repository/io/swagger/core/v3/swagger-models-jakarta/2.2.30/swagger-models-jakarta-2.2.30.jar, /Users/maiphutan/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.21.4/jackson-dataformat-yaml-2.21.4.jar, /Users/maiphutan/.m2/repository/org/webjars/swagger-ui/5.21.0/swagger-ui-5.21.0.jar, /Users/maiphutan/.m2/repository/org/webjars/webjars-locator-lite/1.1.3/webjars-locator-lite-1.1.3.jar, /Users/maiphutan/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar, /Users/maiphutan/.m2/repository/org/modelmapper/modelmapper/3.2.1/modelmapper-3.2.1.jar, /Users/maiphutan/.m2/repository/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar, /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot/3.5.15/spring-boot-3.5.15.jar, /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.5.15/spring-boot-autoconfigure-3.5.15.jar, /Users/maiphutan/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.5/jakarta.xml.bind-api-4.0.5.jar, /Users/maiphutan/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar, /Users/maiphutan/.m2/repository/org/springframework/spring-core/6.2.19/spring-core-6.2.19.jar, /Users/maiphutan/.m2/repository/org/springframework/spring-jcl/6.2.19/spring-jcl-6.2.19.jar, /Users/maiphutan/.m2/repository/org/springframework/security/spring-security-core/6.5.11/spring-security-core-6.5.11.jar, /Users/maiphutan/.m2/repository/org/springframework/security/spring-security-crypto/6.5.11/spring-security-crypto-6.5.11.jar]
+[DEBUG]   (f) compileSourceRoots = [/Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java]
+[DEBUG]   (f) compilerId = javac
+[DEBUG]   (f) createMissingPackageInfoClass = true
+[DEBUG]   (f) debug = true
+[DEBUG]   (f) debugFileName = javac
+[DEBUG]   (f) enablePreview = false
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) failOnError = true
+[DEBUG]   (f) failOnWarning = false
+[DEBUG]   (f) fileExtensions = [jar, class]
+[DEBUG]   (f) forceJavacCompilerUse = false
+[DEBUG]   (f) forceLegacyJavacApi = false
+[DEBUG]   (f) fork = false
+[DEBUG]   (f) generatedSourcesDirectory = /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/target/generated-sources/annotations
+[DEBUG]   (f) moduleVersion = 0.0.1-SNAPSHOT
+[DEBUG]   (f) mojoExecution = org.apache.maven.plugins:maven-compiler-plugin:3.14.1:compile {execution: default-compile}
+[DEBUG]   (f) optimize = false
+[DEBUG]   (f) outputDirectory = /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/target/classes
+[DEBUG]   (f) parameters = true
+[DEBUG]   (f) project = MavenProject: com.lms:lms-be:0.0.1-SNAPSHOT @ /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/pom.xml
+[DEBUG]   (f) projectArtifact = com.lms:lms-be:jar:0.0.1-SNAPSHOT
+[DEBUG]   (s) release = 25
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@26586b74
+[DEBUG]   (f) showCompilationChanges = false
+[DEBUG]   (f) showDeprecation = false
+[DEBUG]   (f) showWarnings = true
+[DEBUG]   (f) skipMultiThreadWarning = false
+[DEBUG]   (f) source = 25
+[DEBUG]   (f) staleMillis = 0
+[DEBUG]   (s) target = 25
+[DEBUG]   (f) useIncrementalCompilation = true
+[DEBUG]   (f) useModuleVersion = true
+[DEBUG]   (f) verbose = false
+[DEBUG] -- end configuration --
+[DEBUG] Using compiler 'javac'.
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=15750, ConflictMarker.markTime=11208, ConflictMarker.nodeCount=2, ConflictIdSorter.graphTime=2167, ConflictIdSorter.topsortTime=4375, ConflictIdSorter.conflictIdCount=1, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=52083, ConflictResolver.conflictItemCount=1, DfDependencyCollector.collectTime=1590375, DfDependencyCollector.transformTime=98208}
+[DEBUG] CompilerReuseStrategy: reuseCreated
+[DEBUG] useIncrementalCompilation enabled
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/ResourceNotFoundException.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/entity/BaseEntity.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/enums/SubmissionStatus.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/dto/ExamQuestionDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/dashboard/dto/AdminDashboardDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/controller/AuthController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/schedule/controller/ScheduleController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/repository/CourseClassRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/controller/CourseController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/util/DateTimeUtil.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/dto/ExamAttemptDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/controller/ExamController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/security/jwt/JwtAuthFilter.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/schedule/service/ScheduleServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/controller/SubmissionController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/security/CustomUserDetails.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/dto/CreateDiscussionRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/dto/CourseDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/entity/Grade.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/entity/CourseMaterial.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/controller/CourseClassController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/service/ExamSubmissionService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/dto/CourseChapterDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/entity/Category.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/repository/ExamRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/dto/ExamDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/repository/AssignmentRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/entity/SubmissionAttachment.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/dashboard/service/DashBoardServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/dto/UpdateProfileRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/security/jwt/JwtTokenProvider.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/dto/GradeSubmissionRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/entity/Exam.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/entity/ClassMemberId.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/service/ExamAttemptServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseMaterialService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/service/DiscussionService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/config/OpenApiConfig.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/entity/RefreshToken.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/security/SecurityConfig.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/entity/Role.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/repository/ExamAnswerRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/entity/DiscussionLikeId.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/dashboard/dto/StudentDashboardDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/dto/CreateSubmissionRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/dto/ErrorResponse.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/enums/RoleType.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/entity/Course.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/dashboard/dto/TeacherDashboardDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/service/ExamService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/repository/UserRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/repository/CategoryRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/entity/ExamAttempt.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/controller/DiscussionController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/schedule/dto/CreateScheduleRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/dto/CreateCourseClassRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/dto/CreateCourseChapterRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/dto/UserProfileDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/repository/CourseRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/entity/Assignment.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/controller/AssignmentController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/dto/CreateExamRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/dto/CourseMaterialDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/dto/QuestionDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/controller/ExamSubmissionController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/service/ExamSubmissionServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/dto/CreateDiscussionReplyRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/schedule/service/ScheduleService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/entity/DiscussionReply.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/service/DiscussionReplyServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/repository/CourseChapterRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/dto/DiscussionDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/entity/AttemptAnswer.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/config/AuditConfig.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/dto/SubmitExamRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/enums/AttemptStatus.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/schedule/dto/ScheduleDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/repository/RoleRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/dto/RegisterRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/enums/ExamStatus.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/repository/AssignmentAttachmentRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/dto/LoginRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/dto/CreateExamQuestionRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/dto/RefreshTokenRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/entity/Question.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/AccessDeniedException.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/entity/Discussion.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/controller/DiscussionReplyController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/entity/ExamSubmission.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/service/UserService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/dto/ExamSubmissionDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/config/CorsConfig.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/repository/ExamSubmissionRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/dto/CourseClassDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/repository/UserProfileRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/dashboard/service/DashBoardService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/dto/ChangePasswordRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/dto/DiscussionReplyDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/entity/Enrollment.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/dto/CreateExamSubmissionRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/dto/ExamAnswerDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/repository/DiscussionRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/entity/CourseClass.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/dto/UserDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/dto/CreateAssignmentRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/controller/ProfileController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/dto/GradeExamAnswerRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/service/DiscussionServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseMaterialServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/dto/AssignmentDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/entity/UserProfile.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/service/ExamServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/repository/DiscussionReplyRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/LmsBeApplication.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/dto/CreateClassRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/dto/CreateCourseRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/config/AppConfig.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/entity/Submission.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/entity/User.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/entity/QuestionOption.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/repository/ExamAttemptRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/dto/LoginResponse.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/repository/EnrollmentRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/dto/ApiResponse.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/dashboard/controller/DashBoardController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/schedule/entity/Schedule.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/repository/QuestionRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/util/FileStorageUtil.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/enums/Enrollmentstatus.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/security/CustomUserDetailsService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/controller/CourseChapterController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/repository/DiscussionLikeRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/dto/SubmissionDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/entity/ExamQuestion.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/repository/ClassMemberRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/entity/CourseChapter.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/entity/ClassMember.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/controller/CourseMaterialController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/service/ExamAttemptService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/repository/SubmissionRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/dto/CreateCourseMaterialRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/entity/ExamAnswer.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/service/UserServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/user/controller/UserController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/controller/ExamQuestionController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/dto/EnrollmentDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/repository/CourseMaterialRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/dto/GradeDto.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/security/jwt/JwtAuthEntryPoint.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/entity/AssignmentAttachment.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/schedule/repository/ScheduleRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/service/ExamQuestionServiceImpl.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/entity/DiscussionLike.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/service/ExamQuestionService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/ConflictException.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/repository/ExamQuestionRepository.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/exam/controller/ExamAttemptController.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/dto/PageResponse.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/dto/ForgetPasswordRequest.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/discussion/service/DiscussionReplyService.java
+[INFO] 	Stale source detected: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/BadRequestException.java
+[INFO] 	Input tree files (+): /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/Test.java
+[INFO] Recompiling the module because of changed source code.
+[DEBUG] Classpath:
+[DEBUG]  /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/target/classes
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.5.15/spring-boot-starter-web-3.5.15.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter/3.5.15/spring-boot-starter-3.5.15.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.5.15/spring-boot-starter-logging-3.5.15.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/ch/qos/logback/logback-classic/1.5.34/logback-classic-1.5.34.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/ch/qos/logback/logback-core/1.5.34/logback-core-1.5.34.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/slf4j/jul-to-slf4j/2.0.18/jul-to-slf4j-2.0.18.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.5.15/spring-boot-starter-json-3.5.15.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.4/jackson-datatype-jdk8-2.21.4.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.4/jackson-datatype-jsr310-2.21.4.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.21.4/jackson-module-parameter-names-2.21.4.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.5.15/spring-boot-starter-tomcat-3.5.15.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.55/tomcat-embed-core-10.1.55.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.55/tomcat-embed-websocket-10.1.55.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/spring-web/6.2.19/spring-web-6.2.19.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/spring-beans/6.2.19/spring-beans-6.2.19.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/io/micrometer/micrometer-observation/1.15.12/micrometer-observation-1.15.12.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/io/micrometer/micrometer-commons/1.15.12/micrometer-commons-1.15.12.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/spring-webmvc/6.2.19/spring-webmvc-6.2.19.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/spring-context/6.2.19/spring-context-6.2.19.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/spring-expression/6.2.19/spring-expression-6.2.19.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-security/3.5.15/spring-boot-starter-security-3.5.15.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/spring-aop/6.2.19/spring-aop-6.2.19.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/security/spring-security-config/6.5.11/spring-security-config-6.5.11.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/security/spring-security-web/6.5.11/spring-security-web-6.5.11.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/io/jsonwebtoken/jjwt-api/0.12.6/jjwt-api-0.12.6.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.21.4/jackson-databind-2.21.4.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.21.4/jackson-core-2.21.4.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.5.15/spring-boot-starter-data-jpa-3.5.15.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.5.15/spring-boot-starter-jdbc-3.5.15.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/com/zaxxer/HikariCP/6.3.3/HikariCP-6.3.3.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/spring-jdbc/6.2.19/spring-jdbc-6.2.19.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/hibernate/orm/hibernate-core/6.6.53.Final/hibernate-core-6.6.53.Final.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/jboss/logging/jboss-logging/3.6.3.Final/jboss-logging-3.6.3.Final.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/com/fasterxml/classmate/1.7.3/classmate-1.7.3.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/antlr/antlr4-runtime/4.13.2/antlr4-runtime-4.13.2.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/data/spring-data-jpa/3.5.12/spring-data-jpa-3.5.12.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/data/spring-data-commons/3.5.12/spring-data-commons-3.5.12.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/spring-orm/6.2.19/spring-orm-6.2.19.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/spring-tx/6.2.19/spring-tx-6.2.19.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/slf4j/slf4j-api/2.0.18/slf4j-api-2.0.18.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/spring-aspects/6.2.19/spring-aspects-6.2.19.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/aspectj/aspectjweaver/1.9.25.1/aspectjweaver-1.9.25.1.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-validation/3.5.15/spring-boot-starter-validation-3.5.15.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.55/tomcat-embed-el-10.1.55.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/hibernate/validator/hibernate-validator/8.0.3.Final/hibernate-validator-8.0.3.Final.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springdoc/springdoc-openapi-starter-webmvc-ui/2.8.8/springdoc-openapi-starter-webmvc-ui-2.8.8.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springdoc/springdoc-openapi-starter-webmvc-api/2.8.8/springdoc-openapi-starter-webmvc-api-2.8.8.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springdoc/springdoc-openapi-starter-common/2.8.8/springdoc-openapi-starter-common-2.8.8.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/io/swagger/core/v3/swagger-core-jakarta/2.2.30/swagger-core-jakarta-2.2.30.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/io/swagger/core/v3/swagger-annotations-jakarta/2.2.30/swagger-annotations-jakarta-2.2.30.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/io/swagger/core/v3/swagger-models-jakarta/2.2.30/swagger-models-jakarta-2.2.30.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.21.4/jackson-dataformat-yaml-2.21.4.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/webjars/swagger-ui/5.21.0/swagger-ui-5.21.0.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/webjars/webjars-locator-lite/1.1.3/webjars-locator-lite-1.1.3.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/modelmapper/modelmapper/3.2.1/modelmapper-3.2.1.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot/3.5.15/spring-boot-3.5.15.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.5.15/spring-boot-autoconfigure-3.5.15.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.5/jakarta.xml.bind-api-4.0.5.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/spring-core/6.2.19/spring-core-6.2.19.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/spring-jcl/6.2.19/spring-jcl-6.2.19.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/security/spring-security-core/6.5.11/spring-security-core-6.5.11.jar
+[DEBUG]  /Users/maiphutan/.m2/repository/org/springframework/security/spring-security-crypto/6.5.11/spring-security-crypto-6.5.11.jar
+[DEBUG] Source roots:
+[DEBUG]  /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java
+[DEBUG] Command line options:
+[DEBUG] -d /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/target/classes -classpath /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/target/classes:/Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.5.15/spring-boot-starter-web-3.5.15.jar:/Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter/3.5.15/spring-boot-starter-3.5.15.jar:/Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.5.15/spring-boot-starter-logging-3.5.15.jar:/Users/maiphutan/.m2/repository/ch/qos/logback/logback-classic/1.5.34/logback-classic-1.5.34.jar:/Users/maiphutan/.m2/repository/ch/qos/logback/logback-core/1.5.34/logback-core-1.5.34.jar:/Users/maiphutan/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar:/Users/maiphutan/.m2/repository/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar:/Users/maiphutan/.m2/repository/org/slf4j/jul-to-slf4j/2.0.18/jul-to-slf4j-2.0.18.jar:/Users/maiphutan/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/Users/maiphutan/.m2/repository/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar:/Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.5.15/spring-boot-starter-json-3.5.15.jar:/Users/maiphutan/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.4/jackson-datatype-jdk8-2.21.4.jar:/Users/maiphutan/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.4/jackson-datatype-jsr310-2.21.4.jar:/Users/maiphutan/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.21.4/jackson-module-parameter-names-2.21.4.jar:/Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.5.15/spring-boot-starter-tomcat-3.5.15.jar:/Users/maiphutan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.55/tomcat-embed-core-10.1.55.jar:/Users/maiphutan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.55/tomcat-embed-websocket-10.1.55.jar:/Users/maiphutan/.m2/repository/org/springframework/spring-web/6.2.19/spring-web-6.2.19.jar:/Users/maiphutan/.m2/repository/org/springframework/spring-beans/6.2.19/spring-beans-6.2.19.jar:/Users/maiphutan/.m2/repository/io/micrometer/micrometer-observation/1.15.12/micrometer-observation-1.15.12.jar:/Users/maiphutan/.m2/repository/io/micrometer/micrometer-commons/1.15.12/micrometer-commons-1.15.12.jar:/Users/maiphutan/.m2/repository/org/springframework/spring-webmvc/6.2.19/spring-webmvc-6.2.19.jar:/Users/maiphutan/.m2/repository/org/springframework/spring-context/6.2.19/spring-context-6.2.19.jar:/Users/maiphutan/.m2/repository/org/springframework/spring-expression/6.2.19/spring-expression-6.2.19.jar:/Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-security/3.5.15/spring-boot-starter-security-3.5.15.jar:/Users/maiphutan/.m2/repository/org/springframework/spring-aop/6.2.19/spring-aop-6.2.19.jar:/Users/maiphutan/.m2/repository/org/springframework/security/spring-security-config/6.5.11/spring-security-config-6.5.11.jar:/Users/maiphutan/.m2/repository/org/springframework/security/spring-security-web/6.5.11/spring-security-web-6.5.11.jar:/Users/maiphutan/.m2/repository/io/jsonwebtoken/jjwt-api/0.12.6/jjwt-api-0.12.6.jar:/Users/maiphutan/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.21.4/jackson-databind-2.21.4.jar:/Users/maiphutan/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar:/Users/maiphutan/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.21.4/jackson-core-2.21.4.jar:/Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.5.15/spring-boot-starter-data-jpa-3.5.15.jar:/Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.5.15/spring-boot-starter-jdbc-3.5.15.jar:/Users/maiphutan/.m2/repository/com/zaxxer/HikariCP/6.3.3/HikariCP-6.3.3.jar:/Users/maiphutan/.m2/repository/org/springframework/spring-jdbc/6.2.19/spring-jdbc-6.2.19.jar:/Users/maiphutan/.m2/repository/org/hibernate/orm/hibernate-core/6.6.53.Final/hibernate-core-6.6.53.Final.jar:/Users/maiphutan/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/Users/maiphutan/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/Users/maiphutan/.m2/repository/org/jboss/logging/jboss-logging/3.6.3.Final/jboss-logging-3.6.3.Final.jar:/Users/maiphutan/.m2/repository/com/fasterxml/classmate/1.7.3/classmate-1.7.3.jar:/Users/maiphutan/.m2/repository/org/antlr/antlr4-runtime/4.13.2/antlr4-runtime-4.13.2.jar:/Users/maiphutan/.m2/repository/org/springframework/data/spring-data-jpa/3.5.12/spring-data-jpa-3.5.12.jar:/Users/maiphutan/.m2/repository/org/springframework/data/spring-data-commons/3.5.12/spring-data-commons-3.5.12.jar:/Users/maiphutan/.m2/repository/org/springframework/spring-orm/6.2.19/spring-orm-6.2.19.jar:/Users/maiphutan/.m2/repository/org/springframework/spring-tx/6.2.19/spring-tx-6.2.19.jar:/Users/maiphutan/.m2/repository/org/slf4j/slf4j-api/2.0.18/slf4j-api-2.0.18.jar:/Users/maiphutan/.m2/repository/org/springframework/spring-aspects/6.2.19/spring-aspects-6.2.19.jar:/Users/maiphutan/.m2/repository/org/aspectj/aspectjweaver/1.9.25.1/aspectjweaver-1.9.25.1.jar:/Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-starter-validation/3.5.15/spring-boot-starter-validation-3.5.15.jar:/Users/maiphutan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.55/tomcat-embed-el-10.1.55.jar:/Users/maiphutan/.m2/repository/org/hibernate/validator/hibernate-validator/8.0.3.Final/hibernate-validator-8.0.3.Final.jar:/Users/maiphutan/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar:/Users/maiphutan/.m2/repository/org/springdoc/springdoc-openapi-starter-webmvc-ui/2.8.8/springdoc-openapi-starter-webmvc-ui-2.8.8.jar:/Users/maiphutan/.m2/repository/org/springdoc/springdoc-openapi-starter-webmvc-api/2.8.8/springdoc-openapi-starter-webmvc-api-2.8.8.jar:/Users/maiphutan/.m2/repository/org/springdoc/springdoc-openapi-starter-common/2.8.8/springdoc-openapi-starter-common-2.8.8.jar:/Users/maiphutan/.m2/repository/io/swagger/core/v3/swagger-core-jakarta/2.2.30/swagger-core-jakarta-2.2.30.jar:/Users/maiphutan/.m2/repository/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar:/Users/maiphutan/.m2/repository/io/swagger/core/v3/swagger-annotations-jakarta/2.2.30/swagger-annotations-jakarta-2.2.30.jar:/Users/maiphutan/.m2/repository/io/swagger/core/v3/swagger-models-jakarta/2.2.30/swagger-models-jakarta-2.2.30.jar:/Users/maiphutan/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.21.4/jackson-dataformat-yaml-2.21.4.jar:/Users/maiphutan/.m2/repository/org/webjars/swagger-ui/5.21.0/swagger-ui-5.21.0.jar:/Users/maiphutan/.m2/repository/org/webjars/webjars-locator-lite/1.1.3/webjars-locator-lite-1.1.3.jar:/Users/maiphutan/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/maiphutan/.m2/repository/org/modelmapper/modelmapper/3.2.1/modelmapper-3.2.1.jar:/Users/maiphutan/.m2/repository/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar:/Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot/3.5.15/spring-boot-3.5.15.jar:/Users/maiphutan/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.5.15/spring-boot-autoconfigure-3.5.15.jar:/Users/maiphutan/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.5/jakarta.xml.bind-api-4.0.5.jar:/Users/maiphutan/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/Users/maiphutan/.m2/repository/org/springframework/spring-core/6.2.19/spring-core-6.2.19.jar:/Users/maiphutan/.m2/repository/org/springframework/spring-jcl/6.2.19/spring-jcl-6.2.19.jar:/Users/maiphutan/.m2/repository/org/springframework/security/spring-security-core/6.5.11/spring-security-core-6.5.11.jar:/Users/maiphutan/.m2/repository/org/springframework/security/spring-security-crypto/6.5.11/spring-security-crypto-6.5.11.jar: -sourcepath /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java: -s /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/target/generated-sources/annotations -processorpath /Users/maiphutan/.m2/repository/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar: -g -parameters --release 25 -encoding UTF-8 -XDuseUnsharedTable=true
+[DEBUG] incrementalBuildHelper#beforeRebuildExecution
+[INFO] Compiling 175 source files with javac [debug parameters release 25] to target/classes
+[DEBUG] incrementalBuildHelper#afterRebuildExecution
+[INFO] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/security/SecurityConfig.java: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/security/SecurityConfig.java uses or overrides a deprecated API.
+[INFO] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/security/SecurityConfig.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[7,40] cannot access com.lms.domain.course.repository.CourseClassRepository
+  bad source file: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/repository/CourseClassRepository.java
+    file does not contain class com.lms.domain.course.repository.CourseClassRepository
+    Please remove or make sure it appears in the correct subdirectory of the sourcepath.
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[22,19] cannot find symbol
+  symbol:   class CourseClassRepository
+  location: class com.lms.domain.course.service.CourseClassServiceImpl
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseServiceImpl.java:[23,19] cannot find symbol
+  symbol:   class CourseClassRepository
+  location: class com.lms.domain.course.service.CourseServiceImpl
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/Test.java:[8,11] cannot find symbol
+  symbol:   method setName(java.lang.String)
+  location: variable cc of type com.lms.domain.course.entity.CourseClass
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/dto/ApiResponse.java:[17,27] cannot find symbol
+  symbol:   method <T>builder()
+  location: class com.lms.common.dto.ApiResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/dto/ApiResponse.java:[25,27] cannot find symbol
+  symbol:   method <T>builder()
+  location: class com.lms.common.dto.ApiResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/dto/ApiResponse.java:[33,27] cannot find symbol
+  symbol:   method <T>builder()
+  location: class com.lms.common.dto.ApiResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/dto/PageResponse.java:[21,28] cannot find symbol
+  symbol:   method <T>builder()
+  location: class com.lms.common.dto.PageResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[23,36] cannot find symbol
+  symbol:   method builder()
+  location: class com.lms.common.dto.ErrorResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[33,36] cannot find symbol
+  symbol:   method builder()
+  location: class com.lms.common.dto.ErrorResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[43,36] cannot find symbol
+  symbol:   method builder()
+  location: class com.lms.common.dto.ErrorResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[53,36] cannot find symbol
+  symbol:   method builder()
+  location: class com.lms.common.dto.ErrorResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[69,36] cannot find symbol
+  symbol:   method builder()
+  location: class com.lms.common.dto.ErrorResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[78,9] cannot find symbol
+  symbol:   variable log
+  location: class com.lms.common.exception.GlobalExceptionHandler
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[80,36] cannot find symbol
+  symbol:   method builder()
+  location: class com.lms.common.dto.ErrorResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[30,58] cannot find symbol
+  symbol:   method getCourseId()
+  location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[34,19] cannot find symbol
+  symbol:   method setCourse(com.lms.domain.course.entity.Course)
+  location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[35,35] cannot find symbol
+  symbol:   method getName()
+  location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[36,42] cannot find symbol
+  symbol:   method getDescription()
+  location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[37,38] cannot find symbol
+  symbol:   method getDueDate()
+  location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[38,19] cannot find symbol
+  symbol:   method setMaxScore(request.ge[...]10.0))
+  location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[38,39] cannot find symbol
+  symbol:   method getMaxScore()
+  location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[38,71] cannot find symbol
+  symbol:   method getMaxScore()
+  location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[64,24] cannot find symbol
+  symbol:   method getCourse()
+  location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[64,59] cannot find symbol
+  symbol:   method getCourseId()
+  location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[65,65] cannot find symbol
+  symbol:   method getCourseId()
+  location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[67,23] cannot find symbol
+  symbol:   method setCourse(com.lms.domain.course.entity.Course)
+  location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[70,35] cannot find symbol
+  symbol:   method getName()
+  location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[71,42] cannot find symbol
+  symbol:   method getDescription()
+  location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[72,38] cannot find symbol
+  symbol:   method getDueDate()
+  location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[73,19] cannot find symbol
+  symbol:   method setMaxScore(request.ge[...]ore())
+  location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[73,39] cannot find symbol
+  symbol:   method getMaxScore()
+  location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[73,71] cannot find symbol
+  symbol:   method getMaxScore()
+  location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[73,98] cannot find symbol
+  symbol:   method getMaxScore()
+  location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[90,35] cannot find symbol
+  symbol:   method getCourse()
+  location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[33,70] cannot find symbol
+  symbol:   method getAssignmentId()
+  location: variable request of type com.lms.domain.assignment.dto.CreateSubmissionRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[40,19] cannot find symbol
+  symbol:   method setAssignment(com.lms.domain.assignment.entity.Assignment)
+  location: variable submission of type com.lms.domain.assignment.entity.Submission
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[41,19] cannot find symbol
+  symbol:   method setStudent(com.lms.domain.user.entity.User)
+  location: variable submission of type com.lms.domain.assignment.entity.Submission
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[42,38] cannot find symbol
+  symbol:   method getFileUrl()
+  location: variable request of type com.lms.domain.assignment.dto.CreateSubmissionRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[43,35] cannot find symbol
+  symbol:   method getNote()
+  location: variable request of type com.lms.domain.assignment.dto.CreateSubmissionRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[44,19] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable submission of type com.lms.domain.assignment.entity.Submission
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[70,36] cannot find symbol
+  symbol:   method getGrade()
+  location: variable request of type com.lms.domain.assignment.dto.GradeSubmissionRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[71,39] cannot find symbol
+  symbol:   method getFeedback()
+  location: variable request of type com.lms.domain.assignment.dto.GradeSubmissionRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[72,19] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable submission of type com.lms.domain.assignment.entity.Submission
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[89,39] cannot find symbol
+  symbol:   method getAssignment()
+  location: variable submission of type com.lms.domain.assignment.entity.Submission
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[90,36] cannot find symbol
+  symbol:   method getStudent()
+  location: variable submission of type com.lms.domain.assignment.entity.Submission
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[33,32] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.lms.domain.auth.dto.LoginRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[34,32] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.lms.domain.auth.dto.LoginRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[38,55] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.lms.domain.auth.dto.LoginRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[39,81] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.lms.domain.auth.dto.LoginRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[41,34] cannot find symbol
+  symbol:   method getStatus()
+  location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[46,70] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[48,29] cannot find symbol
+  symbol:   method builder()
+  location: class com.lms.domain.auth.dto.LoginResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[53,45] cannot find symbol
+  symbol:   method builder()
+  location: class com.lms.domain.auth.dto.LoginResponse.UserInfo
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[54,33] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[55,35] cannot find symbol
+  symbol:   method getName()
+  location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[56,36] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[57,35] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[58,40] cannot find symbol
+  symbol:   method getAvatarUrl()
+  location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[65,49] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.lms.domain.auth.dto.RegisterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[69,30] cannot find symbol
+  symbol:   method getRole()
+  location: variable request of type com.lms.domain.auth.dto.RegisterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[69,58] cannot find symbol
+  symbol:   method getRole()
+  location: variable request of type com.lms.domain.auth.dto.RegisterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[71,25] cannot find symbol
+  symbol:   method builder()
+  location: class com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[72,30] cannot find symbol
+  symbol:   method getName()
+  location: variable request of type com.lms.domain.auth.dto.RegisterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[73,31] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.lms.domain.auth.dto.RegisterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[74,57] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.lms.domain.auth.dto.RegisterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[84,38] cannot find symbol
+  symbol:   method getRefreshToken()
+  location: variable request of type com.lms.domain.auth.dto.RefreshTokenRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[97,29] cannot find symbol
+  symbol:   method builder()
+  location: class com.lms.domain.auth.dto.LoginResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[102,45] cannot find symbol
+  symbol:   method builder()
+  location: class com.lms.domain.auth.dto.LoginResponse.UserInfo
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[103,33] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[104,35] cannot find symbol
+  symbol:   method getName()
+  location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[105,36] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[106,35] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[107,40] cannot find symbol
+  symbol:   method getAvatarUrl()
+  location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[29,58] cannot find symbol
+  symbol:   method getCourseId()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[33,16] cannot find symbol
+  symbol:   method setCourse(com.lms.domain.course.entity.Course)
+  location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[34,32] cannot find symbol
+  symbol:   method getName()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[35,16] cannot find symbol
+  symbol:   method setSortOrder(request.ge[...]) : 0)
+  location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[35,37] cannot find symbol
+  symbol:   method getSortOrder()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[35,70] cannot find symbol
+  symbol:   method getSortOrder()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[61,21] cannot find symbol
+  symbol:   method getCourse()
+  location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[61,56] cannot find symbol
+  symbol:   method getCourseId()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[62,65] cannot find symbol
+  symbol:   method getCourseId()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[64,20] cannot find symbol
+  symbol:   method setCourse(com.lms.domain.course.entity.Course)
+  location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[67,32] cannot find symbol
+  symbol:   method getName()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[68,16] cannot find symbol
+  symbol:   method setSortOrder(request.ge[...]der())
+  location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[68,37] cannot find symbol
+  symbol:   method getSortOrder()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[68,70] cannot find symbol
+  symbol:   method getSortOrder()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[68,95] cannot find symbol
+  symbol:   method getSortOrder()
+  location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[85,32] cannot find symbol
+  symbol:   method getCourse()
+  location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[30,36] cannot find symbol
+  symbol:   method getName()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[31,40] cannot find symbol
+  symbol:   method getSemester()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[33,20] cannot find symbol
+  symbol:   method getInstructorId()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[34,62] cannot find symbol
+  symbol:   method getInstructorId()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[36,24] cannot find symbol
+  symbol:   method setInstructor(com.lms.domain.user.entity.User)
+  location: variable courseClass of type com.lms.domain.course.entity.CourseClass
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[63,36] cannot find symbol
+  symbol:   method getName()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[64,40] cannot find symbol
+  symbol:   method getSemester()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[66,20] cannot find symbol
+  symbol:   method getInstructorId()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[67,62] cannot find symbol
+  symbol:   method getInstructorId()
+  location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[69,24] cannot find symbol
+  symbol:   method setInstructor(com.lms.domain.user.entity.User)
+  location: variable courseClass of type com.lms.domain.course.entity.CourseClass
+[INFO] 100 errors 
+[INFO] -------------------------------------------------------------
+[DEBUG] Adding /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/target/generated-sources/annotations to the project compile source roots but NOT the actual compile source roots:
+  /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.456 s
+[INFO] Finished at: 2026-06-12T10:02:40+07:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.14.1:compile (default-compile) on project lms-be: Compilation failure: Compilation failure: 
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[7,40] cannot access com.lms.domain.course.repository.CourseClassRepository
+[ERROR]   bad source file: /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/repository/CourseClassRepository.java
+[ERROR]     file does not contain class com.lms.domain.course.repository.CourseClassRepository
+[ERROR]     Please remove or make sure it appears in the correct subdirectory of the sourcepath.
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[22,19] cannot find symbol
+[ERROR]   symbol:   class CourseClassRepository
+[ERROR]   location: class com.lms.domain.course.service.CourseClassServiceImpl
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseServiceImpl.java:[23,19] cannot find symbol
+[ERROR]   symbol:   class CourseClassRepository
+[ERROR]   location: class com.lms.domain.course.service.CourseServiceImpl
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/Test.java:[8,11] cannot find symbol
+[ERROR]   symbol:   method setName(java.lang.String)
+[ERROR]   location: variable cc of type com.lms.domain.course.entity.CourseClass
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/dto/ApiResponse.java:[17,27] cannot find symbol
+[ERROR]   symbol:   method <T>builder()
+[ERROR]   location: class com.lms.common.dto.ApiResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/dto/ApiResponse.java:[25,27] cannot find symbol
+[ERROR]   symbol:   method <T>builder()
+[ERROR]   location: class com.lms.common.dto.ApiResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/dto/ApiResponse.java:[33,27] cannot find symbol
+[ERROR]   symbol:   method <T>builder()
+[ERROR]   location: class com.lms.common.dto.ApiResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/dto/PageResponse.java:[21,28] cannot find symbol
+[ERROR]   symbol:   method <T>builder()
+[ERROR]   location: class com.lms.common.dto.PageResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[23,36] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.lms.common.dto.ErrorResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[33,36] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.lms.common.dto.ErrorResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[43,36] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.lms.common.dto.ErrorResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[53,36] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.lms.common.dto.ErrorResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[69,36] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.lms.common.dto.ErrorResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[78,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.lms.common.exception.GlobalExceptionHandler
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/common/exception/GlobalExceptionHandler.java:[80,36] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.lms.common.dto.ErrorResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[30,58] cannot find symbol
+[ERROR]   symbol:   method getCourseId()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[34,19] cannot find symbol
+[ERROR]   symbol:   method setCourse(com.lms.domain.course.entity.Course)
+[ERROR]   location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[35,35] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[36,42] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[37,38] cannot find symbol
+[ERROR]   symbol:   method getDueDate()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[38,19] cannot find symbol
+[ERROR]   symbol:   method setMaxScore(request.ge[...]10.0))
+[ERROR]   location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[38,39] cannot find symbol
+[ERROR]   symbol:   method getMaxScore()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[38,71] cannot find symbol
+[ERROR]   symbol:   method getMaxScore()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[64,24] cannot find symbol
+[ERROR]   symbol:   method getCourse()
+[ERROR]   location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[64,59] cannot find symbol
+[ERROR]   symbol:   method getCourseId()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[65,65] cannot find symbol
+[ERROR]   symbol:   method getCourseId()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[67,23] cannot find symbol
+[ERROR]   symbol:   method setCourse(com.lms.domain.course.entity.Course)
+[ERROR]   location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[70,35] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[71,42] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[72,38] cannot find symbol
+[ERROR]   symbol:   method getDueDate()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[73,19] cannot find symbol
+[ERROR]   symbol:   method setMaxScore(request.ge[...]ore())
+[ERROR]   location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[73,39] cannot find symbol
+[ERROR]   symbol:   method getMaxScore()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[73,71] cannot find symbol
+[ERROR]   symbol:   method getMaxScore()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateAssignmentRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[73,98] cannot find symbol
+[ERROR]   symbol:   method getMaxScore()
+[ERROR]   location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/AssignmentServiceImpl.java:[90,35] cannot find symbol
+[ERROR]   symbol:   method getCourse()
+[ERROR]   location: variable assignment of type com.lms.domain.assignment.entity.Assignment
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[33,70] cannot find symbol
+[ERROR]   symbol:   method getAssignmentId()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateSubmissionRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[40,19] cannot find symbol
+[ERROR]   symbol:   method setAssignment(com.lms.domain.assignment.entity.Assignment)
+[ERROR]   location: variable submission of type com.lms.domain.assignment.entity.Submission
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[41,19] cannot find symbol
+[ERROR]   symbol:   method setStudent(com.lms.domain.user.entity.User)
+[ERROR]   location: variable submission of type com.lms.domain.assignment.entity.Submission
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[42,38] cannot find symbol
+[ERROR]   symbol:   method getFileUrl()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateSubmissionRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[43,35] cannot find symbol
+[ERROR]   symbol:   method getNote()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.CreateSubmissionRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[44,19] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable submission of type com.lms.domain.assignment.entity.Submission
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[70,36] cannot find symbol
+[ERROR]   symbol:   method getGrade()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.GradeSubmissionRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[71,39] cannot find symbol
+[ERROR]   symbol:   method getFeedback()
+[ERROR]   location: variable request of type com.lms.domain.assignment.dto.GradeSubmissionRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[72,19] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable submission of type com.lms.domain.assignment.entity.Submission
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[89,39] cannot find symbol
+[ERROR]   symbol:   method getAssignment()
+[ERROR]   location: variable submission of type com.lms.domain.assignment.entity.Submission
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/assignment/service/SubmissionServiceImpl.java:[90,36] cannot find symbol
+[ERROR]   symbol:   method getStudent()
+[ERROR]   location: variable submission of type com.lms.domain.assignment.entity.Submission
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[33,32] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.lms.domain.auth.dto.LoginRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[34,32] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.lms.domain.auth.dto.LoginRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[38,55] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.lms.domain.auth.dto.LoginRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[39,81] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.lms.domain.auth.dto.LoginRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[41,34] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[46,70] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[48,29] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.lms.domain.auth.dto.LoginResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[53,45] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.lms.domain.auth.dto.LoginResponse.UserInfo
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[54,33] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[55,35] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[56,36] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[57,35] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[58,40] cannot find symbol
+[ERROR]   symbol:   method getAvatarUrl()
+[ERROR]   location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[65,49] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.lms.domain.auth.dto.RegisterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[69,30] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable request of type com.lms.domain.auth.dto.RegisterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[69,58] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable request of type com.lms.domain.auth.dto.RegisterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[71,25] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[72,30] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable request of type com.lms.domain.auth.dto.RegisterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[73,31] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.lms.domain.auth.dto.RegisterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[74,57] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.lms.domain.auth.dto.RegisterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[84,38] cannot find symbol
+[ERROR]   symbol:   method getRefreshToken()
+[ERROR]   location: variable request of type com.lms.domain.auth.dto.RefreshTokenRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[97,29] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.lms.domain.auth.dto.LoginResponse
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[102,45] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.lms.domain.auth.dto.LoginResponse.UserInfo
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[103,33] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[104,35] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[105,36] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[106,35] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/auth/service/AuthServiceImpl.java:[107,40] cannot find symbol
+[ERROR]   symbol:   method getAvatarUrl()
+[ERROR]   location: variable user of type com.lms.domain.user.entity.User
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[29,58] cannot find symbol
+[ERROR]   symbol:   method getCourseId()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[33,16] cannot find symbol
+[ERROR]   symbol:   method setCourse(com.lms.domain.course.entity.Course)
+[ERROR]   location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[34,32] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[35,16] cannot find symbol
+[ERROR]   symbol:   method setSortOrder(request.ge[...]) : 0)
+[ERROR]   location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[35,37] cannot find symbol
+[ERROR]   symbol:   method getSortOrder()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[35,70] cannot find symbol
+[ERROR]   symbol:   method getSortOrder()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[61,21] cannot find symbol
+[ERROR]   symbol:   method getCourse()
+[ERROR]   location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[61,56] cannot find symbol
+[ERROR]   symbol:   method getCourseId()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[62,65] cannot find symbol
+[ERROR]   symbol:   method getCourseId()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[64,20] cannot find symbol
+[ERROR]   symbol:   method setCourse(com.lms.domain.course.entity.Course)
+[ERROR]   location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[67,32] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[68,16] cannot find symbol
+[ERROR]   symbol:   method setSortOrder(request.ge[...]der())
+[ERROR]   location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[68,37] cannot find symbol
+[ERROR]   symbol:   method getSortOrder()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[68,70] cannot find symbol
+[ERROR]   symbol:   method getSortOrder()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseChapterRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[68,95] cannot find symbol
+[ERROR]   symbol:   method getSortOrder()
+[ERROR]   location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseChapterServiceImpl.java:[85,32] cannot find symbol
+[ERROR]   symbol:   method getCourse()
+[ERROR]   location: variable chapter of type com.lms.domain.course.entity.CourseChapter
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[30,36] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[31,40] cannot find symbol
+[ERROR]   symbol:   method getSemester()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[33,20] cannot find symbol
+[ERROR]   symbol:   method getInstructorId()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[34,62] cannot find symbol
+[ERROR]   symbol:   method getInstructorId()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[36,24] cannot find symbol
+[ERROR]   symbol:   method setInstructor(com.lms.domain.user.entity.User)
+[ERROR]   location: variable courseClass of type com.lms.domain.course.entity.CourseClass
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[63,36] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[64,40] cannot find symbol
+[ERROR]   symbol:   method getSemester()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[66,20] cannot find symbol
+[ERROR]   symbol:   method getInstructorId()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[67,62] cannot find symbol
+[ERROR]   symbol:   method getInstructorId()
+[ERROR]   location: variable request of type com.lms.domain.course.dto.CreateCourseClassRequest
+[ERROR] /Users/maiphutan/Downloads/Tài liệu/DOAN_LMS_BE_225/src/main/java/com/lms/domain/course/service/CourseClassServiceImpl.java:[69,24] cannot find symbol
+[ERROR]   symbol:   method setInstructor(com.lms.domain.user.entity.User)
+[ERROR]   location: variable courseClass of type com.lms.domain.course.entity.CourseClass
+[ERROR] -> [Help 1]
+org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.14.1:compile (default-compile) on project lms-be: Compilation failure
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:333)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:316)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:212)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:174)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:75)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:162)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:159)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:105)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:73)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:53)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:118)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:261)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:173)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:101)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:919)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:285)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:207)
+    at jdk.internal.reflect.DirectMethodHandleAccessor.invoke (DirectMethodHandleAccessor.java:104)
+    at java.lang.reflect.Method.invoke (Method.java:565)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:361)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+Caused by: org.apache.maven.plugin.compiler.CompilationFailureException: Compilation failure
+    at org.apache.maven.plugin.compiler.AbstractCompilerMojo.executeReal (AbstractCompilerMojo.java:1318)
+    at org.apache.maven.plugin.compiler.AbstractCompilerMojo.execute (AbstractCompilerMojo.java:708)
+    at org.apache.maven.plugin.compiler.CompilerMojo.execute (CompilerMojo.java:235)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:126)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:328)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:316)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:212)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:174)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:75)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:162)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:159)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:105)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:73)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:53)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:118)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:261)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:173)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:101)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:919)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:285)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:207)
+    at jdk.internal.reflect.DirectMethodHandleAccessor.invoke (DirectMethodHandleAccessor.java:104)
+    at java.lang.reflect.Method.invoke (Method.java:565)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:361)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+[ERROR] 
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+[DEBUG] Shutting down adapter factory; available factories [file-lock, rwlock-local, semaphore-local, noop]; available name mappers [discriminating, file-gaecv, file-gav, file-hgaecv, file-hgav, file-static, gaecv, gav, static]
+[DEBUG] Shutting down 'file-lock' factory
+[DEBUG] Shutting down 'rwlock-local' factory
+[DEBUG] Shutting down 'semaphore-local' factory
+[DEBUG] Shutting down 'noop' factory

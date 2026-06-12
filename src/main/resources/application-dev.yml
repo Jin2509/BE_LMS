@@ -4,7 +4,7 @@ spring:
   datasource:
     url: jdbc:sqlserver://localhost:1433;databaseName=HT_LMS;encrypt=false;trustServerCertificate=true
     username: sa
-    password: your_password
+    password: Maiphutan2509@
     driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
   jpa:
     hibernate:
