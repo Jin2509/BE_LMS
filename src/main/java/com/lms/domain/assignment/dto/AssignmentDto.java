@@ -7,6 +7,7 @@ import lombok.NoArgsConstructor;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
+import java.util.List;
 
 @Data
 @Builder
@@ -19,5 +20,6 @@ public class AssignmentDto {
     private String description;
     private LocalDateTime dueDate;
     private BigDecimal maxScore;
+    private List<AssignmentAttachmentDto> attachments;
     private LocalDateTime createdAt;
 }

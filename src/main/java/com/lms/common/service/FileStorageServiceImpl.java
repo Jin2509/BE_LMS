@@ -1,6 +1,7 @@
 package com.lms.common.service;
 
 import com.lms.common.exception.FileStorageException;
+import com.lms.common.exception.ResourceNotFoundException;
 import jakarta.annotation.PostConstruct;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.core.io.Resource;
@@ -10,7 +11,6 @@ import org.springframework.util.StringUtils;
 import org.springframework.web.multipart.MultipartFile;
 
 import java.io.IOException;
-import java.net.MalformedURLException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
@@ -64,23 +64,65 @@ public class FileStorageServiceImpl implements FileStorageService {
     }
 
     @Override
+    public Resource loadFileAsResource(String filePath) {
+        try {
+            String cleanFilePath = StringUtils.cleanPath(filePath == null ? "" : filePath);
+            while (cleanFilePath.startsWith("/")) {
+                cleanFilePath = cleanFilePath.substring(1);
+            }
+            if (cleanFilePath.startsWith("api/files/")) {
+                cleanFilePath = cleanFilePath.substring("api/files/".length());
+            } else if (cleanFilePath.startsWith("files/")) {
+                cleanFilePath = cleanFilePath.substring("files/".length());
+            }
+            if (!StringUtils.hasText(cleanFilePath) || cleanFilePath.contains("..")) {
+                throw new FileStorageException("Invalid file path");
+            }
+
+            Path file = this.fileStorageLocation.resolve(cleanFilePath).normalize();
+            return loadFileFromPath(file, cleanFilePath);
+        } catch (ResourceNotFoundException | FileStorageException ex) {
+            throw ex;
+        } catch (Exception ex) {
+            throw new FileStorageException("Could not read file " + filePath, ex);
+        }
+    }
+
+    @Override
     public Resource loadFileAsResource(String fileName, String directory) {
         try {
-            Path filePath = this.fileStorageLocation.resolve(directory).resolve(fileName).normalize();
-            Resource resource = new UrlResource(Objects.requireNonNull(filePath.toUri()));
-            if (resource.exists() && resource.isReadable()) {
-                return resource;
-            } else {
-                throw new FileStorageException("File not found " + fileName);
+            String cleanDirectory = StringUtils.cleanPath(directory);
+            String cleanFileName = StringUtils.cleanPath(fileName);
+            if (cleanDirectory.contains("..") || cleanFileName.contains("..") || cleanFileName.contains("/")) {
+                throw new FileStorageException("Invalid file path");
             }
-        } catch (MalformedURLException ex) {
-            throw new FileStorageException("File not found " + fileName, ex);
+
+            Path filePath = this.fileStorageLocation.resolve(cleanDirectory).resolve(cleanFileName).normalize();
+            return loadFileFromPath(filePath, cleanDirectory + "/" + cleanFileName);
+        } catch (ResourceNotFoundException | FileStorageException ex) {
+            throw ex;
+        } catch (Exception ex) {
+            throw new FileStorageException("Could not read file " + fileName, ex);
         }
     }
 
     @Override
     public String getFileUrl(String fileName, String directory) {
         return "/api/files/" + directory + "/" + fileName;
+    }
+
+    private Resource loadFileFromPath(Path filePath, String displayPath) throws IOException {
+        if (!filePath.startsWith(this.fileStorageLocation) || !Files.isRegularFile(filePath) || !Files.isReadable(filePath)) {
+            throw new ResourceNotFoundException("File not found: " + displayPath
+                    + " (looked in " + filePath + ")");
+        }
+
+        Resource resource = new UrlResource(filePath.toUri());
+        if (resource.exists() && resource.isReadable()) {
+            return resource;
+        }
+        throw new ResourceNotFoundException("File not readable: " + displayPath
+                + " (looked in " + filePath + ")");
     }
 
     private String getFileExtension(String fileName) {

@@ -1,14 +1,15 @@
 package com.lms.domain.assignment.service;
 
 import com.lms.common.exception.ResourceNotFoundException;
+import com.lms.domain.assignment.dto.AssignmentAttachmentDto;
 import com.lms.domain.assignment.dto.AssignmentDto;
 import com.lms.domain.assignment.dto.CreateAssignmentRequest;
 import com.lms.domain.assignment.entity.Assignment;
+import com.lms.domain.assignment.entity.AssignmentAttachment;
 import com.lms.domain.assignment.repository.AssignmentRepository;
 import com.lms.domain.course.entity.Course;
 import com.lms.domain.course.repository.CourseRepository;
 import lombok.RequiredArgsConstructor;
-import org.modelmapper.ModelMapper;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -22,7 +23,6 @@ public class AssignmentServiceImpl implements AssignmentService {
 
     private final AssignmentRepository assignmentRepository;
     private final CourseRepository courseRepository;
-    private final ModelMapper modelMapper;
 
     @Override
     @Transactional
@@ -42,6 +42,7 @@ public class AssignmentServiceImpl implements AssignmentService {
     }
 
     @Override
+    @Transactional(readOnly = true)
     public AssignmentDto getAssignmentById(Integer id) {
         Assignment assignment = assignmentRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Assignment not found"));
@@ -49,6 +50,7 @@ public class AssignmentServiceImpl implements AssignmentService {
     }
 
     @Override
+    @Transactional(readOnly = true)
     public List<AssignmentDto> getAllAssignments() {
         return assignmentRepository.findAll().stream()
                 .map(this::toDto)
@@ -56,6 +58,7 @@ public class AssignmentServiceImpl implements AssignmentService {
     }
 
     @Override
+    @Transactional(readOnly = true)
     public List<AssignmentDto> getAssignmentsByCourseId(Integer courseId) {
         return assignmentRepository.findByCourseId(courseId).stream()
                 .map(this::toDto)
@@ -93,8 +96,27 @@ public class AssignmentServiceImpl implements AssignmentService {
     }
 
     private AssignmentDto toDto(Assignment assignment) {
-        AssignmentDto dto = modelMapper.map(assignment, AssignmentDto.class);
-        dto.setCourseId(assignment.getCourse().getId());
-        return dto;
+        return AssignmentDto.builder()
+                .id(assignment.getId())
+                .courseId(assignment.getCourse().getId())
+                .name(assignment.getName())
+                .description(assignment.getDescription())
+                .dueDate(assignment.getDueDate())
+                .maxScore(assignment.getMaxScore())
+                .attachments(assignment.getAttachments().stream()
+                        .map(this::toAttachmentDto)
+                        .collect(Collectors.toList()))
+                .createdAt(assignment.getCreatedAt())
+                .build();
+    }
+
+    private AssignmentAttachmentDto toAttachmentDto(AssignmentAttachment attachment) {
+        return new AssignmentAttachmentDto(
+                attachment.getId(),
+                attachment.getAssignment().getId(),
+                attachment.getName(),
+                attachment.getUrl(),
+                attachment.getSize()
+        );
     }
 }

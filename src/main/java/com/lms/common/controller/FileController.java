@@ -12,19 +12,18 @@ import jakarta.servlet.http.HttpServletRequest;
 import java.io.IOException;
 
 @RestController
-@RequestMapping("/api/files")
+@RequestMapping({"/api/files", "/files"})
 @RequiredArgsConstructor
 public class FileController {
 
     private final FileStorageService fileStorageService;
 
-    @GetMapping("/{directory}/{fileName:.+}")
+    @GetMapping("/{*filePath}")
     public ResponseEntity<Resource> downloadFile(
-            @PathVariable String directory,
-            @PathVariable String fileName,
+            @PathVariable String filePath,
             HttpServletRequest request) {
 
-        Resource resource = fileStorageService.loadFileAsResource(fileName, directory);
+        Resource resource = fileStorageService.loadFileAsResource(filePath);
 
         String contentType = null;
         try {

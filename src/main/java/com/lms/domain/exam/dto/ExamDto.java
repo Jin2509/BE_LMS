@@ -23,5 +23,6 @@ public class ExamDto {
     private BigDecimal totalPoints;
     private String status;
     private List<ExamQuestionDto> questions;
+    private List<ExamAttachmentDto> attachments;
     private LocalDateTime createdAt;
 }

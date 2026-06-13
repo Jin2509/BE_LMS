@@ -4,9 +4,11 @@ import com.lms.common.exception.ResourceNotFoundException;
 import com.lms.domain.course.entity.Course;
 import com.lms.domain.course.repository.CourseRepository;
 import com.lms.domain.exam.dto.CreateExamRequest;
+import com.lms.domain.exam.dto.ExamAttachmentDto;
 import com.lms.domain.exam.dto.ExamDto;
 import com.lms.domain.exam.dto.ExamQuestionDto;
 import com.lms.domain.exam.entity.Exam;
+import com.lms.domain.exam.entity.ExamAttachment;
 import com.lms.domain.exam.entity.ExamQuestion;
 import com.lms.domain.exam.repository.ExamRepository;
 import lombok.RequiredArgsConstructor;
@@ -105,6 +107,9 @@ public class ExamServiceImpl implements ExamService {
         dto.setQuestions(exam.getQuestions().stream()
                 .map(this::toQuestionDto)
                 .collect(Collectors.toList()));
+        dto.setAttachments(exam.getAttachments().stream()
+                .map(this::toAttachmentDto)
+                .collect(Collectors.toList()));
         return dto;
     }
 
@@ -120,6 +125,16 @@ public class ExamServiceImpl implements ExamService {
                 .status(exam.getStatus())
                 .createdAt(exam.getCreatedAt())
                 .build();
+    }
+
+    private ExamAttachmentDto toAttachmentDto(ExamAttachment attachment) {
+        return new ExamAttachmentDto(
+                attachment.getId(),
+                attachment.getExam().getId(),
+                attachment.getName(),
+                attachment.getUrl(),
+                attachment.getSize()
+        );
     }
 
     private ExamQuestionDto toQuestionDto(ExamQuestion question) {

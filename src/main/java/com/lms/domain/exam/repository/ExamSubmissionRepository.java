@@ -12,4 +12,6 @@ public interface ExamSubmissionRepository extends JpaRepository<ExamSubmission, 
     List<ExamSubmission> findByExamId(Integer examId);
     Optional<ExamSubmission> findByIdAndExamId(Integer id, Integer examId);
     Optional<ExamSubmission> findFirstByExamIdAndStudentIdOrderBySubmittedAtDesc(Integer examId, Integer studentId);
+    ExamSubmission findByExamIdAndStudentId(Integer examId, Integer studentId);
+    List<ExamSubmission> findByStudentId(Integer studentId);
 }

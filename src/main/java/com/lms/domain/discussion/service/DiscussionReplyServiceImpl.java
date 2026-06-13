@@ -13,6 +13,7 @@ import org.modelmapper.ModelMapper;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.time.format.DateTimeFormatter;
 import java.util.List;
 import java.util.stream.Collectors;
 
@@ -23,6 +24,8 @@ public class DiscussionReplyServiceImpl implements DiscussionReplyService {
     private final DiscussionReplyRepository discussionReplyRepository;
     private final DiscussionRepository discussionRepository;
     private final ModelMapper modelMapper;
+
+    private static final DateTimeFormatter DATE_FORMATTER = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm");
 
     @Override
     @Transactional
@@ -66,8 +69,14 @@ public class DiscussionReplyServiceImpl implements DiscussionReplyService {
         DiscussionReplyDto dto = modelMapper.map(reply, DiscussionReplyDto.class);
         dto.setDiscussionId(reply.getDiscussion().getId());
         dto.setAuthorId(reply.getAuthor().getId());
-        // Also set author name for frontend
         dto.setAuthorName(reply.getAuthor().getName());
+        dto.setAuthorRole(reply.getAuthor().getRole());
+        
+        // Format time for frontend
+        if (reply.getCreatedAt() != null) {
+            dto.setTime(reply.getCreatedAt().format(DATE_FORMATTER));
+        }
+        
         return dto;
     }
 }

@@ -2,7 +2,7 @@ spring:
   application:
     name: lms-be
   datasource:
-    url: jdbc:sqlserver://localhost:1433;databaseName=HT_LMS2;encrypt=false;trustServerCertificate=true
+    url: jdbc:sqlserver://localhost:1433;databaseName=HT_LMS2;encrypt=false;trustServerCertificate=true;characterEncoding=utf-8;
     username: sa
     password: Maiphutan2509@
     driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver

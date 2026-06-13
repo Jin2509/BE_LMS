@@ -16,8 +16,10 @@ public class DiscussionReplyDto {
     private Integer discussionId;
     private Integer authorId;
     private String authorName;
+    private String authorRole;
     private String content;
     private LocalDateTime createdAt;
+    private String time;
     @Builder.Default
     private Integer likesCount = 0;
 }

@@ -6,16 +6,22 @@ import com.lms.domain.exam.dto.ExamDto;
 import com.lms.domain.exam.dto.ExamSubmissionDto;
 import com.lms.domain.exam.dto.GradeExamSubmissionRequest;
 import com.lms.domain.exam.dto.SubmitExamRequest;
+import com.lms.domain.exam.service.ExamAttachmentService;
 import com.lms.domain.exam.service.ExamService;
 import com.lms.domain.exam.service.ExamSubmissionService;
 import com.lms.security.CustomUserDetails;
 import com.lms.security.Roles;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
+import org.springframework.format.annotation.DateTimeFormat;
+import org.springframework.http.MediaType;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.multipart.MultipartFile;
 
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
 import java.util.List;
 
 @RestController
@@ -26,6 +32,7 @@ public class ExamController {
 
     private final ExamService examService;
     private final ExamSubmissionService examSubmissionService;
+    private final ExamAttachmentService examAttachmentService;
 
     @GetMapping
     public ApiResponse<List<ExamDto>> getAllExams(@RequestParam(required = false) Integer courseId) {
@@ -35,10 +42,38 @@ public class ExamController {
         return ApiResponse.success(examService.getAllExams());
     }
 
-    @PostMapping
+    @PostMapping(consumes = MediaType.APPLICATION_JSON_VALUE)
     @PreAuthorize(Roles.ADMIN_OR_TEACHER)
     public ApiResponse<ExamDto> createExam(@Valid @RequestBody CreateExamRequest request) {
         return ApiResponse.success(examService.createExam(request));
+    }
+
+    @PostMapping(consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
+    @PreAuthorize(Roles.ADMIN_OR_TEACHER)
+    public ApiResponse<ExamDto> createExamWithAttachments(
+            @RequestParam Integer courseId,
+            @RequestParam String name,
+            @RequestParam(required = false) String description,
+            @RequestParam @DateTimeFormat(iso = DateTimeFormat.ISO.DATE_TIME) LocalDateTime date,
+            @RequestParam Integer duration,
+            @RequestParam(required = false) BigDecimal totalPoints,
+            @RequestParam(required = false, name = "attachments") List<MultipartFile> attachments) {
+        CreateExamRequest request = CreateExamRequest.builder()
+                .courseId(courseId)
+                .name(name)
+                .description(description)
+                .date(date)
+                .duration(duration)
+                .totalPoints(totalPoints)
+                .build();
+
+        ExamDto exam = examService.createExam(request);
+        if (attachments != null) {
+            attachments.stream()
+                    .filter(file -> file != null && !file.isEmpty())
+                    .forEach(file -> examAttachmentService.createAttachment(exam.getId(), file));
+        }
+        return ApiResponse.success(examService.getExamById(exam.getId()));
     }
 
     @GetMapping("/{id}")
