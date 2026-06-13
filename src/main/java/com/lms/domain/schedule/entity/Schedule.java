@@ -5,14 +5,16 @@ import com.lms.domain.user.entity.User;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
-import lombok.Data;
+import lombok.Getter;
 import lombok.NoArgsConstructor;
+import lombok.Setter;
 
 import java.time.LocalTime;
 
 @Entity
 @Table(name = "schedule")
-@Data
+@Getter
+@Setter
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
@@ -48,5 +50,6 @@ public class Schedule {
     private String room;
 
     @Column(name = "color")
+    @Builder.Default
     private String color = "#3B82F6";
 }

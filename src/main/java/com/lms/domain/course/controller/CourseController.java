@@ -9,9 +9,11 @@ import com.lms.domain.course.dto.CreateCourseRequest;
 import com.lms.domain.course.service.CourseChapterService;
 import com.lms.domain.course.service.CourseMaterialService;
 import com.lms.domain.course.service.CourseService;
+import com.lms.security.Roles;
 import jakarta.validation.Valid;
 import lombok.Data;
 import lombok.RequiredArgsConstructor;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
 
@@ -20,6 +22,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/courses")
 @RequiredArgsConstructor
+@PreAuthorize(Roles.AUTHENTICATED)
 public class CourseController {
 
     private final CourseService courseService;
@@ -27,6 +30,7 @@ public class CourseController {
     private final CourseMaterialService courseMaterialService;
 
     @PostMapping
+    @PreAuthorize(Roles.ADMIN_OR_TEACHER)
     public ApiResponse<CourseDto> createCourse(@Valid @RequestBody CreateCourseRequest request) {
         return ApiResponse.success(courseService.createCourse(request));
     }
@@ -47,11 +51,13 @@ public class CourseController {
     }
 
     @PutMapping("/{id}")
+    @PreAuthorize(Roles.ADMIN_OR_TEACHER)
     public ApiResponse<CourseDto> updateCourse(@PathVariable Integer id, @Valid @RequestBody CreateCourseRequest request) {
         return ApiResponse.success(courseService.updateCourse(id, request));
     }
 
     @DeleteMapping("/{id}")
+    @PreAuthorize(Roles.ADMIN_OR_TEACHER)
     public ApiResponse<Void> deleteCourse(@PathVariable Integer id) {
         courseService.deleteCourse(id);
         return ApiResponse.success(null);
@@ -59,6 +65,7 @@ public class CourseController {
 
     // Chapter endpoints for frontend
     @PostMapping("/{courseId}/chapters")
+    @PreAuthorize(Roles.ADMIN_OR_TEACHER)
     public ApiResponse<CourseChapterDto> createChapter(
             @PathVariable Integer courseId,
             @RequestBody CreateChapterRequest request) {
@@ -70,6 +77,7 @@ public class CourseController {
 
     // Material endpoints for frontend
     @PostMapping("/{courseId}/chapters/{chapterId}/materials")
+    @PreAuthorize(Roles.ADMIN_OR_TEACHER)
     public ApiResponse<CourseMaterialDto> uploadMaterial(
             @PathVariable Integer courseId,
             @PathVariable Integer chapterId,
@@ -88,6 +96,7 @@ public class CourseController {
     }
 
     @DeleteMapping("/{courseId}/chapters/{chapterId}/materials/{materialId}")
+    @PreAuthorize(Roles.ADMIN_OR_TEACHER)
     public ApiResponse<Void> deleteMaterial(
             @PathVariable Integer courseId,
             @PathVariable Integer chapterId,

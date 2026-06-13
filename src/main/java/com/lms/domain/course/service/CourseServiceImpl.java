@@ -9,11 +9,9 @@ import com.lms.domain.course.entity.CourseClass;
 import com.lms.domain.course.repository.CourseClassRepository;
 import com.lms.domain.course.repository.CourseRepository;
 import lombok.RequiredArgsConstructor;
-import org.modelmapper.ModelMapper;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import java.time.format.DateTimeFormatter;
 import java.util.List;
 import java.util.stream.Collectors;
 
@@ -24,9 +22,6 @@ public class CourseServiceImpl implements CourseService {
     private final CourseRepository courseRepository;
     private final CourseClassRepository courseClassRepository;
     private final CourseChapterService courseChapterService;
-    private final ModelMapper modelMapper;
-
-    private static final DateTimeFormatter DATE_FORMATTER = DateTimeFormatter.ofPattern("dd/MM/yyyy");
 
     @Override
     @Transactional
@@ -95,9 +90,14 @@ public class CourseServiceImpl implements CourseService {
     }
 
     private CourseDto toDto(Course course) {
-        CourseDto dto = modelMapper.map(course, CourseDto.class);
+        CourseDto dto = new CourseDto();
+        dto.setId(course.getId());
         dto.setClassId(course.getCourseClass().getId());
-        
+        dto.setName(course.getName());
+        dto.setDescription(course.getDescription());
+        dto.setThumbnailUrl(course.getThumbnailUrl());
+        dto.setCreatedAt(course.getCreatedAt());
+
         // Set instructor name
         if (course.getCourseClass().getInstructor() != null) {
             dto.setInstructor(course.getCourseClass().getInstructor().getName());

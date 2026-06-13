@@ -12,6 +12,8 @@ import lombok.NoArgsConstructor;
 public class UpdateProfileRequest {
 
     private String name;
+    private String email;
+    private String studentId;
     private String phone;
     private String bio;
     private String avatar;

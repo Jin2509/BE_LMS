@@ -1,34 +1,68 @@
 package com.lms.domain.user.service;
 
+import com.lms.common.exception.BadRequestException;
+import com.lms.common.exception.ConflictException;
 import com.lms.common.exception.ResourceNotFoundException;
 import com.lms.domain.user.dto.*;
 import com.lms.domain.user.entity.User;
+import com.lms.domain.user.repository.RoleRepository;
 import com.lms.domain.user.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Sort;
+import org.springframework.data.jpa.domain.Specification;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.util.StringUtils;
 import org.springframework.web.multipart.MultipartFile;
 
 import java.time.format.DateTimeFormatter;
+import java.util.List;
+import java.util.stream.Collectors;
 
 @Service
 @RequiredArgsConstructor
 public class UserServiceImpl implements UserService {
 
     private final UserRepository userRepository;
+    private final RoleRepository roleRepository;
     private final PasswordEncoder passwordEncoder;
 
     private static final DateTimeFormatter FORMATTER = DateTimeFormatter.ofPattern("yyyy-MM-dd");
 
     @Override
     public Page<UserDto> getAllUsers(String search, String role, String status, int page, int limit) {
-        PageRequest pageRequest = PageRequest.of(page, limit, Sort.by("createdAt").descending());
+        if (page < 0 || limit < 1) {
+            throw new BadRequestException("Thông tin phân trang không hợp lệ");
+        }
 
-        return userRepository.findAll(pageRequest).map(this::toUserDto);
+        PageRequest pageRequest = PageRequest.of(page, limit, Sort.by("createdAt").descending());
+        Specification<User> spec = buildUserSpec(search, role, status);
+        if (spec == null) {
+            return userRepository.findAll(pageRequest).map(this::toUserDto);
+        }
+        return userRepository.findAll(spec, pageRequest).map(this::toUserDto);
+    }
+
+    @Override
+    public List<UserDto> getAllUsers(String search, String role, String status) {
+        Specification<User> spec = buildUserSpec(search, role, status);
+        Sort sort = Sort.by("createdAt").descending();
+        if (spec == null) {
+            return userRepository.findAll(sort).stream().map(this::toUserDto).collect(Collectors.toList());
+        }
+        return userRepository.findAll(spec, sort).stream().map(this::toUserDto).collect(Collectors.toList());
+    }
+
+    @Override
+    public List<String> getAllRoles() {
+        return roleRepository.findAll().stream()
+                .map(role -> role.getName().toUpperCase())
+                .distinct()
+                .sorted()
+                .collect(Collectors.toList());
     }
 
     @Override
@@ -41,18 +75,28 @@ public class UserServiceImpl implements UserService {
     @Override
     @Transactional
     public UserDto createUser(UserDto request) {
-        if (userRepository.existsByEmail(request.getEmail())) {
-            throw new RuntimeException("Email đã được sử dụng");
+        String name = normalizeRequired(request.getName(), "Họ và tên không được để trống");
+        String email = normalizeEmail(request.getEmail());
+        String role = normalizeRole(request.getRole());
+        String status = normalizeStatus(request.getStatus());
+        String codeId = normalizeBlank(request.getStudentId());
+
+        if (userRepository.existsByEmail(email)) {
+            throw new ConflictException("Email đã được sử dụng");
+        }
+        if (StringUtils.hasText(codeId) && userRepository.existsByCodeId(codeId)) {
+            throw new ConflictException("MSSV/Mã GV đã được sử dụng");
         }
 
         User user = User.builder()
-                .name(request.getName())
-                .email(request.getEmail())
+                .name(name)
+                .email(email)
                 .password(passwordEncoder.encode("password"))
-                .role(request.getRole() != null ? request.getRole().toUpperCase() : "STUDENT")
-                .status(request.getStatus() != null ? request.getStatus().toUpperCase() : "ACTIVE")
-                .phone(request.getPhone())
-                .avatarUrl(request.getAvatar())
+                .role(role)
+                .status(status)
+                .codeId(codeId)
+                .phone(normalizeBlank(request.getPhone()))
+                .avatarUrl(normalizeBlank(request.getAvatar()))
                 .build();
 
         User saved = userRepository.save(user);
@@ -65,11 +109,27 @@ public class UserServiceImpl implements UserService {
         User user = userRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("User", id));
 
-        if (request.getName() != null) user.setName(request.getName());
-        if (request.getPhone() != null) user.setPhone(request.getPhone());
-        if (request.getAvatar() != null) user.setAvatarUrl(request.getAvatar());
-        if (request.getStatus() != null) user.setStatus(request.getStatus().toUpperCase());
-        if (request.getRole() != null) user.setRole(request.getRole().toUpperCase());
+        if (request.getName() != null) {
+            user.setName(normalizeRequired(request.getName(), "Họ và tên không được để trống"));
+        }
+        if (request.getEmail() != null) {
+            String email = normalizeEmail(request.getEmail());
+            if (userRepository.existsByEmailAndIdNot(email, id)) {
+                throw new ConflictException("Email đã được sử dụng");
+            }
+            user.setEmail(email);
+        }
+        if (request.getStudentId() != null) {
+            String codeId = normalizeBlank(request.getStudentId());
+            if (StringUtils.hasText(codeId) && userRepository.existsByCodeIdAndIdNot(codeId, id)) {
+                throw new ConflictException("MSSV/Mã GV đã được sử dụng");
+            }
+            user.setCodeId(codeId);
+        }
+        if (request.getPhone() != null) user.setPhone(normalizeBlank(request.getPhone()));
+        if (request.getAvatar() != null) user.setAvatarUrl(normalizeBlank(request.getAvatar()));
+        if (request.getStatus() != null) user.setStatus(normalizeStatus(request.getStatus()));
+        if (request.getRole() != null) user.setRole(normalizeRole(request.getRole()));
 
         return toUserDto(userRepository.save(user));
     }
@@ -148,8 +208,9 @@ public class UserServiceImpl implements UserService {
                 .id(user.getId())
                 .name(user.getName())
                 .email(user.getEmail())
-                .role(user.getRole())
-                .status(user.getStatus())
+                .role(user.getRole() != null ? user.getRole().toLowerCase() : null)
+                .status(user.getStatus() != null ? user.getStatus().toLowerCase() : null)
+                .studentId(user.getCodeId())
                 .phone(user.getPhone())
                 .avatar(user.getAvatarUrl())
                 .createdAt(user.getCreatedAt() != null
@@ -157,5 +218,68 @@ public class UserServiceImpl implements UserService {
                 .updatedAt(user.getUpdatedAt() != null
                         ? user.getUpdatedAt().format(FORMATTER) : null)
                 .build();
+    }
+
+    private Specification<User> buildUserSpec(String search, String role, String status) {
+        Specification<User> spec = null;
+
+        if (StringUtils.hasText(search)) {
+            String lowered = "%" + search.trim().toLowerCase() + "%";
+            Specification<User> searchSpec = (root, query, cb) -> cb.or(
+                    cb.like(cb.lower(root.get("name")), lowered),
+                    cb.like(cb.lower(root.get("email")), lowered),
+                    cb.like(cb.lower(root.get("codeId")), lowered)
+            );
+            spec = searchSpec;
+        }
+
+        if (StringUtils.hasText(role)) {
+            String normalizedRole = role.trim().toLowerCase();
+            Specification<User> roleSpec = (root, query, cb) -> cb.equal(cb.lower(root.get("role")), normalizedRole);
+            spec = spec == null ? roleSpec : spec.and(roleSpec);
+        }
+
+        if (StringUtils.hasText(status)) {
+            String normalizedStatus = status.trim().toLowerCase();
+            Specification<User> statusSpec = (root, query, cb) -> cb.equal(cb.lower(root.get("status")), normalizedStatus);
+            spec = spec == null ? statusSpec : spec.and(statusSpec);
+        }
+
+        return spec;
+    }
+
+    private String normalizeRequired(String value, String message) {
+        if (!StringUtils.hasText(value)) {
+            throw new BadRequestException(message);
+        }
+        return value.trim();
+    }
+
+    private String normalizeEmail(String email) {
+        String normalized = normalizeRequired(email, "Email không được để trống").toLowerCase();
+        if (!normalized.matches("^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$")) {
+            throw new BadRequestException("Email không hợp lệ");
+        }
+        return normalized;
+    }
+
+    private String normalizeRole(String role) {
+        String normalized = StringUtils.hasText(role) ? role.trim().toLowerCase() : "student";
+        if (!List.of("admin", "teacher", "student").contains(normalized)) {
+            throw new BadRequestException("Vai trò không hợp lệ");
+        }
+        return normalized;
+    }
+
+    private String normalizeStatus(String status) {
+        String normalized = StringUtils.hasText(status) ? status.trim().toLowerCase() : "active";
+        if (!List.of("active", "inactive").contains(normalized)) {
+            throw new BadRequestException("Trạng thái không hợp lệ");
+        }
+        return normalized;
+    }
+
+    private String normalizeBlank(String value) {
+        return StringUtils.hasText(value) ? value.trim() : null;
     }
 }

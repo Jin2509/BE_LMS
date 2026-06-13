@@ -66,7 +66,10 @@ public class AuthServiceImpl implements AuthService {
             throw new ConflictException("Email is already in use");
         }
 
-        String role = request.getRole() != null ? request.getRole() : "student";
+        String role = "student";
+        if (request.getRole() != null && !request.getRole().equalsIgnoreCase("student")) {
+            throw new BadRequestException("Chỉ được đăng ký với vai trò student");
+        }
 
         User user = User.builder()
                 .name(request.getName())

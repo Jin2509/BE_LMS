@@ -15,6 +15,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.nio.file.StandardCopyOption;
+import java.util.Objects;
 import java.util.UUID;
 
 @Service
@@ -39,7 +40,8 @@ public class FileStorageServiceImpl implements FileStorageService {
 
     @Override
     public String storeFile(MultipartFile file, String directory) {
-        String originalFileName = StringUtils.cleanPath(file.getOriginalFilename() != null ? file.getOriginalFilename() : "file");
+        String originalFileName = Objects.requireNonNullElse(file.getOriginalFilename(), "file");
+        originalFileName = StringUtils.cleanPath(originalFileName);
 
         try {
             if (originalFileName.contains("..")) {
@@ -65,8 +67,8 @@ public class FileStorageServiceImpl implements FileStorageService {
     public Resource loadFileAsResource(String fileName, String directory) {
         try {
             Path filePath = this.fileStorageLocation.resolve(directory).resolve(fileName).normalize();
-            Resource resource = new UrlResource(filePath.toUri());
-            if (resource.exists()) {
+            Resource resource = new UrlResource(Objects.requireNonNull(filePath.toUri()));
+            if (resource.exists() && resource.isReadable()) {
                 return resource;
             } else {
                 throw new FileStorageException("File not found " + fileName);

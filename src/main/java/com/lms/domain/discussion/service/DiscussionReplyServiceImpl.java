@@ -8,7 +8,6 @@ import com.lms.domain.discussion.entity.DiscussionReply;
 import com.lms.domain.discussion.repository.DiscussionReplyRepository;
 import com.lms.domain.discussion.repository.DiscussionRepository;
 import com.lms.domain.user.entity.User;
-import com.lms.domain.user.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.modelmapper.ModelMapper;
 import org.springframework.stereotype.Service;
@@ -23,17 +22,13 @@ public class DiscussionReplyServiceImpl implements DiscussionReplyService {
 
     private final DiscussionReplyRepository discussionReplyRepository;
     private final DiscussionRepository discussionRepository;
-    private final UserRepository userRepository;
     private final ModelMapper modelMapper;
 
     @Override
     @Transactional
-    public DiscussionReplyDto createDiscussionReply(CreateDiscussionReplyRequest request, Integer authorId) {
-        Discussion discussion = discussionRepository.findById(request.getDiscussionId())
+    public DiscussionReplyDto createDiscussionReply(Integer discussionId, CreateDiscussionReplyRequest request, User author) {
+        Discussion discussion = discussionRepository.findById(discussionId)
                 .orElseThrow(() -> new ResourceNotFoundException("Discussion not found"));
-
-        User author = userRepository.findById(authorId)
-                .orElseThrow(() -> new ResourceNotFoundException("Author not found"));
 
         DiscussionReply reply = new DiscussionReply();
         reply.setDiscussion(discussion);
@@ -71,6 +66,8 @@ public class DiscussionReplyServiceImpl implements DiscussionReplyService {
         DiscussionReplyDto dto = modelMapper.map(reply, DiscussionReplyDto.class);
         dto.setDiscussionId(reply.getDiscussion().getId());
         dto.setAuthorId(reply.getAuthor().getId());
+        // Also set author name for frontend
+        dto.setAuthorName(reply.getAuthor().getName());
         return dto;
     }
 }

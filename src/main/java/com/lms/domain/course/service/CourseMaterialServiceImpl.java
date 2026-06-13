@@ -9,7 +9,6 @@ import com.lms.domain.course.entity.CourseMaterial;
 import com.lms.domain.course.repository.CourseChapterRepository;
 import com.lms.domain.course.repository.CourseMaterialRepository;
 import lombok.RequiredArgsConstructor;
-import org.modelmapper.ModelMapper;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.multipart.MultipartFile;
@@ -24,7 +23,6 @@ public class CourseMaterialServiceImpl implements CourseMaterialService {
     private final CourseMaterialRepository courseMaterialRepository;
     private final CourseChapterRepository courseChapterRepository;
     private final FileStorageService fileStorageService;
-    private final ModelMapper modelMapper;
 
     @Override
     @Transactional
@@ -109,8 +107,14 @@ public class CourseMaterialServiceImpl implements CourseMaterialService {
     }
 
     private CourseMaterialDto toDto(CourseMaterial material) {
-        CourseMaterialDto dto = modelMapper.map(material, CourseMaterialDto.class);
+        CourseMaterialDto dto = new CourseMaterialDto();
+        dto.setId(material.getId());
         dto.setChapterId(material.getChapter().getId());
+        dto.setName(material.getName());
+        dto.setType(material.getType());
+        dto.setUrl(material.getUrl());
+        dto.setSize(material.getSize());
+        dto.setCreatedAt(material.getCreatedAt());
         return dto;
     }
 

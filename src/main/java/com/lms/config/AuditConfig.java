@@ -17,10 +17,10 @@ public class AuditConfig {
     public AuditorAware<String> auditorProvider() {
         return () -> {
             Authentication auth = SecurityContextHolder.getContext().getAuthentication();
-            if (auth == null || !auth.isAuthenticated() || auth.getName().equals("anonymousUser")) {
+            if (auth == null || !auth.isAuthenticated() || "anonymousUser".equals(auth.getName())) {
                 return Optional.of("system");
             }
-            return Optional.of(auth.getName());
+            return Optional.ofNullable(auth.getName()).filter(name -> !name.isBlank()).or(() -> Optional.of("system"));
         };
     }
 }

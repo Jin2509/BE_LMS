@@ -12,6 +12,7 @@ public interface SubmissionService {
     SubmissionDto createSubmissionWithFile(Integer assignmentId, Integer studentId, String note, MultipartFile file);
     SubmissionDto getSubmissionById(Integer id);
     List<SubmissionDto> getSubmissionsByAssignmentId(Integer assignmentId);
+    List<SubmissionDto> getSubmissionsByStudentId(Integer studentId);
     SubmissionDto gradeSubmission(Integer id, GradeSubmissionRequest request);
     void deleteSubmission(Integer id);
 }

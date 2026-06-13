@@ -9,4 +9,5 @@ import java.util.List;
 @Repository
 public interface SubmissionRepository extends JpaRepository<Submission, Integer> {
     List<Submission> findByAssignmentId(Integer assignmentId);
+    List<Submission> findByStudentId(Integer studentId);
 }

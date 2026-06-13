@@ -4,8 +4,9 @@ import com.lms.domain.user.entity.User;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
-import lombok.Data;
+import lombok.Getter;
 import lombok.NoArgsConstructor;
+import lombok.Setter;
 import org.hibernate.annotations.CreationTimestamp;
 import org.hibernate.annotations.UpdateTimestamp;
 
@@ -14,7 +15,8 @@ import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "submissions")
-@Data
+@Getter
+@Setter
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
@@ -44,6 +46,7 @@ public class Submission {
     private String feedback;
 
     @Column(name = "status")
+    @Builder.Default
     private String status = "submitted"; // pending, submitted, graded
 
     @CreationTimestamp

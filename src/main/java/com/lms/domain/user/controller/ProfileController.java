@@ -4,8 +4,10 @@ import com.lms.domain.user.dto.ChangePasswordRequest;
 import com.lms.domain.user.dto.UpdateProfileRequest;
 import com.lms.domain.user.dto.UserProfileDto;
 import com.lms.domain.user.service.UserService;
+import com.lms.security.Roles;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
 
@@ -14,6 +16,7 @@ import java.util.Map;
 @RestController
 @RequestMapping("/api/users")
 @RequiredArgsConstructor
+@PreAuthorize(Roles.AUTHENTICATED)
 public class ProfileController {
 
     private final UserService userService;

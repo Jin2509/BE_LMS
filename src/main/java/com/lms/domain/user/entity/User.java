@@ -17,7 +17,7 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Entity
-@Table(name = "USERSS")
+@Table(name = "USERSS",schema = "dbo")
 public class User {
 
     @Id

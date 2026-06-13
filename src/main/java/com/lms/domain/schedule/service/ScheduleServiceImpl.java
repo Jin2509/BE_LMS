@@ -59,6 +59,13 @@ public class ScheduleServiceImpl implements ScheduleService {
     }
 
     @Override
+    public List<ScheduleDto> getAllSchedules() {
+        return scheduleRepository.findAll().stream()
+                .map(this::toDto)
+                .collect(Collectors.toList());
+    }
+
+    @Override
     public List<ScheduleDto> getSchedulesByCourseId(Integer courseId) {
         return scheduleRepository.findByCourseId(courseId).stream()
                 .map(this::toDto)

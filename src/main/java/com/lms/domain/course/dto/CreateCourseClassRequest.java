@@ -6,6 +6,8 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import java.util.List;
+
 @Data
 @Builder
 @NoArgsConstructor
@@ -15,5 +17,7 @@ public class CreateCourseClassRequest {
     private String name;
     @NotBlank
     private String semester;
+    private Integer courseId;
     private Integer instructorId;
+    private List<String> studentIds;
 }

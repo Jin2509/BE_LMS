@@ -3,28 +3,44 @@ package com.lms.domain.user.controller;
 import com.lms.domain.user.dto.UpdateProfileRequest;
 import com.lms.domain.user.dto.UserDto;
 import com.lms.domain.user.service.UserService;
+import com.lms.security.Roles;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
+import org.springframework.data.web.PagedModel;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.List;
 import java.util.Map;
 
 @RestController
 @RequestMapping("/api/users")
 @RequiredArgsConstructor
+@PreAuthorize(Roles.ADMIN_ONLY)
 public class UserController {
 
     private final UserService userService;
 
     @GetMapping
-    public ResponseEntity<Page<UserDto>> getAllUsers(
+    public ResponseEntity<?> getAllUsers(
+            @RequestParam(required = false) String query,
             @RequestParam(required = false) String search,
             @RequestParam(required = false) String role,
             @RequestParam(required = false) String status,
-            @RequestParam(defaultValue = "0") int page,
-            @RequestParam(defaultValue = "20") int limit) {
-        return ResponseEntity.ok(userService.getAllUsers(search, role, status, page, limit));
+            @RequestParam(required = false) Integer page,
+            @RequestParam(required = false) Integer limit) {
+        String keyword = query != null ? query : search;
+        if (page == null && limit == null) {
+            return ResponseEntity.ok(userService.getAllUsers(keyword, role, status));
+        }
+        Page<UserDto> users = userService.getAllUsers(keyword, role, status, page == null ? 0 : page, limit == null ? 20 : limit);
+        return ResponseEntity.ok(new PagedModel<>(users));
+    }
+
+    @GetMapping("/roles")
+    public ResponseEntity<List<String>> getAllRoles() {
+        return ResponseEntity.ok(userService.getAllRoles());
     }
 
     @GetMapping("/{id}")

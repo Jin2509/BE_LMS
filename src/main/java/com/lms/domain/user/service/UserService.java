@@ -4,9 +4,15 @@ import com.lms.domain.user.dto.*;
 import org.springframework.data.domain.Page;
 import org.springframework.web.multipart.MultipartFile;
 
+import java.util.List;
+
 public interface UserService {
 
     Page<UserDto> getAllUsers(String search, String role, String status, int page, int limit);
+
+    List<UserDto> getAllUsers(String search, String role, String status);
+
+    List<String> getAllRoles();
 
     UserDto getUserById(Integer id);
 

@@ -5,6 +5,7 @@ import com.lms.domain.course.entity.Course;
 import com.lms.domain.course.repository.CourseRepository;
 import com.lms.domain.discussion.dto.CreateDiscussionRequest;
 import com.lms.domain.discussion.dto.DiscussionDto;
+import com.lms.domain.discussion.dto.DiscussionReplyDto;
 import com.lms.domain.discussion.entity.Discussion;
 import com.lms.domain.discussion.repository.DiscussionRepository;
 import com.lms.domain.user.entity.User;
@@ -14,6 +15,7 @@ import org.modelmapper.ModelMapper;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.time.format.DateTimeFormatter;
 import java.util.List;
 import java.util.stream.Collectors;
 
@@ -24,7 +26,10 @@ public class DiscussionServiceImpl implements DiscussionService {
     private final DiscussionRepository discussionRepository;
     private final CourseRepository courseRepository;
     private final UserRepository userRepository;
+    private final DiscussionReplyService discussionReplyService;
     private final ModelMapper modelMapper;
+
+    private static final DateTimeFormatter DATE_FORMATTER = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm");
 
     @Override
     @Transactional
@@ -49,13 +54,20 @@ public class DiscussionServiceImpl implements DiscussionService {
     public DiscussionDto getDiscussionById(Integer id) {
         Discussion discussion = discussionRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Discussion not found"));
-        return toDto(discussion);
+        return toDto(discussion, true);
+    }
+
+    @Override
+    public List<DiscussionDto> getAllDiscussions() {
+        return discussionRepository.findAll().stream()
+                .map(d -> toDto(d, false))
+                .collect(Collectors.toList());
     }
 
     @Override
     public List<DiscussionDto> getDiscussionsByCourseId(Integer courseId) {
         return discussionRepository.findByCourseId(courseId).stream()
-                .map(this::toDto)
+                .map(d -> toDto(d, false))
                 .collect(Collectors.toList());
     }
 
@@ -88,9 +100,29 @@ public class DiscussionServiceImpl implements DiscussionService {
     }
 
     private DiscussionDto toDto(Discussion discussion) {
+        return toDto(discussion, false);
+    }
+
+    private DiscussionDto toDto(Discussion discussion, boolean includeReplies) {
         DiscussionDto dto = modelMapper.map(discussion, DiscussionDto.class);
         dto.setCourseId(discussion.getCourse().getId());
+        dto.setCourseName(discussion.getCourse().getName());
         dto.setAuthorId(discussion.getAuthor().getId());
+        dto.setAuthorName(discussion.getAuthor().getName());
+        
+        // Format time for frontend
+        if (discussion.getCreatedAt() != null) {
+            dto.setTime(discussion.getCreatedAt().format(DATE_FORMATTER));
+        }
+        
+        // Get replies count
+        List<DiscussionReplyDto> replies = discussionReplyService.getDiscussionRepliesByDiscussionId(discussion.getId());
+        dto.setRepliesCount(replies.size());
+        
+        if (includeReplies) {
+            dto.setReplies(replies);
+        }
+        
         return dto;
     }
 }

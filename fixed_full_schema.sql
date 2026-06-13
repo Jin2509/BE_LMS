@@ -23,6 +23,7 @@ IF OBJECT_ID('discussions', 'U') IS NOT NULL DROP TABLE discussions;
 IF OBJECT_ID('exam_answers', 'U') IS NOT NULL DROP TABLE exam_answers;
 IF OBJECT_ID('exam_submissions', 'U') IS NOT NULL DROP TABLE exam_submissions;
 IF OBJECT_ID('exam_questions', 'U') IS NOT NULL DROP TABLE exam_questions;
+IF OBJECT_ID('exam_attachments', 'U') IS NOT NULL DROP TABLE exam_attachments;
 IF OBJECT_ID('exams', 'U') IS NOT NULL DROP TABLE exams;
 IF OBJECT_ID('submissions', 'U') IS NOT NULL DROP TABLE submissions;
 IF OBJECT_ID('assignment_attachments', 'U') IS NOT NULL DROP TABLE assignment_attachments;
@@ -166,6 +167,17 @@ CREATE TABLE exams (
     status VARCHAR(20) DEFAULT 'upcoming',
     created_at DATETIME2 DEFAULT GETDATE(),
     FOREIGN KEY (course_id) REFERENCES courses(id) ON DELETE CASCADE
+);
+GO
+
+-- 10a. EXAM ATTACHMENTS (matches ExamAttachment.java)
+CREATE TABLE exam_attachments (
+    id INT IDENTITY(1,1) PRIMARY KEY,
+    exam_id INT NOT NULL,
+    name NVARCHAR(255) NOT NULL,
+    url VARCHAR(255) NOT NULL,
+    size VARCHAR(50),
+    FOREIGN KEY (exam_id) REFERENCES exams(id) ON DELETE CASCADE
 );
 GO
 

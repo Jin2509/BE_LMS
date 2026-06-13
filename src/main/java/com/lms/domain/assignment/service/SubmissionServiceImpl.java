@@ -88,6 +88,13 @@ public class SubmissionServiceImpl implements SubmissionService {
     }
 
     @Override
+    public List<SubmissionDto> getSubmissionsByStudentId(Integer studentId) {
+        return submissionRepository.findByStudentId(studentId).stream()
+                .map(this::toDto)
+                .collect(Collectors.toList());
+    }
+
+    @Override
     @Transactional
     public SubmissionDto gradeSubmission(Integer id, GradeSubmissionRequest request) {
         Submission submission = submissionRepository.findById(id)
@@ -111,9 +118,17 @@ public class SubmissionServiceImpl implements SubmissionService {
     }
 
     private SubmissionDto toDto(Submission submission) {
-        SubmissionDto dto = modelMapper.map(submission, SubmissionDto.class);
-        dto.setAssignmentId(submission.getAssignment().getId());
-        dto.setStudentId(submission.getStudent().getId());
-        return dto;
+        return SubmissionDto.builder()
+                .id(submission.getId())
+                .assignmentId(submission.getAssignment().getId())
+                .studentId(submission.getStudent().getId())
+                .fileUrl(submission.getFileUrl())
+                .note(submission.getNote())
+                .grade(submission.getGrade())
+                .feedback(submission.getFeedback())
+                .status(submission.getStatus())
+                .submittedAt(submission.getSubmittedAt())
+                .updatedAt(submission.getUpdatedAt())
+                .build();
     }
 }

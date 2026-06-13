@@ -9,7 +9,6 @@ import com.lms.domain.course.entity.CourseChapter;
 import com.lms.domain.course.repository.CourseChapterRepository;
 import com.lms.domain.course.repository.CourseRepository;
 import lombok.RequiredArgsConstructor;
-import org.modelmapper.ModelMapper;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -24,7 +23,6 @@ public class CourseChapterServiceImpl implements CourseChapterService {
     private final CourseChapterRepository courseChapterRepository;
     private final CourseRepository courseRepository;
     private final CourseMaterialService courseMaterialService;
-    private final ModelMapper modelMapper;
 
     private static final DateTimeFormatter DATE_FORMATTER = DateTimeFormatter.ofPattern("dd/MM/yyyy");
 
@@ -86,8 +84,11 @@ public class CourseChapterServiceImpl implements CourseChapterService {
     }
 
     private CourseChapterDto toDto(CourseChapter chapter) {
-        CourseChapterDto dto = modelMapper.map(chapter, CourseChapterDto.class);
+        CourseChapterDto dto = new CourseChapterDto();
+        dto.setId(chapter.getId());
         dto.setCourseId(chapter.getCourse().getId());
+        dto.setName(chapter.getName());
+        dto.setSortOrder(chapter.getSortOrder());
 
         // Set materials
         List<CourseMaterialDto> materials = courseMaterialService.getCourseMaterialsByChapterId(chapter.getId());

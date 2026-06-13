@@ -5,7 +5,9 @@ import com.lms.domain.course.entity.Course;
 import com.lms.domain.course.repository.CourseRepository;
 import com.lms.domain.exam.dto.CreateExamRequest;
 import com.lms.domain.exam.dto.ExamDto;
+import com.lms.domain.exam.dto.ExamQuestionDto;
 import com.lms.domain.exam.entity.Exam;
+import com.lms.domain.exam.entity.ExamQuestion;
 import com.lms.domain.exam.repository.ExamRepository;
 import lombok.RequiredArgsConstructor;
 import org.modelmapper.ModelMapper;
@@ -44,6 +46,7 @@ public class ExamServiceImpl implements ExamService {
     }
 
     @Override
+    @Transactional(readOnly = true)
     public ExamDto getExamById(Integer id) {
         Exam exam = examRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Exam not found"));
@@ -51,9 +54,18 @@ public class ExamServiceImpl implements ExamService {
     }
 
     @Override
+    @Transactional(readOnly = true)
+    public List<ExamDto> getAllExams() {
+        return examRepository.findAll().stream()
+                .map(this::toListDto)
+                .collect(Collectors.toList());
+    }
+
+    @Override
+    @Transactional(readOnly = true)
     public List<ExamDto> getExamsByCourseId(Integer courseId) {
         return examRepository.findByCourseId(courseId).stream()
-                .map(this::toDto)
+                .map(this::toListDto)
                 .collect(Collectors.toList());
     }
 
@@ -89,8 +101,34 @@ public class ExamServiceImpl implements ExamService {
     }
 
     private ExamDto toDto(Exam exam) {
-        ExamDto dto = modelMapper.map(exam, ExamDto.class);
-        dto.setCourseId(exam.getCourse().getId());
+        ExamDto dto = toListDto(exam);
+        dto.setQuestions(exam.getQuestions().stream()
+                .map(this::toQuestionDto)
+                .collect(Collectors.toList()));
         return dto;
+    }
+
+    private ExamDto toListDto(Exam exam) {
+        return ExamDto.builder()
+                .id(exam.getId())
+                .courseId(exam.getCourse().getId())
+                .name(exam.getName())
+                .description(exam.getDescription())
+                .date(exam.getDate())
+                .duration(exam.getDuration())
+                .totalPoints(exam.getTotalPoints())
+                .status(exam.getStatus())
+                .createdAt(exam.getCreatedAt())
+                .build();
+    }
+
+    private ExamQuestionDto toQuestionDto(ExamQuestion question) {
+        return ExamQuestionDto.builder()
+                .id(question.getId())
+                .examId(question.getExam().getId())
+                .text(question.getText())
+                .type(question.getType())
+                .points(question.getPoints())
+                .build();
     }
 }

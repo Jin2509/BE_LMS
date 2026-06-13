@@ -4,8 +4,9 @@ import com.lms.domain.course.entity.Course;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
-import lombok.Data;
+import lombok.Getter;
 import lombok.NoArgsConstructor;
+import lombok.Setter;
 import org.hibernate.annotations.CreationTimestamp;
 
 import java.math.BigDecimal;
@@ -15,7 +16,8 @@ import java.util.Set;
 
 @Entity
 @Table(name = "exams")
-@Data
+@Getter
+@Setter
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
@@ -41,16 +43,24 @@ public class Exam {
     private Integer duration; // minutes
 
     @Column(name = "total_points", precision = 5, scale = 2)
+    @Builder.Default
     private BigDecimal totalPoints = BigDecimal.valueOf(10.00);
 
     @Column(name = "status")
+    @Builder.Default
     private String status = "upcoming"; // upcoming, active, finished
 
     @OneToMany(mappedBy = "exam", cascade = CascadeType.ALL, orphanRemoval = true)
+    @Builder.Default
     private Set<ExamQuestion> questions = new HashSet<>();
 
     @OneToMany(mappedBy = "exam", cascade = CascadeType.ALL, orphanRemoval = true)
+    @Builder.Default
     private Set<ExamSubmission> submissions = new HashSet<>();
+
+    @OneToMany(mappedBy = "exam", cascade = CascadeType.ALL, orphanRemoval = true)
+    @Builder.Default
+    private Set<ExamAttachment> attachments = new HashSet<>();
 
     @CreationTimestamp
     @Column(name = "created_at")

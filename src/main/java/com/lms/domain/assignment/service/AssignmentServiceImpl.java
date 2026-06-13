@@ -49,6 +49,13 @@ public class AssignmentServiceImpl implements AssignmentService {
     }
 
     @Override
+    public List<AssignmentDto> getAllAssignments() {
+        return assignmentRepository.findAll().stream()
+                .map(this::toDto)
+                .collect(Collectors.toList());
+    }
+
+    @Override
     public List<AssignmentDto> getAssignmentsByCourseId(Integer courseId) {
         return assignmentRepository.findByCourseId(courseId).stream()
                 .map(this::toDto)

@@ -15,6 +15,13 @@ public class CourseClassDto {
     private Integer id;
     private String name;
     private String semester;
+    private Integer courseId;
+    private String courseName;
     private Integer instructorId;
+    private String instructorName;
+    private String instructorEmail;
+    private String instructorPhone;
+    private Integer studentCount;
+    private Integer courseCount;
     private LocalDateTime createdAt;
 }
