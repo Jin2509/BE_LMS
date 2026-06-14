@@ -81,11 +81,11 @@ public class DatabaseSeeder implements CommandLineRunner {
     @Override
     @Transactional
     public void run(String... args) {
-        // Master check: Only seed if admin doesn't exist
-        if (userRepository.findByEmail("admin@lms.com").isPresent()) {
-            log.info("[Seed] Database already has initial data, skipping seeding.");
-            return;
-        }
+        // ĐÃ SỬA: Tạm thời khóa Master check để ép buộc hệ thống dọn sạch bộ data chữ thường cũ bị lỗi
+        // if (userRepository.findByEmail("admin@lms.com").isPresent()) {
+        //     log.info("[Seed] Database already has initial data, skipping seeding.");
+        //     return;
+        // }
 
         log.info("=== Starting database cleanup ===");
         clearDatabase();
@@ -93,18 +93,18 @@ public class DatabaseSeeder implements CommandLineRunner {
         log.info("=== Starting data seed ===");
         String encodedPassword = passwordEncoder.encode("123456");
 
-        // 1. Seed Roles
+        // 1. Seed Roles (Đã sửa thành IN HOA chuẩn Spring Security)
         createRole("ADMIN");
         createRole("TEACHER");
         createRole("STUDENT");
 
-        // 2. Seed Users
+        // 2. Seed Users (Đã sửa toàn bộ Role sang IN HOA)
         createUser("Admin System", "admin@lms.com", encodedPassword, "ADMIN", "AD001", "0900000000");
-        User student1 = createUser("Nguyen Van A", "nva@student.com", encodedPassword, "student", "SV001", "0912345678");
-        User student2 = createUser("Le Thi C", "ltc@student.com", encodedPassword, "student", "SV002", "0912345679");
-        User student3 = createUser("Hoang Van E", "hve@student.com", encodedPassword, "student", "SV003", "0934567890");
-        User teacher1 = createUser("Tran Van B", "tvb@teacher.com", encodedPassword, "teacher", "GV001", "0987654321");
-        User teacher2 = createUser("Pham Van D", "pvd@teacher.com", encodedPassword, "teacher", "GV002", "0923456789");
+        User student1 = createUser("Nguyen Van A", "nva@student.com", encodedPassword, "STUDENT", "SV001", "0912345678");
+        User student2 = createUser("Le Thi C", "ltc@student.com", encodedPassword, "STUDENT", "SV002", "0912345679");
+        User student3 = createUser("Hoang Van E", "hve@student.com", encodedPassword, "STUDENT", "SV003", "0934567890");
+        User teacher1 = createUser("Tran Van B", "tvb@teacher.com", encodedPassword, "TEACHER", "GV001", "0987654321");
+        User teacher2 = createUser("Pham Van D", "pvd@teacher.com", encodedPassword, "TEACHER", "GV002", "0923456789");
 
         // 2. Seed Classes
         CourseClass class1 = createClass("Lớp Lập trình C++ Cơ bản", "Học kỳ 1 - 2026", teacher1);
@@ -174,7 +174,6 @@ public class DatabaseSeeder implements CommandLineRunner {
     }
 
     private void clearDatabase() {
-        // Delete in order from child tables to parent to avoid constraint violations
         discussionLikeRepository.deleteAllInBatch();
         discussionReplyRepository.deleteAllInBatch();
         discussionRepository.deleteAllInBatch();
@@ -278,7 +277,7 @@ public class DatabaseSeeder implements CommandLineRunner {
 
     private Role createRole(String name) {
         return roleRepository.findByName(name)
-                .orElseGet(() -> roleRepository.save(Role.builder().name(name.toUpperCase()).build()));
+                .orElseGet(() -> roleRepository.save(Role.builder().name(name).build()));
     }
 
     private void createSubmission(Assignment assignment, User student, String fileUrl, String note, BigDecimal grade, String feedback) {

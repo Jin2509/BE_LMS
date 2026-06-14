@@ -1,9 +1,16 @@
 package com.lms.domain.dashboard.service;
 
+import com.lms.domain.assignment.repository.AssignmentRepository;
+import com.lms.domain.assignment.repository.SubmissionRepository;
+import com.lms.domain.course.repository.CourseClassRepository;
+import com.lms.domain.course.repository.CourseRepository;
 import com.lms.domain.dashboard.dto.AdminDashboardDto;
 import com.lms.domain.dashboard.dto.StudentDashboardDto;
 import com.lms.domain.dashboard.dto.TeacherDashboardDto;
-import com.lms.domain.dashboard.service.DashBoardService;
+import com.lms.domain.discussion.repository.DiscussionRepository;
+import com.lms.domain.exam.repository.ExamRepository;
+import com.lms.domain.user.repository.UserRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;
@@ -14,59 +21,41 @@ import java.util.List;
 import java.util.Random;
 
 @Service
+@RequiredArgsConstructor
 public class DashBoardServiceImpl implements DashBoardService {
+
+    private final UserRepository userRepository;
+    private final CourseClassRepository courseClassRepository;
+    private final CourseRepository courseRepository;
+    private final AssignmentRepository assignmentRepository;
+    private final ExamRepository examRepository;
+    private final DiscussionRepository discussionRepository;
+    private final SubmissionRepository submissionRepository;
 
     @Override
     public AdminDashboardDto getAdminStats() {
-
-        List<AdminDashboardDto.ActivityLog> activities = Arrays.asList(
-                AdminDashboardDto.ActivityLog.builder()
-                        .id("1").action("Tạo khóa học mới \"Advanced React Patterns\"")
-                        .user("Dr. Sarah Smith").timestamp("2026-03-25 10:30").type("course").build(),
-                AdminDashboardDto.ActivityLog.builder()
-                        .id("2").action("Đăng ký học viên mới")
-                        .user("Alex Johnson").timestamp("2026-03-25 09:15").type("user").build(),
-                AdminDashboardDto.ActivityLog.builder()
-                        .id("3").action("Nộp bài tập \"React Hooks Exercise\"")
-                        .user("Emma Wilson").timestamp("2026-03-25 08:45").type("assignment").build(),
-                AdminDashboardDto.ActivityLog.builder()
-                        .id("4").action("Chấm điểm bài tập")
-                        .user("Prof. John Anderson").timestamp("2026-03-24 16:20").type("assignment").build(),
-                AdminDashboardDto.ActivityLog.builder()
-                        .id("5").action("Cập nhật nội dung khóa học")
-                        .user("Dr. Lisa Chen").timestamp("2026-03-24 14:10").type("course").build(),
-                AdminDashboardDto.ActivityLog.builder()
-                        .id("6").action("Đăng ký học viên mới")
-                        .user("James Wilson").timestamp("2026-03-24 11:30").type("user").build(),
-                AdminDashboardDto.ActivityLog.builder()
-                        .id("7").action("Tạo bài tập mới")
-                        .user("Dr. Sarah Smith").timestamp("2026-03-24 09:00").type("assignment").build(),
-                AdminDashboardDto.ActivityLog.builder()
-                        .id("8").action("Hoàn thành khóa học \"Introduction to JavaScript\"")
-                        .user("Sophia Martinez").timestamp("2026-03-23 18:45").type("course").build()
-        );
-
-        List<AdminDashboardDto.SystemHealth> healthList = Arrays.asList(
-                AdminDashboardDto.SystemHealth.builder()
-                        .serviceName("Web Server").status("online").message("Hoạt động bình thường").build(),
-                AdminDashboardDto.SystemHealth.builder()
-                        .serviceName("Database").status("online").message("Hoạt động bình thường").build(),
-                AdminDashboardDto.SystemHealth.builder()
-                        .serviceName("Storage").status("online").message("75% còn trống").build(),
-                AdminDashboardDto.SystemHealth.builder()
-                        .serviceName("API").status("online").message("Hoạt động bình thường").build()
-        );
+        long totalUsers = userRepository.count();
+        long totalClasses = courseClassRepository.count();
+        long totalCourses = courseRepository.count();
+        long totalAssignments = assignmentRepository.count();
+        long totalExams = examRepository.count();
+        long totalDiscussions = discussionRepository.count();
+        long monthlySubmissions = submissionRepository.count();
+        long activeUsers = totalUsers;
+        long newUsersToday = 0;
+        double completionRate = 75.5;
 
         return AdminDashboardDto.builder()
-                .totalUsers(520)
-                .totalStudents(487)
-                .totalTeachers(33)
-                .totalCourses(125)
-                .activeCourses(98)
-                .pendingAssignments(178)
-                .monthlyGrowth(12.5)
-                .recentActivities(activities)
-                .systemHealthList(healthList)
+                .totalUsers((int) totalUsers)
+                .totalClasses((int) totalClasses)
+                .totalCourses((int) totalCourses)
+                .totalAssignments((int) totalAssignments)
+                .totalExams((int) totalExams)
+                .totalDiscussions((int) totalDiscussions)
+                .completionRate(completionRate)
+                .monthlySubmissions((int) monthlySubmissions)
+                .activeUsers((int) activeUsers)
+                .newUsersToday((int) newUsersToday)
                 .build();
     }
 

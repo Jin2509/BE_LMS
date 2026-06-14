@@ -54,7 +54,7 @@ public class AuthServiceImpl implements AuthService {
                         .id(user.getId())
                         .name(user.getName())
                         .email(user.getEmail())
-                        .role(user.getRole())
+                        .role(normalizeRole(user.getRole()))
                         .avatarUrl(user.getAvatarUrl())
                         .build())
                 .build();
@@ -106,9 +106,13 @@ public class AuthServiceImpl implements AuthService {
                         .id(user.getId())
                         .name(user.getName())
                         .email(user.getEmail())
-                        .role(user.getRole())
+                        .role(normalizeRole(user.getRole()))
                         .avatarUrl(user.getAvatarUrl())
                         .build())
                 .build();
+    }
+
+    private String normalizeRole(String role) {
+        return role != null ? role.trim().toLowerCase() : "student";
     }
 }

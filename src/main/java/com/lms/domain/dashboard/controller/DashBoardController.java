@@ -1,12 +1,12 @@
 package com.lms.domain.dashboard.controller;
 
+import com.lms.common.dto.ApiResponse;
 import com.lms.domain.dashboard.dto.AdminDashboardDto;
 import com.lms.domain.dashboard.dto.StudentDashboardDto;
 import com.lms.domain.dashboard.dto.TeacherDashboardDto;
 import com.lms.domain.dashboard.service.DashBoardService;
 import com.lms.security.Roles;
 import lombok.RequiredArgsConstructor;
-import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -23,19 +23,19 @@ public class DashBoardController {
 
     @GetMapping("/admin")
     @PreAuthorize(Roles.ADMIN_ONLY)
-    public ResponseEntity<AdminDashboardDto> getAdminDashboard() {
-        return ResponseEntity.ok(dashBoardService.getAdminStats());
+    public ApiResponse<AdminDashboardDto> getAdminDashboard() {
+        return ApiResponse.success(dashBoardService.getAdminStats());
     }
 
     @GetMapping("/teacher/{id}")
     @PreAuthorize(Roles.ADMIN_OR_TEACHER)
-    public ResponseEntity<TeacherDashboardDto> getTeacherDashboard(@PathVariable("id") Long id) {
-        return ResponseEntity.ok(dashBoardService.getTeacherStats(id));
+    public ApiResponse<TeacherDashboardDto> getTeacherDashboard(@PathVariable("id") Long id) {
+        return ApiResponse.success(dashBoardService.getTeacherStats(id));
     }
 
     @GetMapping("/student/{id}")
     @PreAuthorize(Roles.ALL_ROLES)
-    public ResponseEntity<StudentDashboardDto> getStudentDashboard(@PathVariable("id") Long id) {
-        return ResponseEntity.ok(dashBoardService.getStudentStats(id));
+    public ApiResponse<StudentDashboardDto> getStudentDashboard(@PathVariable("id") Long id) {
+        return ApiResponse.success(dashBoardService.getStudentStats(id));
     }
 }

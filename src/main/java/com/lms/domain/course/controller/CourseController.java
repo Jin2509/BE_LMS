@@ -41,13 +41,11 @@ public class CourseController {
     }
 
     @GetMapping
-    public ApiResponse<List<CourseDto>> getAllCourses() {
+    public ApiResponse<List<CourseDto>> getAllCourses(@RequestParam(required = false) Integer classId) {
+        if (classId != null) {
+            return ApiResponse.success(courseService.getCoursesByClassId(classId));
+        }
         return ApiResponse.success(courseService.getAllCourses());
-    }
-
-    @GetMapping("/class/{classId}")
-    public ApiResponse<List<CourseDto>> getCoursesByClassId(@PathVariable Integer classId) {
-        return ApiResponse.success(courseService.getCoursesByClassId(classId));
     }
 
     @PutMapping("/{id}")

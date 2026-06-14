@@ -52,11 +52,12 @@ public class AuthController {
     }
 
     private LoginResponse.UserInfo toUserInfo(CustomUserDetails userDetails) {
+        String role = userDetails.getUser().getRole();
         return LoginResponse.UserInfo.builder()
                 .id(userDetails.getUser().getId())
                 .name(userDetails.getUser().getName())
                 .email(userDetails.getUser().getEmail())
-                .role(userDetails.getUser().getRole())
+                .role(role != null ? role.trim().toLowerCase() : "student")
                 .avatarUrl(userDetails.getUser().getAvatarUrl())
                 .build();
     }

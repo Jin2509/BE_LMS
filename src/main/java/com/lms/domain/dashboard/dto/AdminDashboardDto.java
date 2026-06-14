@@ -14,35 +14,13 @@ import java.util.List;
 public class AdminDashboardDto {
 
     private int totalUsers;
-    private int totalStudents;
-    private int totalTeachers;
+    private int totalClasses;
     private int totalCourses;
-    private int activeCourses;
-    private int pendingAssignments;
-    private double monthlyGrowth;
-
-    private List<ActivityLog> recentActivities;
-    private List<SystemHealth> systemHealthList;
-
-    @Data
-    @Builder
-    @NoArgsConstructor
-    @AllArgsConstructor
-    public static class ActivityLog {
-        private String id;
-        private String action;
-        private String user;
-        private String timestamp;
-        private String type;
-    }
-
-    @Data
-    @Builder
-    @NoArgsConstructor
-    @AllArgsConstructor
-    public static class SystemHealth {
-        private String serviceName;
-        private String status;
-        private String message;
-    }
+    private int totalAssignments;
+    private int totalExams;
+    private int totalDiscussions;
+    private double completionRate;
+    private int monthlySubmissions;
+    private int activeUsers;
+    private int newUsersToday;
 }

@@ -5,12 +5,13 @@ public final class Roles {
     private Roles() {
     }
 
-    public static final String ADMIN = "ADMIN";
-    public static final String TEACHER = "TEACHER";
-    public static final String STUDENT = "STUDENT";
+    public static final String ADMIN = "admin";
+    public static final String TEACHER = "teacher";
+    public static final String STUDENT = "student";
 
-    public static final String ADMIN_ONLY = "hasRole('ADMIN')";
-    public static final String ADMIN_OR_TEACHER = "hasAnyRole('ADMIN', 'TEACHER')";
-    public static final String ALL_ROLES = "hasAnyRole('ADMIN', 'TEACHER', 'STUDENT')";
+    // Dùng hasAuthority kiểm tra chính xác chuỗi "ROLE_..." viết thường từ CustomUserDetails
+    public static final String ADMIN_ONLY = "hasAuthority('ROLE_admin')";
+    public static final String ADMIN_OR_TEACHER = "hasAnyAuthority('ROLE_admin', 'ROLE_teacher')";
+    public static final String ALL_ROLES = "hasAnyAuthority('ROLE_admin', 'ROLE_teacher', 'ROLE_student')";
     public static final String AUTHENTICATED = "isAuthenticated()";
 }
