@@ -108,7 +108,7 @@ public class ExamController {
     }
 
     @PutMapping("/{id}/grade")
-    @PreAuthorize(Roles.ADMIN_OR_TEACHER)
+    @PreAuthorize(Roles.TEACHER_ONLY)
     public ApiResponse<ExamSubmissionDto> gradeExamSubmission(
             @PathVariable Integer id,
             @Valid @RequestBody GradeExamSubmissionRequest request) {

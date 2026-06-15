@@ -54,7 +54,7 @@ public class SubmissionController {
     }
 
     @PutMapping("/{id}/grade")
-    @PreAuthorize(Roles.ADMIN_OR_TEACHER)
+    @PreAuthorize(Roles.TEACHER_ONLY)
     public ApiResponse<SubmissionDto> gradeSubmission(@PathVariable Integer id, @Valid @RequestBody GradeSubmissionRequest request) {
         return ApiResponse.success(submissionService.gradeSubmission(id, request));
     }

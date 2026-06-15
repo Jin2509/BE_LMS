@@ -38,7 +38,7 @@ public class GradeController {
     }
 
     @PatchMapping("/class/{classId}")
-    @PreAuthorize(Roles.ADMIN_OR_TEACHER)
+    @PreAuthorize(Roles.TEACHER_ONLY)
     public ApiResponse<Void> updateGrade(
             @PathVariable Integer classId,
             @Valid @RequestBody StudentGradeUpdate update) {
